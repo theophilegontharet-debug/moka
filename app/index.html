@@ -426,6 +426,7 @@ details.q p{margin:0 0 var(--s4); font-size:17px; line-height:1.6}
 .narr{margin:8px 0 0; font-size:13px; color:var(--muted)}
 .narr[hidden]{display:none}
 .btn.listen[hidden]{display:none}
+.prov{margin:10px 0 4px;padding:10px 14px;border:1px solid var(--c-energie);border-left-width:4px;border-radius:10px;background:rgba(192,138,46,.12);font-size:14px;line-height:1.45}
 .weeknav{display:grid;grid-template-columns:44px 1fr 44px;gap:8px 10px;align-items:center;margin:4px 0 12px}
 .weeknav h1{font:700 clamp(20px,5vw,28px)/1.15 Outfit,sans-serif;margin:0;text-align:center}
 .wk-sub{text-align:center;color:var(--muted,#6b5a4e);font-size:13px;margin-top:2px}
@@ -494,6 +495,8 @@ document.getElementById("logoImg").src = SYMBOL_URL;
 (()=>{ const l=document.createElement("link"); l.rel="icon"; l.type="image/svg+xml"; l.href=svgURL(APPICON); document.head.appendChild(l);
        const a=document.createElement("link"); a.rel="apple-touch-icon"; a.href=svgURL(APPICON); document.head.appendChild(a); })();
 
+// Semaines provisoires : seules les actualités publiées jusqu'à la date indiquée y figurent. Retirer l'entrée une fois la semaine complétée à la main.
+const PROVISIONAL = {"2026-11-30":{upto:"2026-11-30"}};
 const CATS = [
   {id:"afrique-vc", name:"Startups & VC Afrique", short:"VC Afrique", color:"var(--c-afrique)", tint:[180,100,60]},
   {id:"capital", name:"Private Equity & M&A", short:"Private Equity", color:"var(--c-capital)", tint:[78,107,134]},
@@ -677,9 +680,11 @@ function viewHome(wk){
   const chips=`<div class="cats" role="navigation" aria-label="Catégories">${
     view==="date"?`<button class="chip" type="button" data-cf="" ${!S.wkcat?'aria-current="page"':""}>Toutes <span class="n">${W.length}</span></button>`:""}${
     CATS.filter(c=>counts[c.id]).map(c=>`<button class="chip" type="button" style="--dot:${c.color}" data-cf="${c.id}" ${view==="date"&&S.wkcat===c.id?'aria-current="page"':""}><i></i>${esc(c.short)} <span class="n">${counts[c.id]}</span></button>`).join("")}</div>`;
-  let html = `<section class="hello"><div class="d">${esc(todayLabel())}</div></section>`+nav+seg+(W.length?chips:"")+statusNotice();
+  const prov=PROVISIONAL[mon];
+  const provBox=prov?`<div class="prov" role="note"><b>Semaine provisoire.</b> Seules les actualités publiées jusqu'au ${esc(longDay(prov.upto,{day:"numeric",month:"long"}))} inclus sont dans Moka. La semaine sera complétée à la main après le ${esc(longDay(sun,{day:"numeric",month:"long"}))}.</div>`:"";
+  let html = `<section class="hello"><div class="d">${esc(todayLabel())}</div></section>`+nav+provBox+seg+(W.length?chips:"")+statusNotice();
   if(!W.length){
-    html += `<div class="empty"><h2>Rien cette semaine</h2>Aucune actualité publiée du ${esc(longDay(mon,{day:"numeric",month:"long"}))} au ${esc(longDay(sun,{day:"numeric",month:"long"}))} n'est dans Moka. Les semaines passées ne sont pas remplies après coup.</div>`;
+    html += `<div class="empty"><h2>Rien cette semaine</h2>Aucune actualité publiée du ${esc(longDay(mon,{day:"numeric",month:"long"}))} au ${esc(longDay(sun,{day:"numeric",month:"long"}))} n'est dans Moka.${prov?" Aucune actualité vérifiée n'a été retenue pour le moment dans cette semaine provisoire.":" Les semaines passées ne sont pas remplies après coup."}</div>`;
   } else if(view==="date"){
     const days={}; for(const a of shown) (days[a.pdate]=days[a.pdate]||[]).push(a);
     for(const k of Object.keys(days).sort()){
