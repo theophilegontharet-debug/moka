@@ -1,0 +1,59 @@
+name: Rappels de lecture
+
+# Envoie une notification Moka toutes les 2 heures, de 8 h à 22 h (heure d'Abidjan = UTC).
+# Ne fait RIEN tant que les secrets VAPID_PRIVATE_KEY et PUSH_SUBSCRIPTION ne sont pas ajoutés (voir docs/RAPPELS.md).
+# Pour désactiver : supprimer le secret PUSH_SUBSCRIPTION, ou créer la variable de dépôt RAPPELS_ACTIFS=false.
+# N'utilise aucun service payant et n'écrit rien dans le dépôt.
+on:
+  schedule:
+    - cron: "0 8-22/2 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = notification d'essai · forcer = envoyer maintenant un vrai rappel · normal = respecter l'horaire"
+        type: choice
+        options: [normal, test, forcer]
+        default: normal
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rappels
+  cancel-in-progress: false
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Installer web-push
+        working-directory: tools/rappels
+        run: npm ci --silent
+      - name: Restaurer la liste des articles déjà proposés
+        uses: actions/cache/restore@v4
+        with:
+          path: .rappels-etat
+          key: rappels-etat-none
+          restore-keys: rappels-etat-
+      - name: Envoyer le rappel
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+          RAPPELS_ACTIFS: ${{ vars.RAPPELS_ACTIFS }}
+        run: |
+          case "${{ inputs.mode }}" in
+            test) node tools/rappels/envoyer.mjs --test ;;
+            forcer) node tools/rappels/envoyer.mjs --force ;;
+            *) node tools/rappels/envoyer.mjs ;;
+          esac
+      - name: Enregistrer la liste des articles déjà proposés
+        if: ${{ always() && hashFiles('.rappels-etat/proposes.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .rappels-etat
+          key: rappels-etat-${{ github.run_id }}-${{ github.run_attempt }}

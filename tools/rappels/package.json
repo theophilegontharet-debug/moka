@@ -1,0 +1,7 @@
+{
+  "name": "moka-rappels",
+  "private": true,
+  "type": "module",
+  "description": "Envoi des rappels de lecture Moka (Web Push). Voir docs/RAPPELS.md.",
+  "dependencies": { "web-push": "3.6.7" }
+}

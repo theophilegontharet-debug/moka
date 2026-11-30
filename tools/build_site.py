@@ -104,7 +104,7 @@ if site.exists():
 (site / "data/articles.json").write_text(blob)
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")
-version = hashlib.sha1((blob + (root / "app/index.html").read_text()).encode()).hexdigest()[:10]
+version = hashlib.sha1((blob + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text()).encode()).hexdigest()[:10]
 
 adapter = """<script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
@@ -155,20 +155,12 @@ html = html.replace(marker, adapter + "\n" + marker, 1)
 
 # Service worker : page et données d'abord depuis le réseau (pour voir les mises à jour),
 # photos et icônes depuis le cache (rapides, elles ne changent pas).
-(site / "sw.js").write_text("""const C = "moka-__V__";
-self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "data/articles.json?v=__V__"]))); });
-self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
-self.addEventListener("fetch", e => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  if (u.pathname.includes("/audio/")) return;   // MP3 : requêtes partielles (Range) laissées au navigateur
-  if (/\\/(photos|icons)\\//.test(u.pathname)) {
-    e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(e.request, cp)); return res; })));
-  } else {
-    e.respondWith(fetch(e.request).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(e.request, cp)); return res; }).catch(() => caches.match(e.request)));
-  }
-});
-""".replace("__V__", version))
+(site / "sw.js").write_text((root / "app/sw.js").read_text().replace("__V__", version))
+
+# Réglages publics des rappels de lecture (clé publique VAPID + horaires) : aucun secret.
+_r = json.loads((D / "rappels.json").read_text())
+(site / "rappels-config.json").write_text(json.dumps({k: _r[k] for k in ("cle_publique", "fuseau", "debut", "fin", "pas_heures")}, ensure_ascii=False))
+
 
 (site / "vercel.json").write_text(json.dumps({
     "headers": [

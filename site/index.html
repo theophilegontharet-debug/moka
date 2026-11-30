@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=6e95934f5e" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=342e6ac456" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -495,7 +495,7 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 window.MOKA_STANDALONE = true;
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=6e95934f5e").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=342e6ac456").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -642,7 +642,7 @@ function card(a){
 }
 function footer(){
   const m=S.meta; const auto = m && m.last_run ? `Dernière relève automatique : ${fmtDate(m.last_run,{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}.` : `Édition rédigée par Claude le 7 novembre 2026 à partir de vos newsletters ; la relève automatique n'a pas encore été lancée.`;
-  return `<footer class="foot"><div class="logo"><img src="${SYMBOL_URL}" alt=""><b>Moka</b></div><p>Moka sélectionne et explique ; il ne remplace pas les sources. Chaque chiffre renvoie à une newsletter de votre libellé Moka/Newsletters.</p><p>${auto} Les visuels marqués « Illustration » sont générés par Moka et ne montrent pas les entreprises ni les événements cités.</p></footer>`;
+  return `<footer class="foot"><div class="logo"><img src="${SYMBOL_URL}" alt=""><b>Moka</b></div><p>Moka sélectionne et explique ; il ne remplace pas les sources. Chaque chiffre renvoie à une newsletter de votre libellé Moka/Newsletters.</p><p><a class="linkbtn" href="#rappels">Rappels de lecture sur téléphone</a></p><p>${auto} Les visuels marqués « Illustration » sont générés par Moka et ne montrent pas les entreprises ni les événements cités.</p></footer>`;
 }
 
 /* ---------- Navigation ---------- */
@@ -846,6 +846,7 @@ function setFormat(f, a){
 function viewArticle(id){
   setNav(""); if(!S.loaded) return;
   const a=S.articles.find(x=>x.id===id);
+  if(a) RAPPELS.lu(id);
   if(!a){ $app.innerHTML=`<div class="reader"><div class="reader-bar"><a class="icon-btn" href="#" aria-label="Retour">${I.back}</a></div><div class="empty"><h2>Article introuvable</h2>Il a peut-être été retiré de la base.</div></div>`; return; }
   const saved=S.saved.has(a.id); const v=VERIF[a.origin==="auto"?"auto":a.verification]||{};
   const pubs=[...new Set((a.sources||[]).map(s=>s.date))].sort();
@@ -966,6 +967,72 @@ function viewSources(){
 }
 
 /* ---------- Routeur (avec transition douce) ---------- */
+
+/* ---------- Rappels de lecture (notifications sur le téléphone) ---------- */
+const RAPPELS = {
+  db(){ return new Promise((ok,ko)=>{ const r=indexedDB.open("moka-rappels",1); r.onupgradeneeded=()=>{ const d=r.result; for(const n of ["lus","montres"]) if(!d.objectStoreNames.contains(n)) d.createObjectStore(n); }; r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error); }); },
+  async lu(id){ try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(Date.now(),id); }catch(e){} },
+  async compte(store){ try{ const d=await this.db(); return await new Promise((ok,ko)=>{ const q=d.transaction(store).objectStore(store).count(); q.onsuccess=()=>ok(q.result); q.onerror=()=>ko(q.error); }); }catch(e){ return 0; } },
+  b64(k){ const p="=".repeat((4-k.length%4)%4), b=(k+p).replace(/-/g,"+").replace(/_/g,"/"), r=atob(b); return Uint8Array.from([...r].map(c=>c.charCodeAt(0))); },
+  ios(){ return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1); },
+  installee(){ return matchMedia("(display-mode: standalone)").matches || navigator.standalone===true; },
+  supporte(){ return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window; },
+  async reg(){ return navigator.serviceWorker.ready; },
+  async etat(){
+    if(!this.supporte()) return {k:this.ios()&&!this.installee()?"ios-installer":"non-supporte"};
+    if(this.ios() && !this.installee()) return {k:"ios-installer"};
+    const perm=Notification.permission;
+    if(perm==="denied") return {k:"refuse"};
+    let sub=null; try{ sub=await (await this.reg()).pushManager.getSubscription(); }catch(e){}
+    return {k:sub?"actif":"inactif", perm, sub};
+  },
+  async activer(){
+    const cfg=await (await fetch("rappels-config.json",{cache:"no-cache"})).json();
+    const perm=await Notification.requestPermission();           // appelé directement depuis le clic (exigé par iOS)
+    if(perm!=="granted") return {erreur:"Autorisation refusée : les rappels ne peuvent pas être activés."};
+    const reg=await this.reg();
+    const sub=await reg.pushManager.subscribe({userVisibleOnly:true, applicationServerKey:this.b64(cfg.cle_publique)});
+    return {sub};
+  },
+  async desactiver(){ const sub=await (await this.reg()).pushManager.getSubscription(); if(sub) await sub.unsubscribe(); },
+  async simuler(){ const reg=await this.reg(); if(!reg.active) throw new Error("service worker inactif"); reg.active.postMessage({type:"moka-simuler"}); }
+};
+if("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message",e=>{ if(e.data && e.data.type==="moka-aller"){ try{ const u=new URL(e.data.url); if(u.origin===location.origin){ if(location.hash!==u.hash) location.hash=u.hash; } }catch(_){} } });
+async function viewRappels(){
+  setNav("");
+  const cfg=await fetch("rappels-config.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({debut:8,fin:22,pas_heures:2,fuseau:"Africa/Abidjan"}));
+  const draw=async(msg)=>{
+    const st=await RAPPELS.etat(); const montres=await RAPPELS.compte("montres"), lus=await RAPPELS.compte("lus");
+    const GH="https://github.com/theophilegontharet-debug/moka/settings/secrets/actions";
+    const subJson=st.sub?JSON.stringify(st.sub.toJSON()):"";
+    const pill={"actif":["ok","Activés sur cet appareil"],"inactif":["off","Désactivés"],"refuse":["bad","Notifications bloquées"],"ios-installer":["off","Installation requise (iPhone / iPad)"],"non-supporte":["bad","Non pris en charge ici"]}[st.k];
+    let corps="";
+    if(st.k==="non-supporte") corps=`<p>Ce navigateur ne sait pas recevoir de notifications quand Moka est fermé. Essayez avec Chrome (Android) ou, sur iPhone, avec Moka ajouté à l'écran d'accueil (iOS 16.4 ou plus).</p>`;
+    else if(st.k==="ios-installer") corps=`<p>Sur iPhone et iPad, Safari n'envoie des notifications qu'à une application ajoutée à l'écran d'accueil (iOS 16.4 ou plus).</p><ol><li>Ouvrez Moka dans <b>Safari</b>.</li><li>Touchez <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>, puis <b>Ajouter</b>.</li><li>Ouvrez Moka <b>depuis cette icône</b>, puis revenez sur cette page.</li></ol>`;
+    else if(st.k==="refuse") corps=`<p>Les notifications de Moka sont bloquées dans les réglages de l'appareil. Autorisez-les dans <b>Réglages › Notifications › Moka</b> (iPhone) ou dans les réglages du site (Android), puis rechargez cette page.</p>`;
+    else if(st.k==="inactif") corps=`<p>En touchant le bouton, vous autorisez Moka à vous envoyer une notification environ toutes les ${cfg.pas_heures} heures, de ${cfg.debut} h à ${cfg.fin} h (heure d'Abidjan). Chaque rappel propose un article déjà enregistré dans Moka, en commençant par ceux que vous n'avez pas lus. Rien ne part tant que vous n'avez pas fini l'étape 2 ci-dessous.</p><button class="btn primary" id="rpOn" type="button">Activer les rappels</button>`;
+    else corps=`<p>Cet appareil est prêt à recevoir les rappels. <b>Étape 2 (une seule fois) :</b> copiez ce code et enregistrez-le dans GitHub, sinon aucun rappel ne sera envoyé.</p>
+      <textarea id="rpSub" class="log" readonly rows="5" style="width:100%;font-size:12px">${esc(subJson)}</textarea>
+      <p><button class="btn" id="rpCopy" type="button">Copier le code</button> <span class="note-line" id="rpMsg"></span></p>
+      <ol><li>Ouvrez <a class="linkbtn" href="${GH}" target="_blank" rel="noopener">les secrets du dépôt Moka</a> sur GitHub (depuis un ordinateur ou ce téléphone).</li><li><b>New repository secret</b> › nom : <code>PUSH_SUBSCRIPTION</code> › collez le code › <b>Add secret</b>.</li><li>Ajoutez de la même façon <code>VAPID_PRIVATE_KEY</code> (la clé qui vous a été remise séparément).</li><li>Dans l'onglet <b>Actions</b> › <b>Rappels de lecture</b> › <b>Run workflow</b> › mode <b>test</b> : la notification de test arrive sur ce téléphone.</li></ol>
+      <p><button class="btn" id="rpTest" type="button">Tester l'affichage ici</button> <button class="btn" id="rpOff" type="button">Désactiver</button></p>`;
+    $app.innerHTML=`<section class="page"><div class="hello" style="padding-bottom:0"><div class="d">Notifications</div></div><h1>Rappels de lecture</h1>
+      <p>Un petit rappel sobre propose un article déjà présent dans Moka. Il ne signale pas l'actualité du web et n'ajoute rien à Moka.</p>
+      <div class="panel"><h2>État <span class="status ${pill[0]==="ok"?"ok":""}" style="margin-left:6px">${esc(pill[1])}</span></h2>${corps}${msg?`<p class="note-line" role="status">${esc(msg)}</p>`:""}</div>
+      <div class="panel"><h2>Comment ça marche</h2><ul>
+        <li>Une tâche GitHub (gratuite, sans rapport avec votre abonnement Claude) envoie un message toutes les ${cfg.pas_heures} heures, de ${cfg.debut} h à ${cfg.fin} h, heure d'Abidjan. Il arrive même quand Moka est fermé.</li>
+        <li>Les articles non lus passent avant les autres ; un article n'est pas reproposé tant que les autres ne l'ont pas été. Quand tout a été proposé, les rappels s'arrêtent d'eux-mêmes.</li>
+        <li>Un article supprimé de Moka n'est jamais proposé. Sans image, la notification affiche l'icône de Moka.</li>
+        <li>Sur cet appareil : ${lus} article(s) lu(s) et ${montres} rappel(s) affiché(s).</li>
+        <li><b>Désactiver :</b> bouton ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages du téléphone.</li></ul></div></section>`+footer();
+    const on=document.getElementById("rpOn"); if(on) on.onclick=async()=>{ on.disabled=true; try{ const r=await RAPPELS.activer(); await draw(r.erreur||""); }catch(e){ await draw("Activation impossible : "+(e&&e.message||e)); } };
+    const off=document.getElementById("rpOff"); if(off) off.onclick=async()=>{ try{ await RAPPELS.desactiver(); await draw("Rappels désactivés sur cet appareil. Supprimez aussi le secret PUSH_SUBSCRIPTION sur GitHub."); }catch(e){ await draw("Désactivation impossible : "+(e&&e.message||e)); } };
+    const te=document.getElementById("rpTest"); if(te) te.onclick=async()=>{ try{ await RAPPELS.simuler(); document.getElementById("rpMsg").textContent="Notification envoyée à cet appareil."; }catch(e){ document.getElementById("rpMsg").textContent="Échec du test : "+(e&&e.message||e); } };
+    const cp=document.getElementById("rpCopy"); if(cp) cp.onclick=async()=>{ const m=document.getElementById("rpMsg"); try{ await navigator.clipboard.writeText(subJson); m.textContent="Copié."; }catch(e){ const t=document.getElementById("rpSub"); t.select(); m.textContent="Sélectionné : copiez-le à la main."; } };
+  };
+  await draw("");
+}
+
 function route(){
   const h=location.hash.replace(/^#/,"");
   if(h.startsWith("a-")) return viewArticle(h.slice(2));
@@ -975,6 +1042,7 @@ function route(){
   if(h==="rubriques") return viewCats();
   if(h==="saved") return viewSaved();
   if(h==="sources") return viewSources();
+  if(h==="rappels") return viewRappels();
   return viewHome();
 }
 const scrollMemo = {};

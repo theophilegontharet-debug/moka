@@ -1,0 +1,9 @@
+{
+  "_note": "Réglages publics des rappels de lecture (aucun secret ici). La clé privée est dans le secret GitHub VAPID_PRIVATE_KEY.",
+  "cle_publique": "BODp4D2xMW2eO-OPsCiWD3EsCLEvtEglJuVR4w03mqCpgK4XcTyzf6JdNq5bCvOlNvUQQkoVBPIVWrd6fyLiQoY",
+  "fuseau": "Africa/Abidjan",
+  "debut": 8,
+  "fin": 22,
+  "pas_heures": 2,
+  "candidats": 8
+}
