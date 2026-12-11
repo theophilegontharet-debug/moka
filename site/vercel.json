@@ -58,5 +58,12 @@
     }
    ]
   }
- ]
+ ],
+ "schedules": {
+  "notifications": {
+   "schedule": "17 * * * *",
+   "path": "/api/tick",
+   "requestMethod": "GET"
+  }
+ }
 }

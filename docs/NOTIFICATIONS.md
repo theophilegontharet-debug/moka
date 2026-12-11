@@ -33,3 +33,7 @@ Bouton « Désactiver », ou supprimer le secret `PUSH_SUBSCRIPTION`, ou variabl
 La clé privée ne figure nulle part dans le dépôt (voulu). Elle a été remise une seule fois au propriétaire. Pour l'enregistrer : GitHub › Settings › Secrets and variables › Actions › New repository secret › nom `VAPID_PRIVATE_KEY`, valeur = la chaîne de 43 caractères, sans espace ni guillemet. Contrôle : Actions › Notifications Moka › Run workflow › mode `verifier-cle` (n'affiche jamais la clé).
 
 **Clé perdue** : la clé privée ne peut pas se déduire de la clé publique. Il faut alors une nouvelle paire : `npx web-push generate-vapid-keys` sur votre ordinateur, remplacer `cle_publique` dans `data/rappels.json`, enregistrer la nouvelle clé privée en secret, puis **réactiver** les notifications sur chaque appareil (les abonnements sont liés à la clé publique) et remplacer `PUSH_SUBSCRIPTION`.
+
+
+## Mise à jour : appareils et synchronisation
+Les appareils se gèrent désormais depuis Moka (Notifications › Synchronisation) et le workflow est déclenché chaque heure par Vercel. Le secret `PUSH_SUBSCRIPTION` n'est plus qu'un repli. Voir [SYNCHRO.md](SYNCHRO.md).

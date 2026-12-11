@@ -104,7 +104,7 @@ if site.exists():
 (site / "data/articles.json").write_text(blob)
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")
-version = hashlib.sha1((blob + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text()).encode()).hexdigest()[:10]
+version = hashlib.sha1((blob + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]
 
 adapter = """<script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
@@ -157,6 +157,10 @@ html = html.replace(marker, adapter + "\n" + marker, 1)
 # photos et icônes depuis le cache (rapides, elles ne changent pas).
 (site / "sw.js").write_text((root / "app/sw.js").read_text().replace("__V__", version))
 
+# Synchronisation entre appareils : script client + fonctions serverless Vercel (site/api/*.js, voir docs/SYNCHRO.md)
+(site / "sync.js").write_text((root / "app/sync.js").read_text())
+shutil.copytree(root / "app/api", site / "api")
+
 # Réglages publics des rappels de lecture (clé publique VAPID + horaires) : aucun secret.
 _r = json.loads((D / "rappels.json").read_text())
 (site / "rappels-config.json").write_text(json.dumps({k: _r[k] for k in ("cle_publique", "fuseau", "debut", "fin", "pas_heures")}, ensure_ascii=False))
@@ -170,6 +174,9 @@ _r = json.loads((D / "rappels.json").read_text())
         {"source": "/audio/(.*).mp3", "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
         {"source": "/audio/(index|voix|narrations).json", "headers": [{"key": "Cache-Control", "value": "no-cache"}]},
         {"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}]}]
+    ,
+    # Déclencheur horaire des notifications (Vercel Schedules, gratuit sur Hobby : au plus toutes les 15 min). Voir docs/SYNCHRO.md.
+    "schedules": {"notifications": {"schedule": "17 * * * *", "path": "/api/tick", "requestMethod": "GET"}}
 }, indent=1))
 
 print(f"site/ prêt : {len(arts)} articles, {len(photos)} photos, version {version}")

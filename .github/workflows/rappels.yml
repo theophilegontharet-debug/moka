@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "normal = selon horaires · test = notification d'essai · forcer = envoyer maintenant un type · essai-a-blanc = ne rien envoyer, afficher le plan · verifier-cle = contrôler que VAPID_PRIVATE_KEY correspond à la clé publique"
+        description: "normal = selon horaires · test = notification d'essai · forcer = envoyer maintenant un type · essai-a-blanc = ne rien envoyer, afficher le plan · verifier-cle = contrôler que VAPID_PRIVATE_KEY correspond à la clé publique · appareils = lister les appareils qui recevront les notifications (sans adresse ni clé)"
         type: choice
-        options: [normal, test, forcer, essai-a-blanc, verifier-cle]
+        options: [normal, test, forcer, essai-a-blanc, verifier-cle, appareils]
         default: normal
       type:
         description: "Type pour test / forcer : nouveau, ancien, theme, ecoute, alerte, hebdo (vide = nouveau pour test, prochain dû pour forcer)"
@@ -48,6 +48,8 @@ jobs:
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+          MOKA_REDIS_URL: ${{ secrets.MOKA_REDIS_URL }}
+          MOKA_REDIS_TOKEN: ${{ secrets.MOKA_REDIS_TOKEN }}
           RAPPELS_ACTIFS: ${{ vars.RAPPELS_ACTIFS }}
           TYPE: ${{ inputs.type }}
         run: |
@@ -55,6 +57,7 @@ jobs:
             test) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--test=$TYPE"; else node tools/rappels/notifier.mjs --test; fi ;;
             forcer) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--force=$TYPE"; else node tools/rappels/notifier.mjs --force; fi ;;
             verifier-cle) node tools/rappels/notifier.mjs --verifier ;;
+            appareils) node tools/rappels/notifier.mjs --appareils ;;
             essai-a-blanc) node tools/rappels/notifier.mjs --dry ;;
             *) node tools/rappels/notifier.mjs ;;
           esac

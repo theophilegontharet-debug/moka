@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=1eb01b159c" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=80579cb40a" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -458,6 +458,8 @@ button.chip{font-family:inherit;cursor:pointer}
 .nt-type{padding:14px 0;border-top:1px solid var(--line)} .nt-type:first-of-type{border-top:0}
 .nt-head{display:flex;align-items:center;gap:10px;font-size:var(--t-md,1rem);cursor:pointer} .nt-head input{width:22px;height:22px;accent-color:var(--accent-strong)}
 .nt-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0} .nt-row>span:first-child,.nt-row>label{font-weight:600}
+.sy-dev{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:10px 0;border-top:1px solid var(--line)} .sy-dev:first-of-type{border-top:0} .sy-dev .sy-nom{flex:1 1 150px;min-width:0} .sy-dev .btn{min-height:36px;padding:0 12px;font-size:.85rem}
+.sy-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;letter-spacing:.02em;word-break:break-all;padding:10px;border:1px dashed var(--line);border-radius:10px;background:var(--surface)} .sy-in{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);padding:0 10px;font:inherit;color:var(--text)}
 .nt-row select{min-height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);padding:0 8px;font:inherit}
 .nt-chips{display:flex;flex-wrap:wrap;gap:6px} .nt-chip{min-width:44px;height:36px;border-radius:var(--r-pill,999px);border:1px solid var(--line);background:var(--surface);font:inherit;font-size:.9rem;cursor:pointer;color:var(--text)}
 .nt-chip[aria-pressed="true"]{background:var(--accent-strong);border-color:var(--accent-strong);color:var(--on-accent)}
@@ -497,12 +499,13 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
   <a href="#sources" data-tab="sources"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>Sources</a>
 </nav></div>
 
+<script src="sync.js"></script>
 <script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
 window.MOKA_STANDALONE = true;
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=1eb01b159c").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=80579cb40a").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -990,8 +993,8 @@ const NOTIF_DEF = {fuseau:"Africa/Abidjan", max_jour:4, silence:{debut:22,fin:7}
 const JOURS_FR=["lun","mar","mer","jeu","ven","sam","dim"];
 const RAPPELS = {
   db(){ return new Promise((ok,ko)=>{ const r=indexedDB.open("moka-rappels",2); r.onupgradeneeded=()=>{ const d=r.result; for(const n of ["lus","montres","ecoutes"]) if(!d.objectStoreNames.contains(n)) d.createObjectStore(n); }; r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error); }); },
-  async lu(id){ try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(Date.now(),id); }catch(e){} },
-  async ecoute(id){ try{ const d=await this.db(); d.transaction("ecoutes","readwrite").objectStore("ecoutes").put(Date.now(),id); }catch(e){} },
+  async lu(id){ try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(Date.now(),id); SYNCHRO.planifier(); }catch(e){} },
+  async ecoute(id){ try{ const d=await this.db(); d.transaction("ecoutes","readwrite").objectStore("ecoutes").put(Date.now(),id); SYNCHRO.planifier(); }catch(e){} },
   async compte(store){ try{ const d=await this.db(); return await new Promise((ok,ko)=>{ const q=d.transaction(store).objectStore(store).count(); q.onsuccess=()=>ok(q.result); q.onerror=()=>ko(q.error); }); }catch(e){ return 0; } },
   prefs(){ let p={}; try{ p=JSON.parse(localStorage.getItem("moka.notif.prefs")||"{}"); }catch(e){}
     const r=JSON.parse(JSON.stringify(NOTIF_DEF)); try{ r.fuseau=p.fuseau||Intl.DateTimeFormat().resolvedOptions().timeZone||r.fuseau; }catch(e){}
@@ -999,7 +1002,7 @@ const RAPPELS = {
     if(p.silence) r.silence={debut:+p.silence.debut,fin:+p.silence.fin};
     for(const t of NOTIF_TYPES){ const c=p.cat&&p.cat[t.k]; if(!c) continue; if(typeof c.on==="boolean") r.cat[t.k].on=c.on; if(Array.isArray(c.heures)&&r.cat[t.k].heures) r.cat[t.k].heures=c.heures; if(Array.isArray(c.jours)&&r.cat[t.k].jours) r.cat[t.k].jours=c.jours; }
     return r; },
-  sauver(p){ try{ localStorage.setItem("moka.notif.prefs",JSON.stringify(p)); }catch(e){} },
+  sauver(p){ try{ localStorage.setItem("moka.notif.prefs",JSON.stringify(p)); localStorage.setItem("moka.notif.prefs.t",String(Date.now())); }catch(e){} SYNCHRO.planifier(); },
   b64(k){ const p="=".repeat((4-k.length%4)%4), b=(k+p).replace(/-/g,"+").replace(/_/g,"/"), r=atob(b); return Uint8Array.from([...r].map(c=>c.charCodeAt(0))); },
   ios(){ return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1); },
   installee(){ return matchMedia("(display-mode: standalone)").matches || navigator.standalone===true; },
@@ -1026,13 +1029,55 @@ const RAPPELS = {
   code(sub){ return JSON.stringify({...sub.toJSON(), prefs:this.prefs()}); }   // abonnement + réglages : à enregistrer dans le secret GitHub
 };
 if("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message",e=>{ if(e.data && e.data.type==="moka-aller"){ try{ const u=new URL(e.data.url); if(u.origin===location.origin){ if(location.hash!==u.hash) location.hash=u.hash; } }catch(_){} } });
+
+/* ---------- Synchronisation entre appareils (voir sync.js et docs/SYNCHRO.md) ---------- */
+const SYNCHRO = {
+  info:null,
+  planifier(){ try{ if(window.MOKASYNC) MOKASYNC.planifier(); }catch(_){} },
+  async diag(force){ if(this.info && !force) return this.info;
+    try{ const r=await fetch("/api/sync",{cache:"no-store"}); const j=await r.json(); this.info=(r.ok && j.moka==="sync")?{dispo:true,stockage:!!j.stockage}:{dispo:false}; }catch(e){ this.info={dispo:false}; }
+    return this.info; },
+  async lireLocal(){
+    const o={lus:{},ecoutes:{},montres:{},saved:{}};
+    for(const st of ["lus","ecoutes","montres"]){ try{ const d=await RAPPELS.db(); await new Promise((ok,ko)=>{ const q=d.transaction(st).objectStore(st).openCursor(); q.onsuccess=()=>{ const c=q.result; if(c){ o[st][c.key]=+c.value||0; c.continue(); } else ok(); }; q.onerror=()=>ko(q.error); }); }catch(e){} }
+    let m={}; try{ m=JSON.parse(localStorage.getItem("moka.saved.t")||"{}"); }catch(e){}
+    for(const id of S.saved) o.saved[id]=(m[id]&&m[id][1]===1)?[+m[id][0]||1,1]:[m[id]?Date.now():1,1];
+    for(const [id,v] of Object.entries(m)) if(!S.saved.has(id) && v[1]===0) o.saved[id]=[+v[0]||1,0];
+    return o; },
+  async ecrireLocal(e){
+    try{ const d=await RAPPELS.db(); for(const st of ["lus","ecoutes","montres"]){ const ids=Object.keys(e[st]||{}); if(!ids.length) continue;
+      await new Promise((ok,ko)=>{ const t=d.transaction(st,"readwrite"), os=t.objectStore(st); for(const id of ids) os.put(e[st][id],id); t.oncomplete=ok; t.onerror=()=>ko(t.error); }); } }catch(err){}
+    const avant=[...S.saved].sort().join("|");
+    S.saved=new Set(Object.entries(e.saved||{}).filter(([,v])=>v[1]===1).map(([id])=>id));
+    try{ localStorage.setItem("moka.saved",JSON.stringify([...S.saved])); localStorage.setItem("moka.saved.t",JSON.stringify(e.saved||{})); }catch(err){}
+    if(avant!==[...S.saved].sort().join("|")){ setNav(""); if(["","#saved"].includes(location.hash)||location.hash.startsWith("#cat-")) rerender(); } },
+  prefsLire(){ let t=0; try{ t=+localStorage.getItem("moka.notif.prefs.t")||0; }catch(e){} return {prefs:RAPPELS.prefs(), t}; },
+  prefsEcrire(p,t){ try{ localStorage.setItem("moka.notif.prefs",JSON.stringify(p)); localStorage.setItem("moka.notif.prefs.t",String(t)); }catch(e){} },
+  async sub(){ try{ if(!RAPPELS.supporte() || Notification.permission!=="granted") return null; const reg=await Promise.race([RAPPELS.reg(), new Promise(r=>setTimeout(()=>r(null),3000))]); if(!reg) return null; const s=await reg.pushManager.getSubscription(); return s?s.toJSON():null; }catch(e){ return null; } },
+  init(){
+    if(!window.MOKASYNC || !/^https?:$/.test(location.protocol)) return;
+    MOKASYNC.lier({lire:()=>this.lireLocal(), ecrire:e=>this.ecrireLocal(e), prefsLire:()=>this.prefsLire(), prefsEcrire:(p,t)=>this.prefsEcrire(p,t), sub:()=>this.sub()});
+    MOKASYNC.abonner(()=>{ const a=document.activeElement; if((location.hash==="#notifications"||location.hash==="#rappels") && window.__rappelsRedessiner && !(a && /INPUT|SELECT|TEXTAREA/.test(a.tagName))) window.__rappelsRedessiner(""); });
+    if(MOKASYNC.actif()){ setTimeout(()=>MOKASYNC.sync(),1500); this.demarrer(); }
+  },
+  demarrer(){ if(!window.MOKASYNC || this._demarre) return; this._demarre=true;   // après création / liaison d'une synchronisation
+    document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="visible") MOKASYNC.planifier(300); });
+    addEventListener("online",()=>MOKASYNC.planifier(300)); setInterval(()=>{ if(document.visibilityState==="visible") MOKASYNC.sync(); },5*60*1000); },
+  ilYa(ms){ if(!ms) return "jamais"; const m=Math.round((Date.now()-ms)/60000); if(m<1) return "à l'instant"; if(m<60) return `il y a ${m} min`; const h=Math.round(m/60); if(h<48) return `il y a ${h} h`; return `il y a ${Math.round(h/24)} j`; }
+};
 async function viewRappels(){
   setNav("");
   const draw=async(msg)=>{
     const st=await RAPPELS.etat(); const montres=await RAPPELS.compte("montres"), lus=await RAPPELS.compte("lus"), ecoutes=await RAPPELS.compte("ecoutes");
+    const info=await SYNCHRO.diag(); const syActif=!!(window.MOKASYNC && MOKASYNC.actif()); const sye=syActif?MOKASYNC.etat:{appareils:[],erreur:"",dernier:0};
+    const enreg=syActif && sye.idLocal && (sye.appareils||[]).some(d=>d.id===sye.idLocal && d.abonne);
     const P=RAPPELS.prefs(); const GH="https://github.com/theophilegontharet-debug/moka/settings/secrets/actions";
     const code=st.sub?RAPPELS.code(st.sub):""; let copie=""; try{ copie=localStorage.getItem("moka.notif.copie")||""; }catch(e){}
     const aJour=code && copie===code;
+    const bloc_manuel=(aJour?`<p class="note-line" role="status">✓ Le code copié correspond aux réglages actuels.</p>`:`<p class="note-line" role="status"><b>Le code a changé : copiez-le à nouveau et remplacez le secret.</b></p>`)+`<textarea id="rpSub" class="log" readonly rows="5" style="width:100%;font-size:12px">${esc(code)}</textarea>
+      <p><button class="btn" id="rpCopy" type="button">Copier le code</button> <span class="note-line" id="rpMsg"></span></p>
+      <ol><li>Ouvrez <a class="linkbtn" href="${GH}" target="_blank" rel="noopener">les secrets du dépôt Moka</a> sur GitHub.</li><li><b>New repository secret</b> (ou le crayon à côté de <code>PUSH_SUBSCRIPTION</code> pour le remplacer) › nom : <code>PUSH_SUBSCRIPTION</code> › collez le code › <b>Add secret</b> / <b>Update secret</b>.</li><li>Vérifiez que <code>VAPID_PRIVATE_KEY</code> existe aussi (la clé remise séparément).</li><li>Dans l'onglet <b>Actions</b> › <b>Notifications Moka</b> › <b>Run workflow</b> › mode <b>test</b> : la notification de test arrive sur cet appareil.</li></ol>
+      `;
     const pill={"actif":["ok","Activées sur cet appareil"],"inactif":["off","Désactivées"],"refuse":["bad","Notifications bloquées"],"ios-installer":["off","Installation requise (iPhone / iPad)"],"non-supporte":["bad","Non pris en charge ici"]}[st.k];
     const hh=Array.from({length:17},(_,i)=>i+7);   // 7 h → 23 h
     const typeBloc=(t)=>{ const c=P.cat[t.k];
@@ -1044,20 +1089,49 @@ async function viewRappels(){
     else if(st.k==="ios-installer") corps=`<p>Sur iPhone et iPad, Safari n'envoie des notifications qu'à une application ajoutée à l'écran d'accueil (iOS 16.4 ou plus).</p><ol><li>Ouvrez Moka dans <b>Safari</b>.</li><li>Touchez <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>, puis <b>Ajouter</b>.</li><li>Ouvrez Moka <b>depuis cette icône</b>, puis revenez sur cette page.</li></ol>`;
     else if(st.k==="refuse") corps=`<p>Les notifications de Moka sont bloquées dans les réglages de l'appareil. Autorisez-les dans <b>Réglages › Notifications › Moka</b> (iPhone) ou dans les réglages du site (Android, ordinateur), puis rechargez cette page.</p>`;
     else if(st.k==="inactif") corps=`<p>En touchant le bouton, vous autorisez Moka à vous envoyer des notifications, même quand l'application est fermée. Vous choisissez ensuite les types, les horaires et le maximum par jour.</p><button class="btn primary" id="rpOn" type="button">Activer les notifications</button>`;
-    else corps=`<p>Cet appareil peut recevoir les notifications. <b>Une dernière étape (une fois, puis après chaque changement de réglages) :</b> enregistrez le code ci-dessous dans GitHub, sinon rien ne sera envoyé ou les nouveaux réglages ne seront pas pris en compte.</p>
-      ${aJour?`<p class="note-line" role="status">✓ Vous avez copié le code correspondant aux réglages actuels.</p>`:`<p class="note-line" role="status"><b>Le code a changé : copiez-le à nouveau et remplacez le secret.</b></p>`}
-      <textarea id="rpSub" class="log" readonly rows="5" style="width:100%;font-size:12px">${esc(code)}</textarea>
-      <p><button class="btn" id="rpCopy" type="button">Copier le code</button> <span class="note-line" id="rpMsg"></span></p>
-      <ol><li>Ouvrez <a class="linkbtn" href="${GH}" target="_blank" rel="noopener">les secrets du dépôt Moka</a> sur GitHub.</li><li><b>New repository secret</b> (ou le crayon à côté de <code>PUSH_SUBSCRIPTION</code> pour le remplacer) › nom : <code>PUSH_SUBSCRIPTION</code> › collez le code › <b>Add secret</b> / <b>Update secret</b>.</li><li>Vérifiez que <code>VAPID_PRIVATE_KEY</code> existe aussi (la clé remise séparément).</li><li>Dans l'onglet <b>Actions</b> › <b>Notifications Moka</b> › <b>Run workflow</b> › mode <b>test</b> : la notification de test arrive sur cet appareil.</li></ol>
-      <p><button class="btn" id="rpOff" type="button">Désactiver sur cet appareil</button></p>`;
-    const reglages=(st.k==="actif"||st.k==="inactif")?`<div class="panel"><h2>Types de notifications</h2>${NOTIF_TYPES.map(typeBloc).join("")}</div>
+    else corps=(syActif
+      ?`<p>Cet appareil reçoit les notifications. ${enreg?`<b>Il est enregistré dans la synchronisation : rien à copier dans GitHub.</b>`:`Enregistrement dans la synchronisation en cours…`}</p>
+        <p><button class="btn" id="rpOff" type="button">Désactiver sur cet appareil</button></p>
+        <details><summary>Mode manuel (secours, sans synchronisation)</summary><p class="note-line">À n'utiliser que si la synchronisation est indisponible : le secret <code>PUSH_SUBSCRIPTION</code> n'est lu que si aucun appareil actif n'est enregistré dans la synchronisation.</p>${bloc_manuel}</details>`
+      :`<p>Cet appareil peut recevoir les notifications. <b>Dernière étape :</b> activez la synchronisation ci-dessous pour que Moka enregistre cet appareil tout seul (recommandé) ; à défaut, utilisez le mode manuel.</p>
+        <details><summary>Mode manuel (secours)</summary>${bloc_manuel}</details>
+        <p><button class="btn" id="rpOff" type="button">Désactiver sur cet appareil</button></p>`);
+    const reglages=(st.k==="actif"||st.k==="inactif"||syActif)?`<div class="panel"><h2>Types de notifications</h2>${NOTIF_TYPES.map(typeBloc).join("")}</div>
       <div class="panel"><h2>Fréquence globale</h2>
         <div class="nt-row"><label for="ntMax">Maximum de notifications par jour</label><select id="ntMax">${[1,2,3,4,5,6,8,10,12].map(n=>`<option ${n===P.max_jour?"selected":""}>${n}</option>`).join("")}</select></div>
         <div class="nt-row"><span>Silence (aucune notification)</span><span>de <select id="ntSd">${Array.from({length:24},(_,h)=>`<option value="${h}" ${h===P.silence.debut?"selected":""}>${h} h</option>`).join("")}</select> à <select id="ntSf">${Array.from({length:24},(_,h)=>`<option value="${h}" ${h===P.silence.fin?"selected":""}>${h} h</option>`).join("")}</select></span></div>
         <p class="note-line">Fuseau horaire : ${esc(P.fuseau)} (détecté sur cet appareil). Au plus une notification courante par heure, plus une éventuelle alerte.</p></div>`:"";
+    const appRow=(d)=>{ const moi=d.id===sye.idLocal; const ic={ios:"📱",android:"📱",ordinateur:"💻"}[d.plateforme]||"🔔";
+      return `<div class="sy-dev"><span class="sy-nom"><b>${ic} ${esc(d.label||"Appareil")}</b>${moi?` <span class="status ok">cet appareil</span>`:""}<br><span class="note-line">${d.abonne?(d.actif?"Reçoit les notifications":"En pause : ne reçoit rien"):"Pas d'abonnement push"} · vu ${esc(SYNCHRO.ilYa(d.vu))}</span></span>
+        <button class="btn" type="button" data-dact="${esc(d.id)}" data-v="${d.actif?0:1}">${d.actif?"Mettre en pause":"Réactiver"}</button><button class="btn" type="button" data-dnom="${esc(d.id)}" data-nom="${esc(d.label||"")}">Renommer</button><button class="btn" type="button" data-dsup="${esc(d.id)}">Supprimer</button></div>`; };
+    let sy="";
+    if(!info.dispo) sy=`<div class="panel"><h2>Synchronisation entre appareils</h2><p>Indisponible ici : elle fonctionne depuis le site Moka sur Vercel (adresse en https), pas depuis cet affichage.</p></div>`;
+    else if(!info.stockage) sy=`<div class="panel"><h2>Synchronisation entre appareils</h2><p><b>Pas encore activée sur le serveur.</b> Il manque la base de données gratuite (une seule fois) :</p><ol><li>Sur <b>vercel.com</b>, ouvrez le projet <b>moka</b> › onglet <b>Storage</b>.</li><li><b>Create Database</b> › <b>Upstash for Redis</b> › offre <b>Free</b> › <b>Connect to Project</b> (projet moka, tous les environnements).</li><li>Onglet <b>Deployments</b> › les trois points du dernier déploiement › <b>Redeploy</b>.</li><li>Rechargez cette page.</li></ol><p class="note-line">Détails dans docs/SYNCHRO.md. Rien n'est payant.</p></div>`;
+    else if(!syActif) sy=`<div class="panel"><h2>Synchronisation entre appareils</h2>
+        <p>Retrouvez sur tous vos appareils vos articles lus, votre historique d'écoute, vos sauvegardés, vos préférences de notification, et gérez ici les appareils qui reçoivent les notifications. L'historique est <b>chiffré sur l'appareil</b> avant d'être envoyé ; le serveur ne peut pas le lire.</p>
+        <p><button class="btn primary" id="syCreer" type="button">Activer la synchronisation sur cet appareil</button></p>
+        <p class="note-line">Vous avez déjà un code sur un autre appareil ? Saisissez-le :</p>
+        <p><input class="sy-in" id="syCode" placeholder="XXXX-XXXX-XXXX-…" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code de synchronisation"></p>
+        <p><button class="btn" id="syJoindre" type="button">Rejoindre la synchronisation</button></p></div>`;
+    else sy=`<div class="panel"><h2>Synchronisation entre appareils <span class="status ${sye.erreur?"":"ok"}" style="margin-left:6px">${sye.erreur?"Problème":sye.enCours?"En cours…":"Active"}</span></h2>
+        ${sye.erreur?`<p class="note-line" role="alert"><b>${esc(sye.erreur)}</b></p>`:""}
+        <p class="note-line">Dernière synchronisation : ${esc(SYNCHRO.ilYa(sye.dernier))}. Lus, écoutes, sauvegardés et préférences se mettent à jour tout seuls.</p>
+        <p><button class="btn" id="syMaint" type="button">Synchroniser maintenant</button></p>
+        <h3 style="margin:14px 0 4px">Ajouter un appareil</h3>
+        <p class="note-line">Sur l'autre appareil, ouvrez Moka › Notifications › « Rejoindre la synchronisation » et saisissez ce code. Gardez-le privé : il donne accès à votre historique.</p>
+        <div class="sy-code" id="syCodeAff" data-code="${esc(MOKASYNC.code())}">••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••</div>
+        <p><button class="btn" id="syVoir" type="button">Afficher le code</button> <button class="btn" id="syCopier" type="button">Copier le code</button> <span class="note-line" id="syMsg"></span></p>
+        <h3 style="margin:14px 0 4px">Nom de cet appareil</h3>
+        <p><input class="sy-in" id="syNom" value="${esc(MOKASYNC.nomLocal())}" maxlength="40" aria-label="Nom de cet appareil"></p>
+        <p><button class="btn" id="syNomOk" type="button">Enregistrer le nom</button></p></div>
+      <div class="panel"><h2>Appareils</h2>${(sye.appareils||[]).length?(sye.appareils||[]).map(appRow).join(""):`<p class="note-line">Aucun appareil enregistré. Activez les notifications sur chaque appareil : il apparaît ici automatiquement.</p>`}
+        <p class="note-line">« Supprimer » retire l'appareil des notifications. S'il rouvre Moka avec les notifications activées, il se réenregistrera.</p></div>
+      <div class="panel"><h2>Quitter la synchronisation</h2><p><button class="btn" id="syQuitter" type="button">Quitter sur cet appareil</button> <button class="btn" id="syEffacer" type="button">Tout effacer du serveur</button></p>
+        <p class="note-line">« Quitter » garde vos données sur cet appareil. « Tout effacer » supprime le compte de synchronisation, les appareils et l'historique chiffré du serveur, pour tous les appareils.</p></div>`;
     $app.innerHTML=`<section class="page"><div class="hello" style="padding-bottom:0"><div class="d">Paramètres</div></div><h1>Notifications</h1>
       <p>Moka peut vous prévenir des nouveaux articles, mais aussi vous faire redécouvrir des archives, vous proposer d'écouter Patrick et résumer votre semaine. Elles arrivent même quand Moka est fermé, sur téléphone et ordinateur.</p>
       <div class="panel"><h2>État <span class="status ${pill[0]==="ok"?"ok":""}" style="margin-left:6px">${esc(pill[1])}</span></h2>${corps}${msg?`<p class="note-line" role="status">${esc(msg)}</p>`:""}</div>
+      ${sy}
       ${reglages}
       <div class="panel"><h2>Comment ça marche</h2><ul>
         <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude) vérifie chaque heure ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
@@ -1066,8 +1140,22 @@ async function viewRappels(){
         <li>Pas de répétition : un article déjà proposé n'est pas reproposé avant plusieurs jours (30 à 90 jours pour les archives, jamais pour les nouveautés et alertes).</li>
         <li>Sur cet appareil : ${lus} article(s) lu(s), ${ecoutes} écoute(s), ${montres} notification(s) affichée(s).</li>
         <li><b>Tout arrêter :</b> « Désactiver » ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages de l'appareil.</li></ul></div></section>`+footer();
-    const on=document.getElementById("rpOn"); if(on) on.onclick=async()=>{ on.disabled=true; try{ const r=await RAPPELS.activer(); await draw(r.erreur||""); }catch(e){ await draw("Activation impossible : "+(e&&e.message||e)); } };
-    const off=document.getElementById("rpOff"); if(off) off.onclick=async()=>{ try{ await RAPPELS.desactiver(); await draw("Notifications désactivées sur cet appareil. Supprimez aussi le secret PUSH_SUBSCRIPTION sur GitHub."); }catch(e){ await draw("Désactivation impossible : "+(e&&e.message||e)); } };
+    const lier=(id,f)=>{ const e=document.getElementById(id); if(e) e.onclick=f; };
+    const garde=(b,f)=>async()=>{ b.disabled=true; try{ await f(); }catch(e){ await draw(String(e&&e.message||e)); } };
+    lier("syCreer",function(){ garde(this,async()=>{ await MOKASYNC.creer(); SYNCHRO.demarrer(); await draw("Synchronisation activée. Notez le code ci-dessous pour ajouter vos autres appareils."); })(); });
+    lier("syJoindre",function(){ garde(this,async()=>{ await MOKASYNC.rejoindre(document.getElementById("syCode").value); SYNCHRO.demarrer(); await draw("Appareil relié : vos données sont synchronisées."); })(); });
+    lier("syMaint",function(){ garde(this,async()=>{ await MOKASYNC.sync(); await draw(""); })(); });
+    lier("syVoir",function(){ const e=document.getElementById("syCodeAff"); const vu=e.dataset.vu==="1"; e.textContent=vu?"••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••-••••":e.dataset.code; e.dataset.vu=vu?"0":"1"; this.textContent=vu?"Afficher le code":"Masquer le code"; });
+    lier("syCopier",async function(){ const m=document.getElementById("syMsg"); try{ await navigator.clipboard.writeText(MOKASYNC.code()); m.textContent="Copié."; }catch(e){ const x=document.getElementById("syCodeAff"); x.textContent=x.dataset.code; m.textContent="Copiez-le à la main."; } });
+    lier("syNomOk",function(){ garde(this,async()=>{ const v=document.getElementById("syNom").value.trim(); if(v) MOKASYNC.changerNomLocal(v); await MOKASYNC.sync(); await draw("Nom enregistré."); })(); });
+    lier("syQuitter",function(){ if(!confirm("Quitter la synchronisation sur cet appareil ? Vos données restent ici ; cet appareil ne sera plus synchronisé.")) return; garde(this,async()=>{ try{ if(sye.idLocal) await MOKASYNC.supprimerAppareil(sye.idLocal); }catch(e){} MOKASYNC.oublier(); await draw("Cet appareil a quitté la synchronisation."); })(); });
+    lier("syEffacer",function(){ if(!confirm("Effacer du serveur le compte de synchronisation, tous les appareils enregistrés et l'historique chiffré ? Tous vos appareils cesseront d'être synchronisés et de recevoir les notifications (vos données locales restent). Cette action est définitive.")) return; garde(this,async()=>{ await MOKASYNC.effacerNuage(); await draw("Données de synchronisation effacées du serveur."); })(); });
+    document.querySelectorAll("[data-dact]").forEach(b=>b.onclick=garde(b,async()=>{ await MOKASYNC.majAppareil(b.dataset.dact,{actif:b.dataset.v==="1"}); await draw(""); }));
+    document.querySelectorAll("[data-dnom]").forEach(b=>b.onclick=garde(b,async()=>{ const n=prompt("Nom de l'appareil :",b.dataset.nom); if(n&&n.trim()){ if(b.dataset.dnom===sye.idLocal) MOKASYNC.changerNomLocal(n.trim()); await MOKASYNC.majAppareil(b.dataset.dnom,{label:n.trim()}); } await draw(""); }));
+    document.querySelectorAll("[data-dsup]").forEach(b=>b.onclick=garde(b,async()=>{ if(!confirm("Supprimer cet appareil de la liste ? Il ne recevra plus de notifications.")){ b.disabled=false; return; } const moi=b.dataset.dsup===sye.idLocal; await MOKASYNC.supprimerAppareil(b.dataset.dsup); if(moi){ try{ await RAPPELS.desactiver(); }catch(e){} } await draw(moi?"Cet appareil a été supprimé et ses notifications désactivées.":"Appareil supprimé."); }));
+    window.__rappelsRedessiner=draw;
+    const on=document.getElementById("rpOn"); if(on) on.onclick=async()=>{ on.disabled=true; try{ const r=await RAPPELS.activer(); if(window.MOKASYNC && MOKASYNC.actif()) await MOKASYNC.sync(); await draw(r.erreur||""); }catch(e){ await draw("Activation impossible : "+(e&&e.message||e)); } };
+    const off=document.getElementById("rpOff"); if(off) off.onclick=async()=>{ try{ let retire=false; if(syActif && sye.idLocal){ try{ await MOKASYNC.supprimerAppareil(sye.idLocal); retire=true; }catch(e){} } await RAPPELS.desactiver(); await draw(retire?"Notifications désactivées et appareil retiré de la synchronisation.":"Notifications désactivées sur cet appareil. Si vous utilisez le mode manuel, supprimez aussi le secret PUSH_SUBSCRIPTION sur GitHub."); }catch(e){ await draw("Désactivation impossible : "+(e&&e.message||e)); } };
     const cp=document.getElementById("rpCopy"); if(cp) cp.onclick=async()=>{ const m=document.getElementById("rpMsg"); try{ await navigator.clipboard.writeText(code); try{ localStorage.setItem("moka.notif.copie",code); }catch(e){} m.textContent="Copié."; }catch(e){ const t=document.getElementById("rpSub"); t.select(); m.textContent="Sélectionné : copiez-le à la main."; } };
     const maj=(f)=>{ const p=RAPPELS.prefs(); f(p); RAPPELS.sauver(p); draw(""); };
     document.querySelectorAll("[data-on]").forEach(i=>i.onchange=()=>maj(p=>{ p.cat[i.dataset.on].on=i.checked; }));
@@ -1116,6 +1204,8 @@ function saveState(){
 }
 function toggleSave(id){
   S.saved.has(id)?S.saved.delete(id):S.saved.add(id);
+  try{ const m=JSON.parse(localStorage.getItem("moka.saved.t")||"{}"); m[id]=[Date.now(),S.saved.has(id)?1:0]; localStorage.setItem("moka.saved.t",JSON.stringify(m)); }catch(e){}
+  SYNCHRO.planifier();
   const btn=document.getElementById("saveBtn");
   if(btn){ const on=S.saved.has(id); btn.setAttribute("aria-pressed",on); btn.setAttribute("aria-label",on?"Retirer des sauvegardés":"Sauvegarder"); setNav(""); }
   else rerender();
@@ -1284,7 +1374,7 @@ const MokaAudio = (()=>{
 
 /* ---------- Démarrage ---------- */
 async function boot(){
-  loadLocalSaved(); setNav("home");
+  loadLocalSaved(); setNav("home"); SYNCHRO.init();
   const use = (n)=> (window.claude && typeof window.claude.use==="function") ? window.claude.use(n).catch(()=>null) : Promise.resolve(null);
   const [db,user] = await Promise.all([use("db"),use("user")]);
   S.db=db; S.user=user;

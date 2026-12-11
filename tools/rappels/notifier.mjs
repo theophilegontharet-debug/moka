@@ -29,11 +29,49 @@ if (arg("verifier")) {
 }
 if (process.env.RAPPELS_ACTIFS === "false") { log("Notifications désactivées (variable RAPPELS_ACTIFS=false)."); process.exit(0); }
 const priv = process.env.VAPID_PRIVATE_KEY, subRaw = process.env.PUSH_SUBSCRIPTION;
-if (!priv || !subRaw) { log("Non activé : secret VAPID_PRIVATE_KEY ou PUSH_SUBSCRIPTION absent. Rien à faire."); process.exit(0); }
-let subs;
-try { const v = JSON.parse(subRaw); subs = (Array.isArray(v) ? v : [v]).filter((s) => s && s.endpoint && s.keys && s.keys.p256dh && s.keys.auth); }
-catch { log("::error::PUSH_SUBSCRIPTION n'est pas un JSON valide. Recopiez le code depuis la page Notifications de Moka."); process.exit(1); }
-if (!subs.length) { log("::error::PUSH_SUBSCRIPTION ne contient aucun abonnement complet."); process.exit(1); }
+const REDIS_URL = (process.env.MOKA_REDIS_URL || "").replace(/\/+$/, ""), REDIS_TOKEN = process.env.MOKA_REDIS_TOKEN || "";
+
+// Appareils : la base de synchronisation (gérée depuis Moka › Notifications) fait foi dès qu'elle contient un appareil actif ;
+// sinon (base non configurée, injoignable ou vide), repli sur le secret PUSH_SUBSCRIPTION comme avant.
+async function redis(...a) {
+  const r = await fetch(REDIS_URL, { method: "POST", headers: { Authorization: "Bearer " + REDIS_TOKEN, "Content-Type": "application/json" }, body: JSON.stringify(a) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error(`redis ${r.status}`);
+  return j.result;
+}
+async function appareilsSynchronises() {
+  const out = { subs: [], comptes: 0, inactifs: 0 };
+  const ids = (await redis("SMEMBERS", "moka:index")) || [];
+  for (const id of ids) {
+    const l = (await redis("HGETALL", "moka:s:" + id)) || []; const h = {}; for (let i = 0; i + 1 < l.length; i += 2) h[l[i]] = l[i + 1];
+    let prefs; try { prefs = h.prefs ? JSON.parse(h.prefs) : undefined; } catch { prefs = undefined; }
+    out.comptes++;
+    for (const [k, v] of Object.entries(h)) if (k.startsWith("d:")) {
+      try { const d = JSON.parse(v); if (!d.sub || !d.sub.endpoint) continue; if (d.actif === false) { out.inactifs++; continue; }
+        out.subs.push({ endpoint: d.sub.endpoint, keys: d.sub.keys, prefs, _label: d.label }); } catch {}
+    }
+  }
+  return out;
+}
+let subs = [], source = "secret";
+if (REDIS_URL && REDIS_TOKEN) {
+  try {
+    const r = await appareilsSynchronises();
+    if (r.subs.length) { subs = r.subs; source = "synchronisation"; log(`Appareils : ${r.subs.length} actif(s) dans la synchronisation (${r.comptes} compte(s), ${r.inactifs} désactivé(s)).`); }
+    else log(`Synchronisation configurée mais aucun appareil actif (${r.comptes} compte(s), ${r.inactifs} désactivé(s)) : repli sur le secret PUSH_SUBSCRIPTION.`);
+  } catch (e) { log(`::warning::Synchronisation injoignable (${e.message}) : repli sur le secret PUSH_SUBSCRIPTION.`); }
+}
+if (arg("appareils")) {   // diagnostic : n'affiche ni adresse ni clé
+  log(`Source des appareils : ${source}.`); for (const s of subs) log(`- ${s._label || "(sans nom)"} · …${s.endpoint.slice(-6)}`); process.exit(0);
+}
+if (!subs.length) {
+  if (!priv || !subRaw) { log("Non activé : aucun appareil (synchronisation vide) et secret PUSH_SUBSCRIPTION absent. Rien à faire."); process.exit(0); }
+  try { const v = JSON.parse(subRaw); subs = (Array.isArray(v) ? v : [v]).filter((s) => s && s.endpoint && s.keys && s.keys.p256dh && s.keys.auth); }
+  catch { log("::error::PUSH_SUBSCRIPTION n'est pas un JSON valide. Recopiez le code depuis la page Notifications de Moka."); process.exit(1); }
+  if (!subs.length) { log("::error::PUSH_SUBSCRIPTION ne contient aucun abonnement complet."); process.exit(1); }
+}
+if (!priv) { log("Non activé : secret VAPID_PRIVATE_KEY absent. Rien à faire."); process.exit(0); }
+{ const vus = new Set(); subs = subs.filter((s) => !vus.has(s.endpoint) && vus.add(s.endpoint)); }
 
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, "data/rappels.json"), "utf8"));
 const articles = JSON.parse(fs.readFileSync(process.env.RAPPELS_ARTICLES || path.join(ROOT, "site/data/articles.json"), "utf8"));
