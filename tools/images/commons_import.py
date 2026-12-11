@@ -17,7 +17,7 @@ UA = "MokaBot/1.0 (https://github.com/theophilegontharet-debug/moka; low volume)
 OK = re.compile(r"^(CC0|Public domain|PD|CC BY(-SA)? [0-9.]+)", re.I)
 
 def get(url, as_json=True):
-    for i in range(6):
+    for i in range(20):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
                 b = r.read(); return json.loads(b) if as_json else b
@@ -58,6 +58,7 @@ for c in cands:
               "author": artist, "license": L, "license_url": LU, "attribution": att,
               "modifications": "recadrée et redimensionnée" if crop else "redimensionnée", "source_url": ii["descriptionurl"],
               "source_site": "Wikimedia Commons", "width": im.width, "height": im.height, "added_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    pfile.write_text(json.dumps(P, ensure_ascii=False, indent=1))  # sauvegarde après chaque photo (limitation de débit Commons)
     report.append(f"✓ {aid[:40]} ← {c['file'][5:60]} ({L}, {im.width}×{im.height})")
     time.sleep(3)
 
