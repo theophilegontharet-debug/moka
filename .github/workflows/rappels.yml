@@ -10,9 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "normal = selon horaires · test = notification d'essai · forcer = envoyer maintenant un type · essai-a-blanc = ne rien envoyer, afficher le plan"
+        description: "normal = selon horaires · test = notification d'essai · forcer = envoyer maintenant un type · essai-a-blanc = ne rien envoyer, afficher le plan · verifier-cle = contrôler que VAPID_PRIVATE_KEY correspond à la clé publique"
         type: choice
-        options: [normal, test, forcer, essai-a-blanc]
+        options: [normal, test, forcer, essai-a-blanc, verifier-cle]
         default: normal
       type:
         description: "Type pour test / forcer : nouveau, ancien, theme, ecoute, alerte, hebdo (vide = nouveau pour test, prochain dû pour forcer)"
@@ -54,6 +54,7 @@ jobs:
           case "${{ inputs.mode }}" in
             test) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--test=$TYPE"; else node tools/rappels/notifier.mjs --test; fi ;;
             forcer) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--force=$TYPE"; else node tools/rappels/notifier.mjs --force; fi ;;
+            verifier-cle) node tools/rappels/notifier.mjs --verifier ;;
             essai-a-blanc) node tools/rappels/notifier.mjs --dry ;;
             *) node tools/rappels/notifier.mjs ;;
           esac

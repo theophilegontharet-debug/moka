@@ -2,6 +2,7 @@
 // Secrets (jamais affichés) : VAPID_PRIVATE_KEY, PUSH_SUBSCRIPTION (un abonnement ou une liste ; chacun peut porter un champ « prefs »).
 // Options : --test[=type] notification d'essai · --force[=type] envoie maintenant (ignore horaires, silence, plafond) · --dry n'envoie rien · --now=ISO
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import webpush from "web-push";
@@ -16,6 +17,16 @@ const STATE_DIR = process.env.RAPPELS_STATE_DIR || path.join(ROOT, ".rappels-eta
 const STATE_FILE = path.join(STATE_DIR, "etat.json");
 const log = (m) => console.log(`[notifications] ${m}`);
 
+// --verifier : contrôle que la clé privée enregistrée correspond à la clé publique de Moka (data/rappels.json). N'affiche JAMAIS la clé.
+if (arg("verifier")) {
+  const pub = JSON.parse(fs.readFileSync(path.join(ROOT, "data/rappels.json"), "utf8")).cle_publique, k = process.env.VAPID_PRIVATE_KEY;
+  if (!k) { log("::error::Secret VAPID_PRIVATE_KEY absent ou vide."); process.exit(1); }
+  try {
+    const e = crypto.createECDH("prime256v1"); e.setPrivateKey(Buffer.from(k.trim(), "base64url"));
+    if (e.getPublicKey().toString("base64url") === pub) { log("✓ La clé privée correspond à la clé publique de Moka. Vous pouvez tester l'envoi."); process.exit(0); }
+    log("::error::✗ Cette clé privée NE correspond PAS à la clé publique de Moka (aucune clé n'est affichée). Cherchez l'autre clé, ou voir docs/NOTIFICATIONS.md pour en créer une nouvelle."); process.exit(1);
+  } catch { log("::error::✗ Format invalide : la clé privée VAPID est une chaîne de 43 caractères (lettres, chiffres, - et _), sans espace ni guillemet."); process.exit(1); }
+}
 if (process.env.RAPPELS_ACTIFS === "false") { log("Notifications désactivées (variable RAPPELS_ACTIFS=false)."); process.exit(0); }
 const priv = process.env.VAPID_PRIVATE_KEY, subRaw = process.env.PUSH_SUBSCRIPTION;
 if (!priv || !subRaw) { log("Non activé : secret VAPID_PRIVATE_KEY ou PUSH_SUBSCRIPTION absent. Rien à faire."); process.exit(0); }
