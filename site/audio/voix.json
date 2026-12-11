@@ -23,6 +23,26 @@
    "v4": true
   },
   {
+   "id": "el:X79PkZE4sUJaUOQBlYPp",
+   "engine": "elevenlabs",
+   "voice_id": "X79PkZE4sUJaUOQBlYPp",
+   "name": "Eric CBN - Deep narrator",
+   "label": "Eric CBN · ElevenLabs",
+   "gender": "male",
+   "category": "professional",
+   "rate": 1.0,
+   "optimise_pour": [
+    "eleven_multilingual_v2",
+    "eleven_turbo_v2_5",
+    "eleven_flash_v2_5",
+    "eleven_v4",
+    "eleven_v4_hq",
+    "eleven_v4_post_trained",
+    "eleven_v4_turbo"
+   ],
+   "v4": true
+  },
+  {
    "id": "el:sHDOgYycy7bpotWEX7uh",
    "engine": "elevenlabs",
    "voice_id": "sHDOgYycy7bpotWEX7uh",
@@ -43,33 +63,12 @@
    "v4": true
   },
   {
-   "id": "el:NyxenPOqNyllHIzSoPbJ",
+   "id": "el:NEjemlRxgWmL5ZGJetsB",
    "engine": "elevenlabs",
-   "voice_id": "NyxenPOqNyllHIzSoPbJ",
-   "name": "Theo - Warm and Young",
-   "label": "Theo · ElevenLabs",
-   "gender": "male",
-   "category": "professional",
-   "rate": 2.0,
-   "optimise_pour": [
-    "eleven_turbo_v2_5",
-    "eleven_multilingual_sts_v2",
-    "eleven_multilingual_v2",
-    "eleven_flash_v2_5",
-    "eleven_v4",
-    "eleven_v4_hq",
-    "eleven_v4_post_trained",
-    "eleven_v4_turbo"
-   ],
-   "v4": true
-  },
-  {
-   "id": "el:X79PkZE4sUJaUOQBlYPp",
-   "engine": "elevenlabs",
-   "voice_id": "X79PkZE4sUJaUOQBlYPp",
-   "name": "Eric CBN - Deep narrator",
-   "label": "Eric CBN · ElevenLabs",
-   "gender": "male",
+   "voice_id": "NEjemlRxgWmL5ZGJetsB",
+   "name": "Claire - Conversationnel",
+   "label": "Claire · ElevenLabs",
+   "gender": "female",
    "category": "professional",
    "rate": 1.0,
    "optimise_pour": [
@@ -105,17 +104,18 @@
    "v4": true
   },
   {
-   "id": "el:NEjemlRxgWmL5ZGJetsB",
+   "id": "el:NyxenPOqNyllHIzSoPbJ",
    "engine": "elevenlabs",
-   "voice_id": "NEjemlRxgWmL5ZGJetsB",
-   "name": "Claire - Conversationnel",
-   "label": "Claire · ElevenLabs",
-   "gender": "female",
+   "voice_id": "NyxenPOqNyllHIzSoPbJ",
+   "name": "Theo - Warm and Young",
+   "label": "Theo · ElevenLabs",
+   "gender": "male",
    "category": "professional",
-   "rate": 1.0,
+   "rate": 2.0,
    "optimise_pour": [
-    "eleven_multilingual_v2",
     "eleven_turbo_v2_5",
+    "eleven_multilingual_sts_v2",
+    "eleven_multilingual_v2",
     "eleven_flash_v2_5",
     "eleven_v4",
     "eleven_v4_hq",
