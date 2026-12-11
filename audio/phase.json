@@ -4,7 +4,8 @@
   1,
   2,
   3,
-  4
+  4,
+  5
  ],
  "fichiers": [
   {
@@ -318,6 +319,307 @@
    "fichier": "midterms-ia/comprendre-6a35b6b531.mp3",
    "chars": 1399,
    "credits": 560
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "l-afrique-du-sud-relance-son-appel-d-offres-de-2-000-mw-de-c-20261210/comprendre-1365cf5693.mp3",
+   "chars": 1147,
+   "credits": 459
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209/comprendre-8f01e5536f.mp3",
+   "chars": 1191,
+   "credits": 476
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "a-p-moller-capital-rachete-le-solde-d-arise-p-l-a-olam-pour-20261209/comprendre-ebac2eda19.mp3",
+   "chars": 1218,
+   "credits": 487
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "l-afc-investit-306-m-dans-gridworks-developpeur-de-reseaux-e-20261208/comprendre-72c011d052.mp3",
+   "chars": 1253,
+   "credits": 501
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-zambie-signe-l-accord-d-achat-d-electricite-de-la-central-20261208/comprendre-b49e6d8194.mp3",
+   "chars": 919,
+   "credits": 368
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "atlas-capital-private-equity-leve-677-m-mad-pour-un-premier-20261204/comprendre-f00c487656.mp3",
+   "chars": 1118,
+   "credits": 447
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "spe-capital-boucle-son-troisieme-fonds-de-private-equity-20261202/comprendre-bf861b92e1.mp3",
+   "chars": 1090,
+   "credits": 436
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "vodafone-obtient-433-m-de-l-ue-et-de-la-bei-pour-ses-reseaux-20261201/comprendre-11c408325b.mp3",
+   "chars": 1058,
+   "credits": 423
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "l-opep-reporte-a-juin-2027-sa-decision-sur-les-quotas-de-production-20261129/comprendre-77bd720375.mp3",
+   "chars": 1176,
+   "credits": 470
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "fed-l-inflation-pce-a-3-8-pour-cent-et-un-pib-revise-a-4-3-pour-cent-confortent-la-hausse-de-decembre-20261127/comprendre-8d3dae283a.mp3",
+   "chars": 1129,
+   "credits": 452
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124/comprendre-6542ce8b85.mp3",
+   "chars": 1173,
+   "credits": 469
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "apis-partners-prend-une-participation-majoritaire-dans-korridor-fintech-logistique-20261123/comprendre-3d337989ac.mp3",
+   "chars": 1113,
+   "credits": 445
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "first-circle-capital-boucle-26-millions-de-dollars-pour-la-fintech-africaine-20261118/comprendre-b41737bcd1.mp3",
+   "chars": 1185,
+   "credits": 474
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "petrole-le-brent-recule-a-92-dollars-apres-une-hausse-surprise-des-stocks-americains-20261118/comprendre-fa3639d800.mp3",
+   "chars": 1149,
+   "credits": 460
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "orange-ventures-recoit-250-millions-d-euros-dont-50-pour-l-afrique-et-le-moyen-orient-20261117/comprendre-ebe3dd77f4.mp3",
+   "chars": 1230,
+   "credits": 492
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "l-ifc-annonce-plus-de-500-millions-de-dollars-de-projets-a-l-africa-financial-summit-20261116/comprendre-8d02eb364e.mp3",
+   "chars": 1251,
+   "credits": 500
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "petrole-le-brent-passe-brievement-sous-90-dollars-sur-l-espoir-d-une-desescalade-avec-l-iran-20261110/comprendre-936e685ec9.mp3",
+   "chars": 1158,
+   "credits": 463
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "mercor-leve-750-millions-de-dollars-a-20-milliards-de-valorisation-20261110/comprendre-1f696ee738.mp3",
+   "chars": 1179,
+   "credits": 472
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "marsh-rachete-wilshire-aupres-de-cc-capital-et-motive-partners-20261110/comprendre-9141284273.mp3",
+   "chars": 1043,
+   "credits": 417
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "lumepay-devoile-6-millions-de-dollars-et-ouvre-le-kenya-20261110/comprendre-d82fed763f.mp3",
+   "chars": 1202,
+   "credits": 481
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "kps-rachete-70-pour-cent-de-mm-packaging-sur-la-base-de-2-4-milliards-d-euros-20261109/comprendre-751a9554bd.mp3",
+   "chars": 1141,
+   "credits": 456
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "les-chiffres-du-vc-africain-varient-du-simple-au-triple-20261109/comprendre-d360c625b1.mp3",
+   "chars": 1265,
+   "credits": 506
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "yoco-obtient-100-millions-de-dollars-de-credit-aupres-de-victory-park-20261109/comprendre-531cbbcddb.mp3",
+   "chars": 1121,
+   "credits": 448
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "openai-rachete-pierre-computer-pour-integrer-un-stockage-git-a-codex-20261104/comprendre-8d4b35dc46.mp3",
+   "chars": 1045,
+   "credits": 418
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "raffinerie-dangote-introduction-en-bourse-cloturee-et-production-record-20261103/comprendre-9204f0f04a.mp3",
+   "chars": 1185,
+   "credits": 474
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "marvell-rachete-lumentum-pour-115-milliards-de-dollars-20261102/comprendre-4f9a20f3d5.mp3",
+   "chars": 1286,
+   "credits": 514
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028/comprendre-bbfa7b982c.mp3",
+   "chars": 1120,
+   "credits": 448
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "dpi-venture-capital-cloture-le-fonds-nclude-a-plus-de-112-m-20261027/comprendre-bbf9ca2ed7.mp3",
+   "chars": 958,
+   "credits": 383
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "airtel-money-premiers-resultats-apres-londres-et-action-sous-le-prix-d-introduction-20261026/comprendre-33a7a8ef6f.mp3",
+   "chars": 1268,
+   "credits": 507
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "tanmiya-capital-boucle-son-deuxieme-fonds-a-130-m-avec-37-5-20261026/comprendre-0672446c94.mp3",
+   "chars": 1007,
+   "credits": 403
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "le-marocain-aba-life-signe-40-m-avec-admaius-pour-viser-la-l-20261024/comprendre-086b6feb45.mp3",
+   "chars": 1161,
+   "credits": 464
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018/comprendre-de328d7e55.mp3",
+   "chars": 1131,
+   "credits": 452
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "mnt-halan-la-tranche-privee-de-son-ipo-souscrite-11-2-fois-a-20261014/comprendre-53362dac11.mp3",
+   "chars": 1051,
+   "credits": 420
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "east-africa-foods-leve-environ-40-m-pour-sa-chaine-du-froid-20261007/comprendre-118c8b1c7a.mp3",
+   "chars": 1176,
+   "credits": 470
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "infinite-partners-boucle-son-fonds-core-equity-ii-a-2-8-md-z-20261006/comprendre-c1687d2b25.mp3",
+   "chars": 1148,
+   "credits": 459
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "les-start-up-africaines-ont-depasse-2-md-leves-en-2026-mais-20261002/comprendre-46dfcafa83.mp3",
+   "chars": 1237,
+   "credits": 495
+  },
+  {
+   "demande": 5,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001/comprendre-14f01941d6.mp3",
+   "chars": 1114,
+   "credits": 446
   }
- ]
+ ],
+ "cycle": {
+  "utilises": 16542,
+  "limite": 43950,
+  "renouvellement_unix": 1799409107
+ }
 }

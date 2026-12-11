@@ -1,4 +1,19 @@
 {
+ "a-p-moller-capital-rachete-le-solde-d-arise-p-l-a-olam-pour-20261209": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1013594,
+    "chars": 1218,
+    "credits": 487,
+    "engine": "elevenlabs",
+    "file": "comprendre-ebac2eda19.mp3",
+    "hash": "ebac2eda19",
+    "model": "eleven_v4",
+    "seconds": 63,
+    "voice": "Patrick"
+   }
+  }
+ },
  "abu-dhabi-attire-les-grands-fonds-de-private-equity-malgre-l-20261106": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -85,6 +100,21 @@
    }
   }
  },
+ "airtel-money-premiers-resultats-apres-londres-et-action-sous-le-prix-d-introduction-20261026": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1009832,
+    "chars": 1268,
+    "credits": 507,
+    "engine": "elevenlabs",
+    "file": "comprendre-33a7a8ef6f.mp3",
+    "hash": "33a7a8ef6f",
+    "model": "eleven_v4",
+    "seconds": 63,
+    "voice": "Patrick"
+   }
+  }
+ },
  "anthropic-ipo": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "approfondir": {
@@ -107,6 +137,21 @@
     "hash": "96d2c492ae",
     "model": "eleven_v4",
     "seconds": 86,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "apis-partners-prend-une-participation-majoritaire-dans-korridor-fintech-logistique-20261123": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 922478,
+    "chars": 1113,
+    "credits": 445,
+    "engine": "elevenlabs",
+    "file": "comprendre-3d337989ac.mp3",
+    "hash": "3d337989ac",
+    "model": "eleven_v4",
+    "seconds": 58,
     "voice": "Patrick"
    }
   }
@@ -141,6 +186,21 @@
    }
   }
  },
+ "atlas-capital-private-equity-leve-677-m-mad-pour-un-premier-20261204": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 949646,
+    "chars": 1118,
+    "credits": 447,
+    "engine": "elevenlabs",
+    "file": "comprendre-f00c487656.mp3",
+    "hash": "f00c487656",
+    "model": "eleven_v4",
+    "seconds": 59,
+    "voice": "Patrick"
+   }
+  }
+ },
  "base-qui-samincit": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -152,6 +212,66 @@
     "hash": "2a78068366",
     "model": "eleven_v4",
     "seconds": 78,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 971380,
+    "chars": 1120,
+    "credits": 448,
+    "engine": "elevenlabs",
+    "file": "comprendre-bbfa7b982c.mp3",
+    "hash": "bbfa7b982c",
+    "model": "eleven_v4",
+    "seconds": 61,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1006070,
+    "chars": 1173,
+    "credits": 469,
+    "engine": "elevenlabs",
+    "file": "comprendre-6542ce8b85.mp3",
+    "hash": "6542ce8b85",
+    "model": "eleven_v4",
+    "seconds": 63,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "dpi-venture-capital-cloture-le-fonds-nclude-a-plus-de-112-m-20261027": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 811301,
+    "chars": 958,
+    "credits": 383,
+    "engine": "elevenlabs",
+    "file": "comprendre-bbf9ca2ed7.mp3",
+    "hash": "bbf9ca2ed7",
+    "model": "eleven_v4",
+    "seconds": 51,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "east-africa-foods-leve-environ-40-m-pour-sa-chaine-du-froid-20261007": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 953407,
+    "chars": 1176,
+    "credits": 470,
+    "engine": "elevenlabs",
+    "file": "comprendre-118c8b1c7a.mp3",
+    "hash": "118c8b1c7a",
+    "model": "eleven_v4",
+    "seconds": 60,
     "voice": "Patrick"
    }
   }
@@ -223,6 +343,21 @@
    }
   }
  },
+ "fed-l-inflation-pce-a-3-8-pour-cent-et-un-pib-revise-a-4-3-pour-cent-confortent-la-hausse-de-decembre-20261127": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 939197,
+    "chars": 1129,
+    "credits": 452,
+    "engine": "elevenlabs",
+    "file": "comprendre-8d3dae283a.mp3",
+    "hash": "8d3dae283a",
+    "model": "eleven_v4",
+    "seconds": 59,
+    "voice": "Patrick"
+   }
+  }
+ },
  "femmes-fondatrices": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -234,6 +369,21 @@
     "hash": "e8f24791dc",
     "model": "eleven_v4",
     "seconds": 62,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "first-circle-capital-boucle-26-millions-de-dollars-pour-la-fintech-africaine-20261118": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1064585,
+    "chars": 1185,
+    "credits": 474,
+    "engine": "elevenlabs",
+    "file": "comprendre-b41737bcd1.mp3",
+    "hash": "b41737bcd1",
+    "model": "eleven_v4",
+    "seconds": 67,
     "voice": "Patrick"
    }
   }
@@ -275,6 +425,171 @@
     "hash": "640101639e",
     "model": "eleven_v4",
     "seconds": 101,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "infinite-partners-boucle-son-fonds-core-equity-ii-a-2-8-md-z-20261006": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 953407,
+    "chars": 1148,
+    "credits": 459,
+    "engine": "elevenlabs",
+    "file": "comprendre-c1687d2b25.mp3",
+    "hash": "c1687d2b25",
+    "model": "eleven_v4",
+    "seconds": 60,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "kps-rachete-70-pour-cent-de-mm-packaging-sur-la-base-de-2-4-milliards-d-euros-20261109": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 949646,
+    "chars": 1141,
+    "credits": 456,
+    "engine": "elevenlabs",
+    "file": "comprendre-751a9554bd.mp3",
+    "hash": "751a9554bd",
+    "model": "eleven_v4",
+    "seconds": 59,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "l-afc-investit-306-m-dans-gridworks-developpeur-de-reseaux-e-20261208": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1008578,
+    "chars": 1253,
+    "credits": 501,
+    "engine": "elevenlabs",
+    "file": "comprendre-72c011d052.mp3",
+    "hash": "72c011d052",
+    "model": "eleven_v4",
+    "seconds": 63,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "l-afrique-du-sud-relance-son-appel-d-offres-de-2-000-mw-de-c-20261210": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 945884,
+    "chars": 1147,
+    "credits": 459,
+    "engine": "elevenlabs",
+    "file": "comprendre-1365cf5693.mp3",
+    "hash": "1365cf5693",
+    "model": "eleven_v4",
+    "seconds": 59,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "l-ifc-annonce-plus-de-500-millions-de-dollars-de-projets-a-l-africa-financial-summit-20261116": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1017355,
+    "chars": 1251,
+    "credits": 500,
+    "engine": "elevenlabs",
+    "file": "comprendre-8d02eb364e.mp3",
+    "hash": "8d02eb364e",
+    "model": "eleven_v4",
+    "seconds": 64,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "l-opep-reporte-a-juin-2027-sa-decision-sur-les-quotas-de-production-20261129": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 978903,
+    "chars": 1176,
+    "credits": 470,
+    "engine": "elevenlabs",
+    "file": "comprendre-77bd720375.mp3",
+    "hash": "77bd720375",
+    "model": "eleven_v4",
+    "seconds": 61,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 983918,
+    "chars": 1131,
+    "credits": 452,
+    "engine": "elevenlabs",
+    "file": "comprendre-de328d7e55.mp3",
+    "hash": "de328d7e55",
+    "model": "eleven_v4",
+    "seconds": 61,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 991860,
+    "chars": 1191,
+    "credits": 476,
+    "engine": "elevenlabs",
+    "file": "comprendre-8f01e5536f.mp3",
+    "hash": "8f01e5536f",
+    "model": "eleven_v4",
+    "seconds": 62,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-zambie-signe-l-accord-d-achat-d-electricite-de-la-central-20261208": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 790821,
+    "chars": 919,
+    "credits": 368,
+    "engine": "elevenlabs",
+    "file": "comprendre-b49e6d8194.mp3",
+    "hash": "b49e6d8194",
+    "model": "eleven_v4",
+    "seconds": 49,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "le-marocain-aba-life-signe-40-m-avec-admaius-pour-viser-la-l-20261024": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1026550,
+    "chars": 1161,
+    "credits": 464,
+    "engine": "elevenlabs",
+    "file": "comprendre-086b6feb45.mp3",
+    "hash": "086b6feb45",
+    "model": "eleven_v4",
+    "seconds": 64,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "les-chiffres-du-vc-africain-varient-du-simple-au-triple-20261109": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1073780,
+    "chars": 1265,
+    "credits": 506,
+    "engine": "elevenlabs",
+    "file": "comprendre-d360c625b1.mp3",
+    "hash": "d360c625b1",
+    "model": "eleven_v4",
+    "seconds": 67,
     "voice": "Patrick"
    }
   }
@@ -339,6 +654,21 @@
    }
   }
  },
+ "les-start-up-africaines-ont-depasse-2-md-leves-en-2026-mais-20261002": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1023625,
+    "chars": 1237,
+    "credits": 495,
+    "engine": "elevenlabs",
+    "file": "comprendre-46dfcafa83.mp3",
+    "hash": "46dfcafa83",
+    "model": "eleven_v4",
+    "seconds": 64,
+    "voice": "Patrick"
+   }
+  }
+ },
  "logistique-depasse-fintech": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -350,6 +680,66 @@
     "hash": "dc54239568",
     "model": "eleven_v4",
     "seconds": 77,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "lumepay-devoile-6-millions-de-dollars-et-ouvre-le-kenya-20261110": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1052046,
+    "chars": 1202,
+    "credits": 481,
+    "engine": "elevenlabs",
+    "file": "comprendre-d82fed763f.mp3",
+    "hash": "d82fed763f",
+    "model": "eleven_v4",
+    "seconds": 66,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "marsh-rachete-wilshire-aupres-de-cc-capital-et-motive-partners-20261110": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 872741,
+    "chars": 1043,
+    "credits": 417,
+    "engine": "elevenlabs",
+    "file": "comprendre-9141284273.mp3",
+    "hash": "9141284273",
+    "model": "eleven_v4",
+    "seconds": 55,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "marvell-rachete-lumentum-pour-115-milliards-de-dollars-20261102": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1070018,
+    "chars": 1286,
+    "credits": 514,
+    "engine": "elevenlabs",
+    "file": "comprendre-4f9a20f3d5.mp3",
+    "hash": "4f9a20f3d5",
+    "model": "eleven_v4",
+    "seconds": 67,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "mercor-leve-750-millions-de-dollars-a-20-milliards-de-valorisation-20261110": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1016101,
+    "chars": 1179,
+    "credits": 472,
+    "engine": "elevenlabs",
+    "file": "comprendre-1f696ee738.mp3",
+    "hash": "1f696ee738",
+    "model": "eleven_v4",
+    "seconds": 64,
     "voice": "Patrick"
    }
   }
@@ -384,6 +774,36 @@
    }
   }
  },
+ "mnt-halan-la-tranche-privee-de-son-ipo-souscrite-11-2-fois-a-20261014": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 889460,
+    "chars": 1051,
+    "credits": 420,
+    "engine": "elevenlabs",
+    "file": "comprendre-53362dac11.mp3",
+    "hash": "53362dac11",
+    "model": "eleven_v4",
+    "seconds": 56,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 934181,
+    "chars": 1114,
+    "credits": 446,
+    "engine": "elevenlabs",
+    "file": "comprendre-14f01941d6.mp3",
+    "hash": "14f01941d6",
+    "model": "eleven_v4",
+    "seconds": 58,
+    "voice": "Patrick"
+   }
+  }
+ },
  "moeve-vend-ses-actifs-petroliers-algeriens-a-pertamina-20261105": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -414,6 +834,36 @@
    }
   }
  },
+ "openai-rachete-pierre-computer-pour-integrer-un-stockage-git-a-codex-20261104": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 912447,
+    "chars": 1045,
+    "credits": 418,
+    "engine": "elevenlabs",
+    "file": "comprendre-8d4b35dc46.mp3",
+    "hash": "8d4b35dc46",
+    "model": "eleven_v4",
+    "seconds": 57,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "orange-ventures-recoit-250-millions-d-euros-dont-50-pour-l-afrique-et-le-moyen-orient-20261117": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1032820,
+    "chars": 1230,
+    "credits": 492,
+    "engine": "elevenlabs",
+    "file": "comprendre-ebe3dd77f4.mp3",
+    "hash": "ebe3dd77f4",
+    "model": "eleven_v4",
+    "seconds": 65,
+    "voice": "Patrick"
+   }
+  }
+ },
  "pe-sous-pression": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -425,6 +875,36 @@
     "hash": "712403bfcb",
     "model": "eleven_v4",
     "seconds": 86,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "petrole-le-brent-passe-brievement-sous-90-dollars-sur-l-espoir-d-une-desescalade-avec-l-iran-20261110": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 959677,
+    "chars": 1158,
+    "credits": 463,
+    "engine": "elevenlabs",
+    "file": "comprendre-936e685ec9.mp3",
+    "hash": "936e685ec9",
+    "model": "eleven_v4",
+    "seconds": 60,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "petrole-le-brent-recule-a-92-dollars-apres-une-hausse-surprise-des-stocks-americains-20261118": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 977649,
+    "chars": 1149,
+    "credits": 460,
+    "engine": "elevenlabs",
+    "file": "comprendre-fa3639d800.mp3",
+    "hash": "fa3639d800",
+    "model": "eleven_v4",
+    "seconds": 61,
     "voice": "Patrick"
    }
   }
@@ -455,6 +935,21 @@
     "hash": "5cc3ac524f",
     "model": "eleven_v4",
     "seconds": 48,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "raffinerie-dangote-introduction-en-bourse-cloturee-et-production-record-20261103": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 976395,
+    "chars": 1185,
+    "credits": 474,
+    "engine": "elevenlabs",
+    "file": "comprendre-9204f0f04a.mp3",
+    "hash": "9204f0f04a",
+    "model": "eleven_v4",
+    "seconds": 61,
     "voice": "Patrick"
    }
   }
@@ -541,6 +1036,36 @@
    }
   }
  },
+ "spe-capital-boucle-son-troisieme-fonds-de-private-equity-20261202": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 949646,
+    "chars": 1090,
+    "credits": 436,
+    "engine": "elevenlabs",
+    "file": "comprendre-bf861b92e1.mp3",
+    "hash": "bf861b92e1",
+    "model": "eleven_v4",
+    "seconds": 59,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "tanmiya-capital-boucle-son-deuxieme-fonds-a-130-m-avec-37-5-20261026": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 925404,
+    "chars": 1007,
+    "credits": 403,
+    "engine": "elevenlabs",
+    "file": "comprendre-0672446c94.mp3",
+    "hash": "0672446c94",
+    "model": "eleven_v4",
+    "seconds": 58,
+    "voice": "Patrick"
+   }
+  }
+ },
  "texas-un-moratoire-sur-les-data-centers-menace-13-3-gw-de-pr-20261106": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -552,6 +1077,36 @@
     "hash": "2a4ee51d51",
     "model": "eleven_v4",
     "seconds": 52,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "vodafone-obtient-433-m-de-l-ue-et-de-la-bei-pour-ses-reseaux-20261201": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 899491,
+    "chars": 1058,
+    "credits": 423,
+    "engine": "elevenlabs",
+    "file": "comprendre-11c408325b.mp3",
+    "hash": "11c408325b",
+    "model": "eleven_v4",
+    "seconds": 56,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "yoco-obtient-100-millions-de-dollars-de-credit-aupres-de-victory-park-20261109": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 911194,
+    "chars": 1121,
+    "credits": 448,
+    "engine": "elevenlabs",
+    "file": "comprendre-531cbbcddb.mp3",
+    "hash": "531cbbcddb",
+    "model": "eleven_v4",
+    "seconds": 57,
     "voice": "Patrick"
    }
   }
