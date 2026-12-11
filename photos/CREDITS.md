@@ -57,3 +57,7 @@ Toutes les images proviennent de Wikimedia Commons, sous licence libre (CC0, dom
 | mercor-leve-750-millions-de-dollar-view-of-financial-distr.jpg | Yair-haklai | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:View_of_Financial_District,_San_Francisco.jpg |
 | la-bei-envisage-85-m-dans-le-fonds-kigali-jpg.jpg | Dr Antoine R. Gasasira | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kigali.jpg |
 | la-zambie-signe-l-accord-d-achat-d-lusaka-zambia-cbd-kafu.jpg | Lupali | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lusaka,_Zambia_CBD_Kafue_Roundabout.jpg |
+| raffinerie-dangote-dredging-vessel-at-work-a.jpg | GodwinPaya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dredging_vessel_at_work_at_Dangote_refinery_site,_Lekki_Lagos_State,_Nigeria.jpg |
+| hardware-sans-chine-sz-hua-qiang-seg-electron.jpg | No machine-readable author provided. SAMZ assumed (based on copyright claims). | Domaine public | https://commons.wikimedia.org/wiki/File:SZ_Hua_Qiang_SEG_Electronics_Market_wd.JPG |
+| les-plus-gros-depensiers-virginia-tech-data-cent.jpg | Christopher Bowns | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg |
+| sagard-boucle-la-defense-paris-financia.jpg | Elementerre | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:La-defense-paris-financial.jpg |

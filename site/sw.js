@@ -1,6 +1,6 @@
-// Service worker de Moka : cache réseau-d'abord + rappels de lecture (Web Push). Modèle : tools/build_site.py remplace 067ea4c6d0.
-const C = "moka-067ea4c6d0";
-self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "data/articles.json?v=067ea4c6d0"]))); });
+// Service worker de Moka : cache réseau-d'abord + rappels de lecture (Web Push). Modèle : tools/build_site.py remplace 1496ee6dc3.
+const C = "moka-1496ee6dc3";
+self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(["./", "data/articles.json?v=1496ee6dc3"]))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);

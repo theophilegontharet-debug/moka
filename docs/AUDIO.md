@@ -109,3 +109,16 @@ C'est aussi la base du briefing quotidien narré.
 - Génération : modifier `audio/commande.json` (sur `main` après fusion) (`voix` gratuit, `estimer` gratuit, `generer` payant après accord). Une seule voix par commande ; une même demande n'est jamais rejouée ; MP3 réutilisés quand texte, voix et modèle sont identiques.
 - Crédits : registre `audio/phase.json` (plafond 10 000 pour la phase 1), solde vérifié avant chaque fichier, coût réel relevé après, arrêt sur anomalie. Le solde exact n'apparaît jamais dans les journaux publics.
 - Textes : règles communes (apostrophes, nombres, sigles, pauses, ton) ; fichiers facultatifs `<format>.elevenlabs.txt` / `<format>.google.txt` pour les ajustements propres à un moteur. Les balises d'expression ElevenLabs ne sont gardées que pour Eleven v4 ; les pauses Chirp deviennent de la ponctuation pour ElevenLabs.
+
+
+## État au 11 décembre 2026 : Patrick, voix unique
+
+- **Une seule voix : Patrick** (ElevenLabs, `eleven_v4`). Google Chirp, les autres voix ElevenLabs, leurs MP3, les pages d'essais et
+  tout repli sur une voix de l'appareil ont été supprimés. Un article sans MP3 n'a pas de bouton d'écoute : jamais une autre voix.
+- **Cache durable** : les MP3 sont des fichiers du dépôt (`site/audio/<article>/<format>-<empreinte>.mp3`), servis en
+  `Cache-Control: immutable`. L'empreinte combine voix, modèle et texte : un texte inchangé n'est jamais régénéré ni repayé.
+- **Budget** (`audio/budget.json`) : le solde réel du compte est lu avant chaque requête ; une **réserve** (15 000 crédits) n'est jamais
+  entamée, pour les publications jusqu'au prochain renouvellement (8 du mois). Hors budget : pas d'audio pour l'instant.
+- **Ordre** : les plus récents d'abord (ordre des articles dans `audio/commande.json`), puis on remonte dans l'historique.
+- **Synchronisation** : `.github/workflows/audio-solde.yml` relève le solde chaque 9 du mois (gratuit) dans `audio/solde.json`.
+- **Nouveaux articles** : rédiger le script oral dans `audio/scripts-v2/<article>/comprendre.txt`, lancer le mode `estimer`, puis `generer`.

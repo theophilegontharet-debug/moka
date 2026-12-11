@@ -1,0 +1,45 @@
+name: Photos automatiques des nouveaux articles
+
+# Se lance quand de nouveaux articles arrivent (data/auto-*.json) ou à la demande. Cherche une photo libre pour chaque
+# article sans photo : Wikimedia Commons, puis Unsplash, Pexels, Pixabay, Openverse et Flickr si leurs clés sont dans
+# les secrets GitHub (UNSPLASH_ACCESS_KEY, PEXELS_API_KEY, PIXABAY_API_KEY, OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET,
+# FLICKR_API_KEY). Sans clé, la source est simplement ignorée. Les photos ajoutées sont listées dans data/photos-a-verifier.json.
+on:
+  push:
+    branches: [main]
+    paths: ["data/auto-*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photos-auto
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - name: Chercher les photos
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
+          FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+        run: python3 tools/images/enrich.py
+      - name: Reconstruire et publier
+        run: |
+          python3 tools/build_site.py
+          git config user.name "moka-photos[bot]"
+          git config user.email "moka-photos@users.noreply.github.com"
+          git add -A photos data/photos.json data/photos-a-verifier.json site
+          git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
+          git commit -m "Photos automatiques"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -189,6 +189,8 @@ except EngineError as e:
         if not x["reuse"] and not (root / "site/audio" / x["art"] / f"{x['fmt']}-{x['hash']}.mp3").exists(): print(f"  reste à faire : {x['art']}/{x['fmt']}")
     sys.exit(1)
 fin = el_subscription(); phase["cycle"]["utilises"] = fin["used"]
+(root / "audio/solde.json").write_text(json.dumps({**fin, "reste": (fin["limit"] or 0) - (fin["used"] or 0),
+    "releve_le": __import__("time").strftime("%Y-%m-%dT%H:%M:%SZ", __import__("time").gmtime())}, indent=1))
 save()
 print("Terminé : réserve préservée.")
 for x in restants: print(f"  reste à faire : {x['art']}/{x['fmt']}")
