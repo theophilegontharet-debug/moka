@@ -1,0 +1,1521 @@
+[
+ {
+  "id": "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 76,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-01",
+  "event_date": "2026-10-01",
+  "event_label": "1er octobre 2026",
+  "title": "MNT-Halan lance son introduction en Bourse au Caire : 20 % du capital en vente",
+  "dek": "La fintech égyptienne propose 320 millions d'actions existantes à des investisseurs institutionnels et particuliers. CIB s'engage comme investisseur d'ancrage.",
+  "brief": "MNT-Halan a annoncé le 1er octobre son introduction sur la Bourse égyptienne (EGX) : 320 millions d'actions, soit 20 % du capital, vendues par l'actionnaire MNT Investments B.V., sans émission d'actions nouvelles. La cotation était attendue avant fin octobre.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'offre est entièrement secondaire : l'argent va aux vendeurs, pas à l'entreprise. Elle s'adresse aux institutionnels et aux particuliers. Selon EnterpriseAM, c'est la seule introduction en Bourse en cours dans la région à ce moment."
+   },
+   {
+    "h": null,
+    "p": "La banque CIB s'est engagée, par un accord daté du 24 septembre, à acheter jusqu'à environ 37 M$ (2 Md EGP) d'actions dans la tranche internationale, selon Lucidity Insights ; d'autres sources citent 38,23 M$. Ce serait la première fois qu'une banque commerciale entre au capital de la société. MNT-Halan est devenue une licorne en 2023, après l'entrée de Chimera pour 200 M$."
+   }
+  ],
+  "figures": [
+   {
+    "v": "20 %",
+    "l": "du capital proposé",
+    "n": "320 M d'actions existantes"
+   },
+   {
+    "v": "≈ 37 M$",
+    "l": "engagés par CIB",
+    "n": "jusqu'à 2 Md EGP"
+   },
+   {
+    "v": "1,4 Md$",
+    "l": "valorisation annoncée en juin",
+    "n": "selon Dealroom"
+   },
+   {
+    "v": "Octobre",
+    "l": "cotation attendue",
+    "n": "avant fin du mois"
+   }
+  ],
+  "moka_context": "Une offre « secondaire » vend des actions déjà existantes : le vendeur encaisse, l'entreprise ne reçoit rien. À l'inverse, une offre primaire crée des actions nouvelles qui financent la société.",
+  "why": "C'est un test pour les introductions africaines hors Afrique du Sud : une grosse fintech cote au Caire à un moment où la région est quasi sans autre IPO. La demande de l'offre dira si les investisseurs étrangers reviennent à l'EGX.",
+  "unknowns": [
+   "Le montant exact de l'engagement de CIB varie selon les sources (37,34 M$ ou 38,23 M$) et dépend du prix final",
+   "Le prix de l'offre n'était pas fixé à la date de l'annonce"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "EnterpriseAM : MNT-Halan lance son IPO, 20 % à vendre",
+    "date": "2026-10-01",
+    "web": "https://enterpriseam.com/egypt/2026/10/01/mnt-halan-kicks-off-blockbuster-ipo-with-20-up-for-grabs/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Lucidity Insights : CIB engage 37 M$ dans l'IPO de MNT-Halan",
+    "date": "2026-10-01",
+    "web": "https://lucidityinsights.com/news/cib-commits-us37m-mnt-halan",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Billionaires Africa : MNT-Halan vend 20 % au Caire",
+    "date": "2026-10-01",
+    "web": "https://www.billionaires.africa/2026/10/01/egypts-fintech-unicorn-mnt-halan-to-sell-20-stake-in-cairo-ipo/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "afrique-bilan-2026"
+  ],
+  "tags": [
+   "IPO",
+   "Fintech",
+   "Égypte",
+   "EGX"
+  ],
+  "entities": [
+   "MNT-Halan",
+   "MNT Investments B.V.",
+   "CIB",
+   "Mounir Nakhla"
+  ],
+  "cover": {
+   "big": "20 %",
+   "small": "MNT-Halan"
+  },
+  "explain": [
+   {
+    "q": "Que veut dire « investisseur d'ancrage » ?",
+    "a": "C'est un grand investisseur qui s'engage à l'avance à acheter des titres, ce qui rassure les autres acheteurs. Ici, CIB joue ce rôle pour la tranche internationale."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "320 M d'actions (20 %) en vente, offre entièrement secondaire.",
+     "CIB s'engage pour environ 37 M$.",
+     "Cotation attendue avant fin octobre."
+    ],
+    "why": "Une grande fintech égyptienne teste la Bourse du Caire.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'offre",
+      "refs": [
+       "eam",
+       "li",
+       "ba"
+      ],
+      "p": [
+       "MNT Tech Holding for Financial Investments, filiale égyptienne du groupe MNT-Halan, a annoncé sa cotation sur l'EGX. Son actionnaire MNT Investments B.V. vendra 320 millions d'actions, soit 20 % du capital, à des investisseurs institutionnels et particuliers. L'offre est entièrement secondaire.",
+       "La cotation était attendue avant la fin d'octobre, sous réserve des autorisations."
+      ]
+     },
+     {
+      "h": "Les engagements",
+      "refs": [
+       "eam",
+       "li",
+       "ba"
+      ],
+      "p": [
+       "CIB s'est engagée par un accord du 24 septembre à acheter des actions dans la tranche internationale pour environ 37 M$. Selon Billionaires Africa, c'est la première fois qu'une banque commerciale prend une participation au capital. Le montant exact dépend du prix final de l'offre."
+      ]
+     }
+    ],
+    "limits": [
+     "Les montants en dollars de l'engagement de CIB diffèrent d'une source à l'autre.",
+     "Le prix de l'offre n'est pas connu dans ces sources."
+    ],
+    "sources": [
+     {
+      "id": "eam",
+      "name": "EnterpriseAM : MNT-Halan lance son IPO, 20 % à vendre",
+      "url": "https://enterpriseam.com/egypt/2026/10/01/mnt-halan-kicks-off-blockbuster-ipo-with-20-up-for-grabs/",
+      "date": "2026-10-01"
+     },
+     {
+      "id": "li",
+      "name": "Lucidity Insights : CIB engage 37 M$ dans l'IPO de MNT-Halan",
+      "url": "https://lucidityinsights.com/news/cib-commits-us37m-mnt-halan",
+      "date": "2026-10-01"
+     },
+     {
+      "id": "ba",
+      "name": "Billionaires Africa : MNT-Halan vend 20 % au Caire",
+      "url": "https://www.billionaires.africa/2026/10/01/egypts-fintech-unicorn-mnt-halan-to-sell-20-stake-in-cairo-ipo/",
+      "date": "2026-10-01"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "les-start-up-africaines-ont-depasse-2-md-leves-en-2026-mais-20261002",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 72,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-02",
+  "event_date": "2026-10-02",
+  "event_label": "2 octobre 2026",
+  "title": "Les start-up africaines ont dépassé 2 Md$ levés en 2026, mais l'été a été porté par quelques gros tours",
+  "dek": "Le seuil a été franchi à la troisième semaine de septembre. Août a atteint 455 M$, dont 84 % pour les cinq plus gros tours, avec un Nigeria très dominant.",
+  "brief": "Selon Africa: The Big Deal, cité par FurtherAfrica le 2 octobre, les start-up africaines ont franchi 2 Md$ levés en 2026 (hors sorties) pendant la troisième semaine de septembre. Sur les huit premiers mois, le total est de 1,92 Md$, soit environ 9 % de moins qu'un an plus tôt.",
+  "body": [
+   {
+    "h": null,
+    "p": "Août a réuni 455 M$ sur 31 opérations, contre 102 M$ en juillet. Les cinq plus gros tours pèsent 84 % du mois, avec Moove (250 M$ en série C) en tête, puis Jumia (50 M$). Le Nigeria capte environ 364 M$, soit près de 80 %, et le Nigeria, l'Égypte, le Kenya et l'Afrique du Sud ensemble 99,5 %."
+   },
+   {
+    "h": null,
+    "p": "Le nombre d'entreprises financées recule : de 332 à 269 sur huit mois pour les tours d'au moins 100 000 $, et les investisseurs actifs de 368 à 288. Les fonds propres, eux, progressent de 23 % à 1,35 Md$. La projection d'un total proche de 3 Md$ sur l'année reste conditionnelle."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2 Md$",
+    "l": "franchis en 2026",
+    "n": "troisième semaine de septembre"
+   },
+   {
+    "v": "455 M$",
+    "l": "levés en août",
+    "n": "31 opérations"
+   },
+   {
+    "v": "84 %",
+    "l": "part des 5 plus gros tours d'août",
+    "n": "Moove : 250 M$"
+   },
+   {
+    "v": "−19 %",
+    "l": "start-up financées",
+    "n": "269 contre 332"
+   }
+  ],
+  "moka_context": "Africa: The Big Deal recense les levées d'au moins 100 000 $ des start-up africaines, hors sorties. C'est la référence la plus citée, mais d'autres suivis (TechCabal, Launch Base) donnent d'autres totaux.",
+  "why": "Le total progresse grâce à quelques très gros tours, alors que le nombre de start-up financées baisse. Cela indique un marché plus concentré, plus dur pour les jeunes entreprises.",
+  "unknowns": [
+   "Les dates précises des tours de Yellow Card (40 M$) et de Moment (22 M$) ne sont pas données",
+   "Le chiffre de 3 Md$ est une projection de l'industrie"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "FurtherAfrica : les start-up africaines dépassent 2 Md$",
+    "date": "2026-10-02",
+    "web": "https://furtherafrica.com/2026/10/02/african-start-up-funding-tops-2bn-after-strong-summer/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Africa.com : les start-up africaines passent 2 Md$",
+    "date": "2026-10-02",
+    "web": "https://africa.com/business/africas-startups-clear-2-billion-and-the-year-is-not-finished",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "les-chiffres-du-vc-africain-varient-du-simple-au-triple-20261109"
+  ],
+  "tags": [
+   "Capital-risque",
+   "Levées de fonds",
+   "Concentration",
+   "Nigeria"
+  ],
+  "entities": [
+   "Africa: The Big Deal",
+   "Moove",
+   "Jumia",
+   "Yellow Card"
+  ],
+  "cover": {
+   "big": "2 Md$",
+   "small": "Start-up africaines"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi parler de concentration ?",
+    "a": "Parce que quelques tours énormes dominent le total, ce qui peut masquer une baisse du nombre d'entreprises financées."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Plus de 2 Md$ levés en 2026 dès la mi-septembre.",
+     "Août : 455 M$, dont 84 % pour cinq tours.",
+     "Moins de start-up financées : 269 contre 332."
+    ],
+    "why": "Un total correct qui cache un marché de plus en plus concentré.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Le seuil franchi",
+      "refs": [
+       "fa",
+       "ac"
+      ],
+      "p": [
+       "Les start-up africaines ont dépassé 2 Md$ levés en 2026 pendant la troisième semaine de septembre, hors sorties, selon Africa: The Big Deal. L'article de FurtherAfrica rappelle que 2025 avait passé ce seuil en août et 2024 en décembre."
+      ]
+     },
+     {
+      "h": "Un été tiré par quelques tours",
+      "refs": [
+       "fa",
+       "ac"
+      ],
+      "p": [
+       "En août, 455 M$ ont été levés sur 31 opérations, plus de deux fois la moyenne des douze mois précédents. Cinq tours font 84 % du total, dont Moove (250 M$) et Jumia (50 M$). Le Nigeria concentre environ 80 % du mois."
+      ]
+     }
+    ],
+    "limits": [
+     "Les chiffres des différents trackers divergent.",
+     "Le sondage ne précise pas les dates de certains tours cités."
+    ],
+    "sources": [
+     {
+      "id": "fa",
+      "name": "FurtherAfrica : les start-up africaines dépassent 2 Md$",
+      "url": "https://furtherafrica.com/2026/10/02/african-start-up-funding-tops-2bn-after-strong-summer/",
+      "date": "2026-10-02"
+     },
+     {
+      "id": "ac",
+      "name": "Africa.com : les start-up africaines passent 2 Md$",
+      "url": "https://africa.com/business/africas-startups-clear-2-billion-and-the-year-is-not-finished",
+      "date": "2026-10-02"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 2 sources."
+   }
+  }
+ },
+ {
+  "id": "infinite-partners-boucle-son-fonds-core-equity-ii-a-2-8-md-z-20261006",
+  "category": "capital",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-06",
+  "event_date": "2026-10-06",
+  "event_label": "6 octobre 2026",
+  "title": "Infinite Partners boucle son fonds Core Equity II à 2,8 Md ZAR, au-dessus de l'objectif",
+  "dek": "Le gérant sud-africain a levé 2,8 Md ZAR (environ 170 M$) auprès d'investisseurs institutionnels locaux, contre 2,5 Md ZAR visés.",
+  "brief": "Infinite Partners a annoncé le 6 octobre la clôture finale de son Core Equity Fund II à 2,8 milliards de rands (environ 169,8 M$), au-dessus de l'objectif de 2,5 milliards (151,6 M$). Le fonds finance des entreprises moyennes sud-africaines.",
+  "body": [
+   {
+    "h": null,
+    "p": "Les investisseurs sont des fonds de pension, des assureurs, des gestionnaires d'actifs et des banques sud-africains, d'après The Next Africa, qui indique que le fonds est entièrement soutenu par des institutions locales. Le fonds apporte du capital de croissance et de remplacement, avec des tickets de 100 à 500 millions de rands (6,1 à 30,3 M$)."
+   },
+   {
+    "h": null,
+    "p": "Le fonds a pour l'instant deux investissements : e4, éditeur de logiciels pour la banque et l'immobilier, et CYNK, qui détient des actifs d'infrastructure numérique. Edward Pitsi, cofondateur et directeur général, dit viser des entreprises de qualité avec des facteurs porteurs identifiables."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2,8 Md ZAR",
+    "l": "levés à la clôture finale",
+    "n": "≈ 169,8 M$"
+   },
+   {
+    "v": "2,5 Md ZAR",
+    "l": "objectif",
+    "n": "≈ 151,6 M$"
+   },
+   {
+    "v": "100–500 M ZAR",
+    "l": "par société",
+    "n": "≈ 6,1 à 30,3 M$"
+   },
+   {
+    "v": "2",
+    "l": "investissements à ce jour",
+    "n": "e4 et CYNK"
+   }
+  ],
+  "moka_context": "Le capital de remplacement rachète des parts à des actionnaires existants plutôt que de financer de nouvelles actions. Il est courant dans les entreprises moyennes.",
+  "why": "Un fonds sud-africain boucle au-dessus de sa cible avec uniquement des capitaux locaux. Cela contraste avec l'Afrique de l'Est ou de l'Ouest, où les fonds dépendent plus des institutions de financement du développement.",
+  "unknowns": [
+   "Le montant exact en dollars dépend du taux de change retenu par chaque source (168 M$ ou 169,8 M$)"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : le fonds d'Infinite Partners atteint sa clôture finale",
+    "date": "2026-10-06",
+    "web": "https://www.africaprivateequitynews.com/p/infinite-partners-fund-reaches-final",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "The Next Africa : Infinite Partners clôture un fonds de 168 M$",
+    "date": "2026-10-06",
+    "web": "https://magazine.thenextafrica.com/infinite-partners-closes-168-million-private-equity-fund/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "kps-rachete-70-pour-cent-de-mm-packaging-sur-la-base-de-2-4-milliards-d-euros-20261109"
+  ],
+  "tags": [
+   "Private equity",
+   "Afrique du Sud",
+   "Levée de fonds",
+   "Mid-market"
+  ],
+  "entities": [
+   "Infinite Partners",
+   "Edward Pitsi",
+   "e4",
+   "CYNK"
+  ],
+  "cover": {
+   "big": "2,8 Md ZAR",
+   "small": "Infinite Partners"
+  },
+  "explain": [
+   {
+    "q": "Que signifie « clôture finale » ?",
+    "a": "C'est la fin de la collecte de capitaux : le gérant ne peut plus accepter de nouveaux investisseurs dans ce fonds."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Clôture finale à 2,8 Md ZAR, au-dessus de 2,5 Md ZAR visés.",
+     "Investisseurs : institutions sud-africaines.",
+     "Deux investissements déjà réalisés : e4 et CYNK."
+    ],
+    "why": "Un fonds local dépasse son objectif avec des capitaux domestiques.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "apen",
+       "tna"
+      ],
+      "p": [
+       "Infinite Partners a clôturé Infinite Partners Core Equity Fund II à 2,8 milliards de rands, au-dessus de l'objectif de 2,5 milliards. Les investisseurs sont des fonds de pension, assureurs, gestionnaires d'actifs et banques."
+      ]
+     },
+     {
+      "h": "La stratégie",
+      "refs": [
+       "apen",
+       "tna"
+      ],
+      "p": [
+       "Le fonds apporte du capital de croissance et de remplacement à des entreprises moyennes sud-africaines établies, avec des tickets de 100 à 500 millions de rands. Deux investissements ont été réalisés : e4 (logiciels bancaires et immobiliers) et CYNK (infrastructures numériques)."
+      ]
+     }
+    ],
+    "limits": [
+     "Les deux sources donnent des montants en dollars légèrement différents.",
+     "L'article d'origine ne mentionne pas le fonds précédent."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : le fonds d'Infinite Partners atteint sa clôture finale",
+      "url": "https://www.africaprivateequitynews.com/p/infinite-partners-fund-reaches-final",
+      "date": "2026-10-06"
+     },
+     {
+      "id": "tna",
+      "name": "The Next Africa : Infinite Partners clôture un fonds de 168 M$",
+      "url": "https://magazine.thenextafrica.com/infinite-partners-closes-168-million-private-equity-fund/",
+      "date": "2026-10-06"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 2 sources."
+   }
+  }
+ },
+ {
+  "id": "east-africa-foods-leve-environ-40-m-pour-sa-chaine-du-froid-20261007",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 70,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-07",
+  "event_date": "2026-10-07",
+  "event_label": "7 octobre 2026",
+  "title": "East Africa Foods lève environ 40 M$ pour sa chaîne du froid tanzanienne",
+  "dek": "Dont 26 M$ de série B menés par InfraCo (PIDG), avec Oikocredit et FMO, et 14 M$ de dette. Le but : stockage, camions et expansion au Kenya.",
+  "brief": "La société tanzanienne East Africa Foods a annoncé environ 40 M$ de financement, dont une série B de 26 M$ en fonds propres menée par InfraCo, la branche de PIDG, avec Oikocredit et FMO. Le reste vient de dette, notamment 14 M$ de la fondation Schmidt Family.",
+  "body": [
+   {
+    "h": null,
+    "p": "Les actionnaires existants ARAF, Goodwell, Africa Eats et FINCA ont réinvesti. L'argent finance le stockage au froid, des camions, la transformation, la distribution numérique et une expansion au Kenya. EKTA Partners a conseillé l'opération."
+   },
+   {
+    "h": null,
+    "p": "La société achète à plus de 28 000 petits agriculteurs enregistrés et fournit plus de 10 000 détaillants urbains. Elle veut réduire les pertes après récolte, qui peuvent atteindre 40 % de la production au Kenya et en Tanzanie. Elle dit pouvoir toucher jusqu'à 100 000 agriculteurs, dont 45 % de femmes."
+   }
+  ],
+  "figures": [
+   {
+    "v": "≈ 40 M$",
+    "l": "levés au total",
+    "n": "fonds propres et dette"
+   },
+   {
+    "v": "26 M$",
+    "l": "série B en fonds propres",
+    "n": "menée par InfraCo"
+   },
+   {
+    "v": "28 000",
+    "l": "petits agriculteurs fournisseurs",
+    "n": "enregistrés"
+   },
+   {
+    "v": "40 %",
+    "l": "pertes après récolte possibles",
+    "n": "Kenya et Tanzanie"
+   }
+  ],
+  "moka_context": "Un financement mixte (« blended ») associe fonds propres, dette et institutions de développement. Il convient à des activités qui demandent beaucoup d'actifs, comme les chambres froides et les camions.",
+  "why": "C'est l'une des plus grosses opérations d'octobre hors des quatre grands marchés (Nigeria, Égypte, Kenya, Afrique du Sud). Elle montre que le financement des chaînes agricoles passe surtout par des institutions de développement.",
+  "unknowns": [
+   "Le calendrier du déploiement au Kenya n'est pas précisé",
+   "La valorisation n'est pas publiée"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : East Africa Foods lève 40 M$",
+    "date": "2026-10-07",
+    "web": "https://www.africaprivateequitynews.com/p/east-africa-foods-raises-40m",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Food Business Africa : East Africa Foods lève 40 M$",
+    "date": "2026-10-07",
+    "web": "https://www.foodbusinessmea.com/tanzanias-east-africa-foods-raises-us40m-to-expand-its-supply-chain/?ref=flavorist.com",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Tech in Africa : InfraCo mène une série B de 26 M$",
+    "date": "2026-10-07",
+    "web": "https://www.techinafrica.com/?p=42189",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028"
+  ],
+  "tags": [
+   "Agritech",
+   "Série B",
+   "Tanzanie",
+   "Chaîne du froid"
+  ],
+  "entities": [
+   "East Africa Foods",
+   "PIDG",
+   "InfraCo",
+   "Oikocredit",
+   "FMO"
+  ],
+  "cover": {
+   "big": "≈ 40 M$",
+   "small": "East Africa Foods"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi la chaîne du froid compte-t-elle ?",
+    "a": "Une grande partie des pertes de nourriture a lieu après la récolte, faute de stockage, de tri et de transport adaptés, selon l'entreprise."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Environ 40 M$ levés, dont 26 M$ de série B.",
+     "InfraCo (PIDG) mène, avec Oikocredit et FMO.",
+     "Cible : stockage, camions et Kenya."
+    ],
+    "why": "Un tour largement porté par des institutions de développement.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'opération",
+      "refs": [
+       "apen",
+       "fbm",
+       "tia"
+      ],
+      "p": [
+       "East Africa Foods, basée à Dar es Salaam, a levé environ 40 M$ : 26 M$ de série B menée par InfraCo (PIDG) avec Oikocredit et FMO, et de la dette, dont 14 M$ de la fondation Schmidt Family. ARAF, Goodwell, Africa Eats et FINCA ont réinvesti."
+      ]
+     },
+     {
+      "h": "L'usage des fonds",
+      "refs": [
+       "apen",
+       "fbm",
+       "tia"
+      ],
+      "p": [
+       "L'argent doit financer la chaîne d'approvisionnement : stockage au froid, camions, transformation, distribution numérique et expansion au Kenya. La société sourcait auprès de plus de 28 000 petits agriculteurs enregistrés."
+      ]
+     }
+    ],
+    "limits": [
+     "Plusieurs sources reprennent le même communiqué.",
+     "Les montants de dette varient légèrement selon les sources."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : East Africa Foods lève 40 M$",
+      "url": "https://www.africaprivateequitynews.com/p/east-africa-foods-raises-40m",
+      "date": "2026-10-07"
+     },
+     {
+      "id": "fbm",
+      "name": "Food Business Africa : East Africa Foods lève 40 M$",
+      "url": "https://www.foodbusinessmea.com/tanzanias-east-africa-foods-raises-us40m-to-expand-its-supply-chain/?ref=flavorist.com",
+      "date": "2026-10-07"
+     },
+     {
+      "id": "tia",
+      "name": "Tech in Africa : InfraCo mène une série B de 26 M$",
+      "url": "https://www.techinafrica.com/?p=42189",
+      "date": "2026-10-07"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "mnt-halan-la-tranche-privee-de-son-ipo-souscrite-11-2-fois-a-20261014",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 74,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-14",
+  "event_date": "2026-10-14",
+  "event_label": "14 octobre 2026",
+  "title": "MNT-Halan : la tranche privée de son IPO souscrite 11,2 fois à 24,50 EGP",
+  "dek": "Le prix de l'offre est fixé à 24,50 EGP par action. La tranche institutionnelle représente 272 millions des 320 millions d'actions vendues.",
+  "brief": "MNT-Halan a clos le 14 octobre la souscription de la tranche privée de son introduction en Bourse au Caire, souscrite 11,2 fois au prix de 24,50 livres égyptiennes l'action, selon Arab Finance.",
+  "body": [
+   {
+    "h": null,
+    "p": "Sur les 320 millions d'actions vendues (20 % du capital), 272 millions vont à la tranche privée et 48 millions à la tranche publique. L'offre est entièrement secondaire, vendue par MNT Investments B.V."
+   },
+   {
+    "h": null,
+    "p": "Le groupe dit avoir servi environ 7,9 millions de clients depuis ses débuts, dont environ 1,9 million de clients actifs, et décaissé plus de 178 Md EGP de financements au 30 juin. La cotation a démarré le 19 ou 20 octobre sous le symbole HALN.CA, d'après les communiqués relayés."
+   }
+  ],
+  "figures": [
+   {
+    "v": "11,2×",
+    "l": "souscription de la tranche privée",
+    "n": "prix de 24,50 EGP"
+   },
+   {
+    "v": "272 M / 48 M",
+    "l": "actions : tranche privée / publique",
+    "n": "sur 320 M"
+   },
+   {
+    "v": "7,9 M",
+    "l": "clients servis depuis la création",
+    "n": "≈ 1,9 M actifs"
+   },
+   {
+    "v": "178 Md EGP",
+    "l": "de financements décaissés",
+    "n": "au 30 juin"
+   }
+  ],
+  "moka_context": "Une offre « sursouscrite » 11 fois signifie que la demande dépasse onze fois les actions proposées. Les ordres sont alors servis en partie seulement.",
+  "why": "Une demande élevée dans une région où peu d'IPO ont lieu est un signal pour d'autres candidats à la cotation à l'EGX.",
+  "unknowns": [
+   "Le détail de la souscription de la tranche publique n'est pas dans cette source",
+   "L'EGP 7,84 Md de produit total cité par EFG Hermes n'a pas été recoupé"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Arab Finance : la tranche privée de l'IPO de MNT-Halan sursouscrite 11,2 fois",
+    "date": "2026-10-14",
+    "web": "https://arabfinance.com/en/news/newdetails/mnt-halan-private-ipo-tranche-closes",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Arab Finance : MNT-Halan débute sa cotation sur l'EGX",
+    "date": "2026-10-14",
+    "web": "https://arabfinance.com/en/news/newdetails/mnt-halan-begins-trading-on-egx-after-strong-ipo-demand",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Wamda : MNT-Halan termine son IPO, 41 500 ordres de particuliers",
+    "date": "2026-10-14",
+    "web": "https://www.wamda.com/2026/10/mnt-halan-completes-ipo-retail-tranche-attracts-41500-subscription-orders",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "afrique-bilan-2026"
+  ],
+  "tags": [
+   "IPO",
+   "Fintech",
+   "Égypte",
+   "EGX"
+  ],
+  "entities": [
+   "MNT-Halan",
+   "MNT Investments B.V.",
+   "EFG Hermes"
+  ],
+  "cover": {
+   "big": "11,2×",
+   "small": "IPO MNT-Halan"
+  },
+  "explain": [
+   {
+    "q": "Que sont les tranches privée et publique ?",
+    "a": "La tranche privée vise les investisseurs institutionnels, la tranche publique les particuliers."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Tranche privée souscrite 11,2 fois à 24,50 EGP.",
+     "272 M d'actions en tranche privée, 48 M en tranche publique.",
+     "Cotation sous le symbole HALN.CA."
+    ],
+    "why": "Une forte demande pour la première grande IPO fintech du Caire de l'année.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "La demande",
+      "refs": [
+       "af1",
+       "af2",
+       "wam"
+      ],
+      "p": [
+       "La tranche privée de l'IPO de MNT-Halan a été souscrite 11,2 fois au prix de 24,50 EGP par action. L'offre porte sur 320 millions d'actions existantes, soit 20 % du capital, dont 272 millions pour la tranche privée et 48 millions pour la tranche publique."
+      ]
+     },
+     {
+      "h": "L'entreprise",
+      "refs": [
+       "af1",
+       "af2",
+       "wam"
+      ],
+      "p": [
+       "MNT-Halan, par ses filiales Halan et Tasaheel, a servi environ 7,9 millions de clients depuis sa création et décaissé plus de 178 Md EGP au 30 juin. Wamda rapporte plus de 41 500 ordres dans la tranche de détail."
+      ]
+     }
+    ],
+    "limits": [
+     "Les trois sources viennent des communiqués du groupe et de ses banques.",
+     "Le produit total de l'offre n'est pas recoupé."
+    ],
+    "sources": [
+     {
+      "id": "af1",
+      "name": "Arab Finance : la tranche privée de l'IPO de MNT-Halan sursouscrite 11,2 fois",
+      "url": "https://arabfinance.com/en/news/newdetails/mnt-halan-private-ipo-tranche-closes",
+      "date": "2026-10-14"
+     },
+     {
+      "id": "af2",
+      "name": "Arab Finance : MNT-Halan débute sa cotation sur l'EGX",
+      "url": "https://arabfinance.com/en/news/newdetails/mnt-halan-begins-trading-on-egx-after-strong-ipo-demand",
+      "date": "2026-10-14"
+     },
+     {
+      "id": "wam",
+      "name": "Wamda : MNT-Halan termine son IPO, 41 500 ordres de particuliers",
+      "url": "https://www.wamda.com/2026/10/mnt-halan-completes-ipo-retail-tranche-attracts-41500-subscription-orders",
+      "date": "2026-10-14"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018",
+  "category": "capital",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-18",
+  "event_date": "2026-10-18",
+  "event_label": "18 octobre 2026",
+  "title": "La BEI envisage 85 M$ dans le fonds Virunga Africa Fund II d'Admaius",
+  "dek": "Le fonds panafricain vise 500 M$ et se concentre sur l'Afrique du Nord. L'IFC avait déjà approuvé en juin un engagement pouvant aller jusqu'à 25 M$.",
+  "brief": "La Banque européenne d'investissement a divulgué un investissement proposé de 85 M$ (76 M€) dans Virunga Africa Fund II, fonds de capital-croissance de 500 M$ géré par Admaius Capital Partners, selon Africa Private Equity News. L'article d'Innovation Village date du 20 octobre.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'engagement de 85 M$ représenterait environ 17 % de la taille cible du fonds. Le fonds vise de grandes et moyennes entreprises africaines dans la santé, l'éducation, les biens de grande consommation, les infrastructures numériques et les services financiers."
+   },
+   {
+    "h": null,
+    "p": "Admaius avait lancé le fonds en mai avec une cible de 500 M$ sur cinq marchés : Égypte, Kenya, Maroc, Rwanda et Afrique du Sud. L'IFC a approuvé en juin un investissement pouvant atteindre 25 M$. Le premier fonds, Virunga Africa Fund I, compte environ 280 M$ d'engagements et huit sociétés."
+   }
+  ],
+  "figures": [
+   {
+    "v": "85 M$",
+    "l": "engagement proposé de la BEI",
+    "n": "≈ 76 M€"
+   },
+   {
+    "v": "500 M$",
+    "l": "taille cible du fonds",
+    "n": "Virunga Africa Fund II"
+   },
+   {
+    "v": "≈ 17 %",
+    "l": "part de la BEI dans la cible",
+    "n": ""
+   },
+   {
+    "v": "25 M$",
+    "l": "IFC, au plus",
+    "n": "approuvé en juin"
+   }
+  ],
+  "moka_context": "Un engagement « proposé » n'est pas encore signé : la BEI publie ses projets avant la décision finale de son conseil.",
+  "why": "Si la BEI et l'IFC s'engagent, les institutions de développement apporteraient plus d'un cinquième de la cible avant la clôture. Admaius, installé à Kigali, devient un acteur important en Afrique du Nord et de l'Est.",
+  "unknowns": [
+   "L'engagement n'est pas encore approuvé",
+   "Le montant déjà levé par le fonds n'est pas public"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : la BEI propose un investissement dans Admaius",
+    "date": "2026-10-18",
+    "web": "https://www.africaprivateequitynews.com/p/eib-proposes-investment-in-admaius",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Innovation Village : la BEI envisage 85 M$ dans Virunga Africa Fund II",
+    "date": "2026-10-18",
+    "web": "https://innovation-village.com/eib-eyes-85-million-investment-in-admaius-capitals-500-million-virunga-africa-fund-ii/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "AllAfrica : l'IFC soutiendrait Virunga Africa Fund II",
+    "date": "2026-10-18",
+    "web": "https://allafrica.com/stories/202606030282.html",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124"
+  ],
+  "tags": [
+   "Private equity",
+   "Levée de fonds",
+   "Admaius",
+   "BEI"
+  ],
+  "entities": [
+   "Admaius Capital Partners",
+   "BEI",
+   "IFC",
+   "Virunga Africa Fund II"
+  ],
+  "cover": {
+   "big": "85 M$",
+   "small": "Virunga II"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le capital-croissance ?",
+    "a": "Des fonds propres apportés à des entreprises déjà rentables ou en forte expansion pour financer leur développement."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "BEI : 85 M$ proposés dans un fonds de 500 M$.",
+     "IFC : jusqu'à 25 M$, approuvé en juin.",
+     "Cible : santé, éducation, grande consommation, numérique, finance."
+    ],
+    "why": "Les bailleurs de fonds de développement ancrent un nouveau fonds panafricain.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'engagement proposé",
+      "refs": [
+       "apen",
+       "iv",
+       "aa"
+      ],
+      "p": [
+       "La BEI a publié un engagement proposé de 85 M$ (76 M€) dans Virunga Africa Fund II, un fonds de 500 M$ géré par Admaius Capital Partners. Cela représenterait environ 17 % de la cible."
+      ]
+     },
+     {
+      "h": "Le fonds",
+      "refs": [
+       "apen",
+       "iv",
+       "aa"
+      ],
+      "p": [
+       "Admaius a lancé le fonds en mai 2026 avec une cible de 500 M$ dans cinq marchés. Il prolonge la stratégie de Virunga Africa Fund I, qui a environ 280 M$ d'engagements et huit sociétés. L'IFC a voté en juin un investissement allant jusqu'à 25 M$."
+      ]
+     }
+    ],
+    "limits": [
+     "Il s'agit d'une proposition publiée par la BEI, pas d'un engagement signé.",
+     "Les dates de publication varient entre 18 et 20 octobre selon les sources."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : la BEI propose un investissement dans Admaius",
+      "url": "https://www.africaprivateequitynews.com/p/eib-proposes-investment-in-admaius",
+      "date": "2026-10-18"
+     },
+     {
+      "id": "iv",
+      "name": "Innovation Village : la BEI envisage 85 M$ dans Virunga Africa Fund II",
+      "url": "https://innovation-village.com/eib-eyes-85-million-investment-in-admaius-capitals-500-million-virunga-africa-fund-ii/",
+      "date": "2026-10-18"
+     },
+     {
+      "id": "aa",
+      "name": "AllAfrica : l'IFC soutiendrait Virunga Africa Fund II",
+      "url": "https://allafrica.com/stories/202606030282.html",
+      "date": "2026-10-18"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "tanmiya-capital-boucle-son-deuxieme-fonds-a-130-m-avec-37-5-20261026",
+  "category": "capital",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-26",
+  "event_date": "2026-10-26",
+  "event_label": "26 octobre 2026",
+  "title": "Tanmiya Capital boucle son deuxième fonds à 130 M$, avec 37,5 M$ de la BEI",
+  "dek": "Le fonds égyptien dépasse son objectif de 120 M$. Il vise des PME établies en croissance, avec l'IFC, la BERD et d'autres investisseurs.",
+  "brief": "Tanmiya Capital Ventures a annoncé la clôture finale de Tanmiya Capital Fund II à 130 M$, au-dessus de l'objectif de 120 M$ (environ 8,3 % de plus), après un engagement de 37,5 M$ de la BEI, à l'occasion d'une cérémonie au Caire le 26 octobre.",
+  "body": [
+   {
+    "h": null,
+    "p": "La BEI, via EIB Global, apporte 37,5 M$. Le fonds compte aussi comme investisseurs l'Egyptian-American Enterprise Fund, la BERD, l'IFC et l'agence égyptienne MSMEDA. Les montants de l'IFC et des autres investisseurs ne sont pas détaillés."
+   },
+   {
+    "h": null,
+    "p": "Le fonds vise des PME égyptiennes déjà établies dans la santé, la formation, la fintech, les biens de consommation, la logistique et les transports. Les 130 M$ sont des engagements, pas du capital déjà investi."
+   }
+  ],
+  "figures": [
+   {
+    "v": "130 M$",
+    "l": "clôture finale",
+    "n": "objectif de 120 M$"
+   },
+   {
+    "v": "37,5 M$",
+    "l": "engagés par la BEI",
+    "n": "EIB Global"
+   },
+   {
+    "v": "+8,3 %",
+    "l": "au-dessus de l'objectif",
+    "n": ""
+   },
+   {
+    "v": "5",
+    "l": "investisseurs cités",
+    "n": "BEI, BERD, IFC, EAEF, MSMEDA"
+   }
+  ],
+  "moka_context": "Les fonds de PME d'Égypte attirent des banques de développement parce que les PME y souffrent d'un accès limité au financement en actions.",
+  "why": "Un fonds égyptien boucle au-dessus de son objectif malgré un contexte de collecte difficile. La présence de la BEI et de l'IFC en soutient la crédibilité.",
+  "unknowns": [
+   "Les engagements individuels des autres investisseurs ne sont pas publiés",
+   "Le rythme d'investissement n'est pas précisé"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Wamda : Tanmiya Capital clôture un fonds de 130 M$",
+    "date": "2026-10-26",
+    "web": "https://www.wamda.com/2026/10/egypts-tanmiya-capital-closes-130-million-fund-backed-eib-ifc-ebrd",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Ahram Online : la BEI engage 37,5 M$ dans un fonds égyptien",
+    "date": "2026-10-26",
+    "web": "https://english.ahram.org.eg/News/580903.aspx",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Arageek : Tanmiya clôture son fonds II à 130 M$",
+    "date": "2026-10-26",
+    "web": "https://www.arageek.com/en/tanmiya-capital-closes-130m-fund-ii-to-back-egypts-mid-market-growth",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "sagard-boucle-a-520-millions-d-euros-son-fonds-de-fonds-dedi-20261105"
+  ],
+  "tags": [
+   "Private equity",
+   "Égypte",
+   "PME",
+   "BEI"
+  ],
+  "entities": [
+   "Tanmiya Capital Ventures",
+   "BEI",
+   "IFC",
+   "BERD",
+   "MSMEDA"
+  ],
+  "cover": {
+   "big": "130 M$",
+   "small": "Tanmiya II"
+  },
+  "explain": [
+   {
+    "q": "Que fait EIB Global ?",
+    "a": "C'est la branche de la BEI pour les investissements hors Union européenne, souvent via des fonds locaux."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Clôture à 130 M$ pour un objectif de 120 M$.",
+     "BEI : 37,5 M$.",
+     "Cible : PME établies en Égypte."
+    ],
+    "why": "Un fonds de PME égyptien dépasse sa cible avec l'appui de bailleurs internationaux.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "La clôture",
+      "refs": [
+       "wam",
+       "ah",
+       "ar"
+      ],
+      "p": [
+       "Tanmiya Capital Fund II a atteint une clôture finale de 130 M$ contre 120 M$ visés. La BEI a engagé 37,5 M$ via EIB Global, lors d'une cérémonie au Caire avec sa vice-présidente Gelsomina Vigliotti."
+      ]
+     },
+     {
+      "h": "Les investisseurs et la cible",
+      "refs": [
+       "wam",
+       "ah",
+       "ar"
+      ],
+      "p": [
+       "Le fonds est aussi soutenu par l'Egyptian-American Enterprise Fund, la BERD, l'IFC et MSMEDA. Il vise des PME établies de la santé, de la formation, de la fintech, de la consommation et de la logistique."
+      ]
+     }
+    ],
+    "limits": [
+     "Les engagements de l'IFC et des autres investisseurs ne sont pas détaillés.",
+     "Les articles de presse reprennent le communiqué de la BEI."
+    ],
+    "sources": [
+     {
+      "id": "wam",
+      "name": "Wamda : Tanmiya Capital clôture un fonds de 130 M$",
+      "url": "https://www.wamda.com/2026/10/egypts-tanmiya-capital-closes-130-million-fund-backed-eib-ifc-ebrd",
+      "date": "2026-10-26"
+     },
+     {
+      "id": "ah",
+      "name": "Ahram Online : la BEI engage 37,5 M$ dans un fonds égyptien",
+      "url": "https://english.ahram.org.eg/News/580903.aspx",
+      "date": "2026-10-26"
+     },
+     {
+      "id": "ar",
+      "name": "Arageek : Tanmiya clôture son fonds II à 130 M$",
+      "url": "https://www.arageek.com/en/tanmiya-capital-closes-130m-fund-ii-to-back-egypts-mid-market-growth",
+      "date": "2026-10-26"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "dpi-venture-capital-cloture-le-fonds-nclude-a-plus-de-112-m-20261027",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-27",
+  "event_date": "2026-10-27",
+  "event_label": "27 octobre 2026",
+  "title": "DPI Venture Capital clôture le fonds Nclude à plus de 112 M$",
+  "dek": "Créé en 2022 au Caire comme fonds fintech, Nclude est conseillé par DPI depuis 2025. La clôture finale ajoute environ 7 M$ aux 105 M$ déjà réunis.",
+  "brief": "DPI Venture Capital, plateforme de capital-risque de Development Partners International, a annoncé le 27 octobre la clôture finale du Nclude Fund à plus de 112 M$. Le fonds vise des start-up technologiques en Afrique et au Moyen-Orient.",
+  "body": [
+   {
+    "h": null,
+    "p": "Nclude avait réuni 105 M$ après sa deuxième clôture en 2022, quand DPI en a repris le conseil en 2025 lors d'une restructuration. La clôture finale ajoute donc environ 7 M$, selon EnterpriseAM, bien que le communiqué ne le précise pas."
+   },
+   {
+    "h": null,
+    "p": "Le fonds cible la fintech, l'IA et l'inclusion financière, avec des sociétés d'assurance, de crédit aux PME, de paiement numérique et de produits d'investissement. Selon TechCabal cité par AlphaMaven, 93 % du capital provient d'Afrique."
+   }
+  ],
+  "figures": [
+   {
+    "v": "112 M$+",
+    "l": "clôture finale",
+    "n": "contre 105 M$ avant"
+   },
+   {
+    "v": "2022",
+    "l": "création au Caire",
+    "n": "fonds fintech"
+   },
+   {
+    "v": "2025",
+    "l": "DPI devient conseiller",
+    "n": "restructuration"
+   },
+   {
+    "v": "93 %",
+    "l": "du capital venu d'Afrique",
+    "n": "selon TechCabal"
+   }
+  ],
+  "moka_context": "Reprendre le conseil d'un fonds existant plutôt que d'en lancer un nouveau est une voie de plus en plus courante : le gérant hérite d'un portefeuille et élargit les investisseurs.",
+  "why": "Dans un marché du capital-risque africain tendu, une clôture à 112 M$ reste un résultat solide, mais l'apport de capitaux nouveaux est modeste, environ 7 M$.",
+  "unknowns": [
+   "Le communiqué ne dit pas combien les nouveaux investisseurs ont apporté",
+   "La répartition géographique est donnée par une seule source"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : le fonds Nclude de DPI",
+    "date": "2026-10-27",
+    "web": "https://www.africaprivateequitynews.com/p/dpi-venture-capitals-nclude-fund",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "EnterpriseAM : DPI clôture Nclude à 112 M$",
+    "date": "2026-10-27",
+    "web": "https://enterpriseam.com/egypt/2026/10/27/dpi-closes-egypt-born-fintech-fund-nclude-at-usd-112-mn/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Daba Finance : DPI VC clôture un fonds de 112 M$",
+    "date": "2026-10-27",
+    "web": "https://dabafinance.com/en/news/dpi-vc-closes-112m-fund-to-back-african-and-middle-eastern-startups",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "first-circle-capital-boucle-26-millions-de-dollars-pour-la-fintech-africaine-20261118"
+  ],
+  "tags": [
+   "Capital-risque",
+   "Fintech",
+   "Égypte",
+   "DPI"
+  ],
+  "entities": [
+   "DPI Venture Capital",
+   "Development Partners International",
+   "Nclude",
+   "Ashley Lewis"
+  ],
+  "cover": {
+   "big": "112 M$",
+   "small": "Nclude"
+  },
+  "explain": [
+   {
+    "q": "Qui est DPI ?",
+    "a": "Un gérant de private equity londonien centré sur l'Afrique. DPI Venture Capital est sa plateforme de capital-risque, lancée en 2025."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Clôture finale à plus de 112 M$.",
+     "Le fonds était à 105 M$ avant la reprise par DPI.",
+     "Cible : fintech, Afrique et Moyen-Orient."
+    ],
+    "why": "Un fonds fintech égyptien prolongé par un gérant britannique.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "La clôture",
+      "refs": [
+       "apen",
+       "eam",
+       "dab"
+      ],
+      "p": [
+       "DPI Venture Capital a clôturé le Nclude Fund à plus de 112 M$. Le fonds, lancé au Caire en 2022, a été restructuré en 2025 quand DPI en est devenu le conseiller en investissement."
+      ]
+     },
+     {
+      "h": "La stratégie",
+      "refs": [
+       "apen",
+       "eam",
+       "dab"
+      ],
+      "p": [
+       "Ashley Lewis, directrice de DPI Venture Capital, dit que la taille est adaptée au marché actuel. Le fonds investira dans la fintech, l'IA et l'inclusion financière en Afrique et au Moyen-Orient."
+      ]
+     }
+    ],
+    "limits": [
+     "La part des nouveaux investisseurs n'est pas communiquée.",
+     "Plusieurs sources reprennent le même communiqué."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : le fonds Nclude de DPI",
+      "url": "https://www.africaprivateequitynews.com/p/dpi-venture-capitals-nclude-fund",
+      "date": "2026-10-27"
+     },
+     {
+      "id": "eam",
+      "name": "EnterpriseAM : DPI clôture Nclude à 112 M$",
+      "url": "https://enterpriseam.com/egypt/2026/10/27/dpi-closes-egypt-born-fintech-fund-nclude-at-usd-112-mn/",
+      "date": "2026-10-27"
+     },
+     {
+      "id": "dab",
+      "name": "Daba Finance : DPI VC clôture un fonds de 112 M$",
+      "url": "https://dabafinance.com/en/news/dpi-vc-closes-112m-fund-to-back-african-and-middle-eastern-startups",
+      "date": "2026-10-27"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "le-marocain-aba-life-signe-40-m-avec-admaius-pour-viser-la-l-20261024",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 72,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-10-24",
+  "event_date": "2026-10-24",
+  "event_label": "24 octobre 2026",
+  "title": "Le marocain ABA Life signe 40 M$ avec Admaius pour viser la licorne",
+  "dek": "L'accord, d'environ 400 M MAD, reste soumis à l'approbation du Conseil de la concurrence. C'est l'une des plus grosses levées de santé numérique de l'année en Afrique.",
+  "brief": "ABA Life, branche santé du groupe ABA Technology, a annoncé le 24 octobre un accord d'investissement de 40 M$ (environ 400 M MAD) avec le fonds panafricain Admaius Capital Partners, sous réserve des conditions de clôture et de l'accord du Conseil de la concurrence marocain.",
+  "body": [
+   {
+    "h": null,
+    "p": "ABA Life, dirigée par Mohamed Bensouda (PDG d'ABA Technology), propose des dispositifs médicaux, des infrastructures connectées et des opérations de soin, avec une technologie développée au Maroc. Elle dit être devenue rentable en cinq ans."
+   },
+   {
+    "h": null,
+    "p": "L'argent doit financer l'industrialisation de ses technologies, son expansion internationale et sa plateforme d'IA médicale. Admaius, basé à Kigali, veut y voir « une des prochaines licornes du Maroc », selon la formule de l'entreprise. Selon Africa: The Big Deal, c'est un des deux plus gros tours d'octobre."
+   }
+  ],
+  "figures": [
+   {
+    "v": "40 M$",
+    "l": "accord signé",
+    "n": "≈ 400 M MAD"
+   },
+   {
+    "v": "24 oct.",
+    "l": "annonce",
+    "n": "selon TelQuel"
+   },
+   {
+    "v": "5 ans",
+    "l": "pour atteindre la rentabilité",
+    "n": "selon l'entreprise"
+   },
+   {
+    "v": "1",
+    "l": "approbation requise",
+    "n": "Conseil de la concurrence"
+   }
+  ],
+  "moka_context": "Admaius est une société de private equity pan-africaine : son entrée au capital est de type « capital-croissance », avec une part significative et un rôle actif.",
+  "why": "Le Maroc entre dans le top des destinations de start-up en octobre, avec la Tanzanie, loin des quatre grands marchés. Le tour confirme un intérêt des fonds de private equity pour la santé numérique.",
+  "unknowns": [
+   "La part du capital acquise n'est pas publiée",
+   "L'opération n'est pas encore bouclée"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Wamda : ABA Life obtient 40 M$ d'Admaius",
+    "date": "2026-10-24",
+    "web": "https://wamda.com/2026/10/morocco-aba-life-secures-40-million-investment-admaius-capital-partners",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "TelQuel : ABA Life, un partenaire à 400 MDH",
+    "date": "2026-10-24",
+    "web": "https://telquel.ma/2026/10/27/aba-life-benouda-soffre-un-partenaire-a-400-mdh-pour-viser-la-licorne_2015140",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Africa Private Equity News : Admaius soutient ABA Life",
+    "date": "2026-10-24",
+    "web": "https://www.africaprivateequitynews.com/p/admaius-capital-partners-backs-moroccos",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124"
+  ],
+  "tags": [
+   "Santé numérique",
+   "Private equity",
+   "Maroc",
+   "Admaius"
+  ],
+  "entities": [
+   "ABA Life",
+   "ABA Technology",
+   "Admaius Capital Partners",
+   "Mohamed Bensouda"
+  ],
+  "cover": {
+   "big": "40 M$",
+   "small": "ABA Life"
+  },
+  "explain": [
+   {
+    "q": "Que fait ABA Life ?",
+    "a": "Elle combine dispositifs médicaux, infrastructure connectée et opérations de soins, selon Admaius."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Accord de 40 M$ (≈ 400 M MAD) avec Admaius.",
+     "Sous réserve du Conseil de la concurrence.",
+     "Objectif : expansion internationale et IA médicale."
+    ],
+    "why": "Un des gros tours d'octobre, hors des quatre grands marchés.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'accord",
+      "refs": [
+       "wam",
+       "tq",
+       "apen"
+      ],
+      "p": [
+       "ABA Life a signé un accord d'investissement de 40 M$ avec Admaius Capital Partners, soit environ 400 millions de dirhams. La transaction reste soumise aux conditions de clôture et à l'approbation du Conseil de la concurrence du Maroc."
+      ]
+     },
+     {
+      "h": "Les ambitions",
+      "refs": [
+       "wam",
+       "tq",
+       "apen"
+      ],
+      "p": [
+       "L'entreprise veut industrialiser ses technologies de santé et construire une plateforme de santé numérique depuis le Maroc, avec une ambition internationale. Admaius met en avant son modèle intégré mêlant dispositifs médicaux, infrastructures connectées et soins."
+      ]
+     }
+    ],
+    "limits": [
+     "La part du capital cédée n'est pas publiée.",
+     "Les dates de publication varient (24 à 31 octobre) selon les sources."
+    ],
+    "sources": [
+     {
+      "id": "wam",
+      "name": "Wamda : ABA Life obtient 40 M$ d'Admaius",
+      "url": "https://wamda.com/2026/10/morocco-aba-life-secures-40-million-investment-admaius-capital-partners",
+      "date": "2026-10-24"
+     },
+     {
+      "id": "tq",
+      "name": "TelQuel : ABA Life, un partenaire à 400 MDH",
+      "url": "https://telquel.ma/2026/10/27/aba-life-benouda-soffre-un-partenaire-a-400-mdh-pour-viser-la-licorne_2015140",
+      "date": "2026-10-24"
+     },
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : Admaius soutient ABA Life",
+      "url": "https://www.africaprivateequitynews.com/p/admaius-capital-partners-backs-moroccos",
+      "date": "2026-10-24"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ }
+]
