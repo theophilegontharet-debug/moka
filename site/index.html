@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=80579cb40a" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=d637b7ff0d" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -505,7 +505,7 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 window.MOKA_STANDALONE = true;
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=80579cb40a").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=d637b7ff0d").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -1134,9 +1134,9 @@ async function viewRappels(){
       ${sy}
       ${reglages}
       <div class="panel"><h2>Comment ça marche</h2><ul>
-        <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude) vérifie chaque heure ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
+        <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude), déclenchée chaque heure, vérifie ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
         <li>Les archives sont présentées comme telles (« Dans les archives · publié le … ») ; seule la <b>date de publication</b> est affichée, jamais la date d'ajout à Moka.</li>
-        <li>Votre appareil choisit l'article en tenant compte de ce que vous avez lu et écouté : les non lus d'abord, vos rubriques préférées, en variant les sujets. Rien de cet historique ne quitte l'appareil.</li>
+        <li>Votre appareil choisit l'article en tenant compte de ce que vous avez lu et écouté : les non lus d'abord, vos rubriques préférées, en variant les sujets. Cet historique reste sur l'appareil, sauf si vous activez la synchronisation : il est alors chiffré avant l'envoi et illisible pour le serveur.</li>
         <li>Pas de répétition : un article déjà proposé n'est pas reproposé avant plusieurs jours (30 à 90 jours pour les archives, jamais pour les nouveautés et alertes).</li>
         <li>Sur cet appareil : ${lus} article(s) lu(s), ${ecoutes} écoute(s), ${montres} notification(s) affichée(s).</li>
         <li><b>Tout arrêter :</b> « Désactiver » ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages de l'appareil.</li></ul></div></section>`+footer();

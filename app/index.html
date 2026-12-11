@@ -1109,9 +1109,9 @@ async function viewRappels(){
       ${sy}
       ${reglages}
       <div class="panel"><h2>Comment ça marche</h2><ul>
-        <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude) vérifie chaque heure ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
+        <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude), déclenchée chaque heure, vérifie ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
         <li>Les archives sont présentées comme telles (« Dans les archives · publié le … ») ; seule la <b>date de publication</b> est affichée, jamais la date d'ajout à Moka.</li>
-        <li>Votre appareil choisit l'article en tenant compte de ce que vous avez lu et écouté : les non lus d'abord, vos rubriques préférées, en variant les sujets. Rien de cet historique ne quitte l'appareil.</li>
+        <li>Votre appareil choisit l'article en tenant compte de ce que vous avez lu et écouté : les non lus d'abord, vos rubriques préférées, en variant les sujets. Cet historique reste sur l'appareil, sauf si vous activez la synchronisation : il est alors chiffré avant l'envoi et illisible pour le serveur.</li>
         <li>Pas de répétition : un article déjà proposé n'est pas reproposé avant plusieurs jours (30 à 90 jours pour les archives, jamais pour les nouveautés et alertes).</li>
         <li>Sur cet appareil : ${lus} article(s) lu(s), ${ecoutes} écoute(s), ${montres} notification(s) affichée(s).</li>
         <li><b>Tout arrêter :</b> « Désactiver » ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages de l'appareil.</li></ul></div></section>`+footer();
