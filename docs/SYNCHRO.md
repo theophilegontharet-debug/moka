@@ -32,6 +32,9 @@ Diagnostic sans secret : `https://<domaine>/api/sync` indique si le stockage est
 - Upstash Free : très au-dessus des besoins (quelques centaines de commandes par jour).
 - GitHub Actions : gratuit pour un dépôt public.
 
+## Renouvellement du jeton GitHub
+`GH_DISPATCH_TOKEN` expire le **11 mars 2027**. Avant cette date : GitHub › Settings › Developer settings › Fine-grained tokens › Regenerate, puis remplacer la valeur dans Vercel › Environment Variables › Redeploy. À l'expiration, le déclencheur Vercel s'arrête (`/api/tick` répond « 401 » côté GitHub) ; la planification GitHub, moins régulière, continue en secours.
+
 ## Arrêt
 - Pause d'un appareil : Moka › Notifications › Appareils › Mettre en pause.
 - Tout arrêter : variable GitHub `RAPPELS_ACTIFS=false`.
