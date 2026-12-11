@@ -1073,7 +1073,7 @@ const MokaAudio = (()=>{
   const isGoogle=v=>v&&(v.engine==="google"||/^google:/i.test(v.id||""));   // Google Chirp : jamais proposé
   Promise.all([getJ("audio/voix.json"), getJ("audio/narrations.json")]).then(([c,n])=>{
     st.narrIdx=n||{};
-    if(c && Array.isArray(c.voix)){ st.cat=c.voix.filter(v=>!isGoogle(v)&&v.id===c.defaut);   // Patrick est l'unique voix de Moka if(!st.narr || !st.cat.some(v=>v.id===st.narr)) st.narr=(st.cat.some(v=>v.id===c.defaut)?c.defaut:st.cat[0]?.id)||null; }
+    if(c && Array.isArray(c.voix)){ st.cat=c.voix.filter(v=>!isGoogle(v)&&v.id===c.defaut); /* Patrick : unique voix de Moka */ if(!st.narr || !st.cat.some(v=>v.id===st.narr)) st.narr=(st.cat.some(v=>v.id===c.defaut)?c.defaut:st.cat[0]?.id)||null; }
     const a=S.articles.find(x=>"#a-"+x.id===location.hash); if(a) bindButton(a); });
   const vInfo=id=>st.cat.find(v=>v.id===id)||{id, name:id, label:id};
   const vShort=id=>{ const v=vInfo(id); return String(v.name||id).split(/ [-–] /)[0].trim(); };
