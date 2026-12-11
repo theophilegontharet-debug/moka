@@ -1,6 +1,6 @@
 {
- "patrick": true,
+ "patrick": false,
  "google_chirp": "retiré",
  "depuis": "2026-11-11",
- "note": "Génération et déclenchements automatiques de Patrick en pause. Intégration et fichiers existants conservés. Reprise : mettre patrick à false, sur accord explicite du propriétaire."
+ "note": "Reprise autorisée par le propriétaire le 2026-12-11 (abonnement actif, crédits relevés : voir audio/solde.json). Génération massive : jamais sans vérifier le solde ; plafond de phase dans audio/phase.json."
 }
