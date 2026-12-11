@@ -444,6 +444,13 @@ details.q p{margin:0 0 var(--s4); font-size:17px; line-height:1.6}
 .mix.solo{grid-template-columns:1fr;max-width:760px}
 .meta .pd{font-weight:600}
 button.chip{font-family:inherit;cursor:pointer}
+.nt-type{padding:14px 0;border-top:1px solid var(--line)} .nt-type:first-of-type{border-top:0}
+.nt-head{display:flex;align-items:center;gap:10px;font-size:var(--t-md,1rem);cursor:pointer} .nt-head input{width:22px;height:22px;accent-color:var(--accent-strong)}
+.nt-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0} .nt-row>span:first-child,.nt-row>label{font-weight:600}
+.nt-row select{min-height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);padding:0 8px;font:inherit}
+.nt-chips{display:flex;flex-wrap:wrap;gap:6px} .nt-chip{min-width:44px;height:36px;border-radius:var(--r-pill,999px);border:1px solid var(--line);background:var(--surface);font:inherit;font-size:.9rem;cursor:pointer;color:var(--text)}
+.nt-chip[aria-pressed="true"]{background:var(--accent-strong);border-color:var(--accent-strong);color:var(--on-accent)}
+.nt-test{margin-top:6px}
 .wk-n{font-size:13px;color:var(--muted,#6b5a4e)}
 .narr label{display:flex; align-items:center; gap:8px}
 .narr select{height:30px; border-radius:10px; border:1px solid var(--line); background:var(--surface); color:var(--text); font:inherit; font-size:13px; padding:0 8px; max-width:100%}
@@ -617,7 +624,7 @@ function card(a){
 }
 function footer(){
   const m=S.meta; const auto = m && m.last_run ? `Dernière relève automatique : ${fmtDate(m.last_run,{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}.` : `Édition rédigée par Claude le 7 novembre 2026 à partir de vos newsletters ; la relève automatique n'a pas encore été lancée.`;
-  return `<footer class="foot"><div class="logo"><img src="${SYMBOL_URL}" alt=""><b>Moka</b></div><p>Moka sélectionne et explique ; il ne remplace pas les sources. Chaque chiffre renvoie à une newsletter de votre libellé Moka/Newsletters.</p><p><a class="linkbtn" href="#rappels">Rappels de lecture sur téléphone</a></p><p>${auto} Les visuels marqués « Illustration » sont générés par Moka et ne montrent pas les entreprises ni les événements cités.</p></footer>`;
+  return `<footer class="foot"><div class="logo"><img src="${SYMBOL_URL}" alt=""><b>Moka</b></div><p>Moka sélectionne et explique ; il ne remplace pas les sources. Chaque chiffre renvoie à une newsletter de votre libellé Moka/Newsletters.</p><p><a class="linkbtn" href="#notifications">Notifications</a></p><p>${auto} Les visuels marqués « Illustration » sont générés par Moka et ne montrent pas les entreprises ni les événements cités.</p></footer>`;
 }
 
 /* ---------- Navigation ---------- */
@@ -943,11 +950,31 @@ function viewSources(){
 
 /* ---------- Routeur (avec transition douce) ---------- */
 
-/* ---------- Rappels de lecture (notifications sur le téléphone) ---------- */
+/* ---------- Notifications (Web Push) : réglages, activation, tests ---------- */
+const NOTIF_TYPES = [
+  {k:"nouveau", nom:"Nouveaux articles", desc:"Les actualités publiées récemment et ajoutées à Moka. Jamais un article d'archive."},
+  {k:"ancien", nom:"Archives à découvrir", desc:"Des articles plus anciens que vous n'avez pas lus, clairement présentés comme des archives avec leur date de publication."},
+  {k:"theme", nom:"Recommandations thématiques", desc:"Une rubrique à explorer, choisie selon vos lectures, en variant les sujets."},
+  {k:"ecoute", nom:"Suggestions d'écoute avec Patrick", desc:"Un article que Patrick vous lit, avec la durée d'écoute."},
+  {k:"alerte", nom:"Alertes économiques majeures", desc:"Seulement les actualités économiques les plus importantes, dès qu'elles arrivent (hors horaires de silence).", sansHoraire:true},
+  {k:"hebdo", nom:"Récapitulatif hebdomadaire", desc:"Le bilan de la semaine, qui ouvre la semaine correspondante."},
+];
+const NOTIF_DEF = {fuseau:"Africa/Abidjan", max_jour:4, silence:{debut:22,fin:7}, cat:{
+  nouveau:{on:true,heures:[8,13,19]}, ancien:{on:true,heures:[11]}, theme:{on:true,heures:[16],jours:[2,5]},
+  ecoute:{on:true,heures:[12],jours:[1,3,5]}, alerte:{on:true}, hebdo:{on:true,heures:[18],jours:[7]} }};
+const JOURS_FR=["lun","mar","mer","jeu","ven","sam","dim"];
 const RAPPELS = {
-  db(){ return new Promise((ok,ko)=>{ const r=indexedDB.open("moka-rappels",1); r.onupgradeneeded=()=>{ const d=r.result; for(const n of ["lus","montres"]) if(!d.objectStoreNames.contains(n)) d.createObjectStore(n); }; r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error); }); },
+  db(){ return new Promise((ok,ko)=>{ const r=indexedDB.open("moka-rappels",2); r.onupgradeneeded=()=>{ const d=r.result; for(const n of ["lus","montres","ecoutes"]) if(!d.objectStoreNames.contains(n)) d.createObjectStore(n); }; r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error); }); },
   async lu(id){ try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(Date.now(),id); }catch(e){} },
+  async ecoute(id){ try{ const d=await this.db(); d.transaction("ecoutes","readwrite").objectStore("ecoutes").put(Date.now(),id); }catch(e){} },
   async compte(store){ try{ const d=await this.db(); return await new Promise((ok,ko)=>{ const q=d.transaction(store).objectStore(store).count(); q.onsuccess=()=>ok(q.result); q.onerror=()=>ko(q.error); }); }catch(e){ return 0; } },
+  prefs(){ let p={}; try{ p=JSON.parse(localStorage.getItem("moka.notif.prefs")||"{}"); }catch(e){}
+    const r=JSON.parse(JSON.stringify(NOTIF_DEF)); try{ r.fuseau=p.fuseau||Intl.DateTimeFormat().resolvedOptions().timeZone||r.fuseau; }catch(e){}
+    if(Number.isInteger(p.max_jour)) r.max_jour=Math.min(12,Math.max(1,p.max_jour));
+    if(p.silence) r.silence={debut:+p.silence.debut,fin:+p.silence.fin};
+    for(const t of NOTIF_TYPES){ const c=p.cat&&p.cat[t.k]; if(!c) continue; if(typeof c.on==="boolean") r.cat[t.k].on=c.on; if(Array.isArray(c.heures)&&r.cat[t.k].heures) r.cat[t.k].heures=c.heures; if(Array.isArray(c.jours)&&r.cat[t.k].jours) r.cat[t.k].jours=c.jours; }
+    return r; },
+  sauver(p){ try{ localStorage.setItem("moka.notif.prefs",JSON.stringify(p)); }catch(e){} },
   b64(k){ const p="=".repeat((4-k.length%4)%4), b=(k+p).replace(/-/g,"+").replace(/_/g,"/"), r=atob(b); return Uint8Array.from([...r].map(c=>c.charCodeAt(0))); },
   ios(){ return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1); },
   installee(){ return matchMedia("(display-mode: standalone)").matches || navigator.standalone===true; },
@@ -964,46 +991,66 @@ const RAPPELS = {
   async activer(){
     const cfg=await (await fetch("rappels-config.json",{cache:"no-cache"})).json();
     const perm=await Notification.requestPermission();           // appelé directement depuis le clic (exigé par iOS)
-    if(perm!=="granted") return {erreur:"Autorisation refusée : les rappels ne peuvent pas être activés."};
+    if(perm!=="granted") return {erreur:"Autorisation refusée : les notifications ne peuvent pas être activées."};
     const reg=await this.reg();
     const sub=await reg.pushManager.subscribe({userVisibleOnly:true, applicationServerKey:this.b64(cfg.cle_publique)});
     return {sub};
   },
   async desactiver(){ const sub=await (await this.reg()).pushManager.getSubscription(); if(sub) await sub.unsubscribe(); },
-  async simuler(){ const reg=await this.reg(); if(!reg.active) throw new Error("service worker inactif"); reg.active.postMessage({type:"moka-simuler"}); }
+  async simuler(kind){ const reg=await this.reg(); if(!reg.active) throw new Error("service worker inactif"); reg.active.postMessage({type:"moka-simuler", kind}); },
+  code(sub){ return JSON.stringify({...sub.toJSON(), prefs:this.prefs()}); }   // abonnement + réglages : à enregistrer dans le secret GitHub
 };
 if("serviceWorker" in navigator) navigator.serviceWorker.addEventListener("message",e=>{ if(e.data && e.data.type==="moka-aller"){ try{ const u=new URL(e.data.url); if(u.origin===location.origin){ if(location.hash!==u.hash) location.hash=u.hash; } }catch(_){} } });
 async function viewRappels(){
   setNav("");
-  const cfg=await fetch("rappels-config.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({debut:8,fin:22,pas_heures:2,fuseau:"Africa/Abidjan"}));
   const draw=async(msg)=>{
-    const st=await RAPPELS.etat(); const montres=await RAPPELS.compte("montres"), lus=await RAPPELS.compte("lus");
-    const GH="https://github.com/theophilegontharet-debug/moka/settings/secrets/actions";
-    const subJson=st.sub?JSON.stringify(st.sub.toJSON()):"";
-    const pill={"actif":["ok","Activés sur cet appareil"],"inactif":["off","Désactivés"],"refuse":["bad","Notifications bloquées"],"ios-installer":["off","Installation requise (iPhone / iPad)"],"non-supporte":["bad","Non pris en charge ici"]}[st.k];
+    const st=await RAPPELS.etat(); const montres=await RAPPELS.compte("montres"), lus=await RAPPELS.compte("lus"), ecoutes=await RAPPELS.compte("ecoutes");
+    const P=RAPPELS.prefs(); const GH="https://github.com/theophilegontharet-debug/moka/settings/secrets/actions";
+    const code=st.sub?RAPPELS.code(st.sub):""; let copie=""; try{ copie=localStorage.getItem("moka.notif.copie")||""; }catch(e){}
+    const aJour=code && copie===code;
+    const pill={"actif":["ok","Activées sur cet appareil"],"inactif":["off","Désactivées"],"refuse":["bad","Notifications bloquées"],"ios-installer":["off","Installation requise (iPhone / iPad)"],"non-supporte":["bad","Non pris en charge ici"]}[st.k];
+    const hh=Array.from({length:17},(_,i)=>i+7);   // 7 h → 23 h
+    const typeBloc=(t)=>{ const c=P.cat[t.k];
+      const heures=c.heures?`<div class="nt-row"><span>Horaires (heure locale)</span><div class="nt-chips" data-k="${t.k}" data-f="heures">${hh.map(h=>`<button type="button" class="nt-chip" data-v="${h}" aria-pressed="${c.heures.includes(h)}">${h} h</button>`).join("")}</div></div>`:"";
+      const jours=c.jours?`<div class="nt-row"><span>Jours</span><div class="nt-chips" data-k="${t.k}" data-f="jours">${JOURS_FR.map((j,i)=>`<button type="button" class="nt-chip" data-v="${i+1}" aria-pressed="${c.jours.includes(i+1)}">${j}</button>`).join("")}</div></div>`:"";
+      return `<div class="nt-type"><label class="nt-head"><input type="checkbox" data-on="${t.k}" ${c.on?"checked":""}><b>${esc(t.nom)}</b></label><p class="note-line">${esc(t.desc)}</p>${c.on?heures+jours:""}<button class="btn nt-test" data-test="${t.k}" type="button">Tester ce type ici</button></div>`; };
     let corps="";
-    if(st.k==="non-supporte") corps=`<p>Ce navigateur ne sait pas recevoir de notifications quand Moka est fermé. Essayez avec Chrome (Android) ou, sur iPhone, avec Moka ajouté à l'écran d'accueil (iOS 16.4 ou plus).</p>`;
+    if(st.k==="non-supporte") corps=`<p>Ce navigateur ne sait pas recevoir de notifications quand Moka est fermé. Essayez avec Chrome, Edge ou Firefox sur ordinateur ou Android, ou, sur iPhone, avec Moka ajouté à l'écran d'accueil (iOS 16.4 ou plus).</p>`;
     else if(st.k==="ios-installer") corps=`<p>Sur iPhone et iPad, Safari n'envoie des notifications qu'à une application ajoutée à l'écran d'accueil (iOS 16.4 ou plus).</p><ol><li>Ouvrez Moka dans <b>Safari</b>.</li><li>Touchez <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>, puis <b>Ajouter</b>.</li><li>Ouvrez Moka <b>depuis cette icône</b>, puis revenez sur cette page.</li></ol>`;
-    else if(st.k==="refuse") corps=`<p>Les notifications de Moka sont bloquées dans les réglages de l'appareil. Autorisez-les dans <b>Réglages › Notifications › Moka</b> (iPhone) ou dans les réglages du site (Android), puis rechargez cette page.</p>`;
-    else if(st.k==="inactif") corps=`<p>En touchant le bouton, vous autorisez Moka à vous envoyer une notification environ toutes les ${cfg.pas_heures} heures, de ${cfg.debut} h à ${cfg.fin} h (heure d'Abidjan). Chaque rappel propose un article déjà enregistré dans Moka, en commençant par ceux que vous n'avez pas lus. Rien ne part tant que vous n'avez pas fini l'étape 2 ci-dessous.</p><button class="btn primary" id="rpOn" type="button">Activer les rappels</button>`;
-    else corps=`<p>Cet appareil est prêt à recevoir les rappels. <b>Étape 2 (une seule fois) :</b> copiez ce code et enregistrez-le dans GitHub, sinon aucun rappel ne sera envoyé.</p>
-      <textarea id="rpSub" class="log" readonly rows="5" style="width:100%;font-size:12px">${esc(subJson)}</textarea>
+    else if(st.k==="refuse") corps=`<p>Les notifications de Moka sont bloquées dans les réglages de l'appareil. Autorisez-les dans <b>Réglages › Notifications › Moka</b> (iPhone) ou dans les réglages du site (Android, ordinateur), puis rechargez cette page.</p>`;
+    else if(st.k==="inactif") corps=`<p>En touchant le bouton, vous autorisez Moka à vous envoyer des notifications, même quand l'application est fermée. Vous choisissez ensuite les types, les horaires et le maximum par jour.</p><button class="btn primary" id="rpOn" type="button">Activer les notifications</button>`;
+    else corps=`<p>Cet appareil peut recevoir les notifications. <b>Une dernière étape (une fois, puis après chaque changement de réglages) :</b> enregistrez le code ci-dessous dans GitHub, sinon rien ne sera envoyé ou les nouveaux réglages ne seront pas pris en compte.</p>
+      ${aJour?`<p class="note-line" role="status">✓ Vous avez copié le code correspondant aux réglages actuels.</p>`:`<p class="note-line" role="status"><b>Le code a changé : copiez-le à nouveau et remplacez le secret.</b></p>`}
+      <textarea id="rpSub" class="log" readonly rows="5" style="width:100%;font-size:12px">${esc(code)}</textarea>
       <p><button class="btn" id="rpCopy" type="button">Copier le code</button> <span class="note-line" id="rpMsg"></span></p>
-      <ol><li>Ouvrez <a class="linkbtn" href="${GH}" target="_blank" rel="noopener">les secrets du dépôt Moka</a> sur GitHub (depuis un ordinateur ou ce téléphone).</li><li><b>New repository secret</b> › nom : <code>PUSH_SUBSCRIPTION</code> › collez le code › <b>Add secret</b>.</li><li>Ajoutez de la même façon <code>VAPID_PRIVATE_KEY</code> (la clé qui vous a été remise séparément).</li><li>Dans l'onglet <b>Actions</b> › <b>Rappels de lecture</b> › <b>Run workflow</b> › mode <b>test</b> : la notification de test arrive sur ce téléphone.</li></ol>
-      <p><button class="btn" id="rpTest" type="button">Tester l'affichage ici</button> <button class="btn" id="rpOff" type="button">Désactiver</button></p>`;
-    $app.innerHTML=`<section class="page"><div class="hello" style="padding-bottom:0"><div class="d">Notifications</div></div><h1>Rappels de lecture</h1>
-      <p>Un petit rappel sobre propose un article déjà présent dans Moka. Il ne signale pas l'actualité du web et n'ajoute rien à Moka.</p>
+      <ol><li>Ouvrez <a class="linkbtn" href="${GH}" target="_blank" rel="noopener">les secrets du dépôt Moka</a> sur GitHub.</li><li><b>New repository secret</b> (ou le crayon à côté de <code>PUSH_SUBSCRIPTION</code> pour le remplacer) › nom : <code>PUSH_SUBSCRIPTION</code> › collez le code › <b>Add secret</b> / <b>Update secret</b>.</li><li>Vérifiez que <code>VAPID_PRIVATE_KEY</code> existe aussi (la clé remise séparément).</li><li>Dans l'onglet <b>Actions</b> › <b>Notifications Moka</b> › <b>Run workflow</b> › mode <b>test</b> : la notification de test arrive sur cet appareil.</li></ol>
+      <p><button class="btn" id="rpOff" type="button">Désactiver sur cet appareil</button></p>`;
+    const reglages=(st.k==="actif"||st.k==="inactif")?`<div class="panel"><h2>Types de notifications</h2>${NOTIF_TYPES.map(typeBloc).join("")}</div>
+      <div class="panel"><h2>Fréquence globale</h2>
+        <div class="nt-row"><label for="ntMax">Maximum de notifications par jour</label><select id="ntMax">${[1,2,3,4,5,6,8,10,12].map(n=>`<option ${n===P.max_jour?"selected":""}>${n}</option>`).join("")}</select></div>
+        <div class="nt-row"><span>Silence (aucune notification)</span><span>de <select id="ntSd">${Array.from({length:24},(_,h)=>`<option value="${h}" ${h===P.silence.debut?"selected":""}>${h} h</option>`).join("")}</select> à <select id="ntSf">${Array.from({length:24},(_,h)=>`<option value="${h}" ${h===P.silence.fin?"selected":""}>${h} h</option>`).join("")}</select></span></div>
+        <p class="note-line">Fuseau horaire : ${esc(P.fuseau)} (détecté sur cet appareil). Au plus une notification courante par heure, plus une éventuelle alerte.</p></div>`:"";
+    $app.innerHTML=`<section class="page"><div class="hello" style="padding-bottom:0"><div class="d">Paramètres</div></div><h1>Notifications</h1>
+      <p>Moka peut vous prévenir des nouveaux articles, mais aussi vous faire redécouvrir des archives, vous proposer d'écouter Patrick et résumer votre semaine. Elles arrivent même quand Moka est fermé, sur téléphone et ordinateur.</p>
       <div class="panel"><h2>État <span class="status ${pill[0]==="ok"?"ok":""}" style="margin-left:6px">${esc(pill[1])}</span></h2>${corps}${msg?`<p class="note-line" role="status">${esc(msg)}</p>`:""}</div>
+      ${reglages}
       <div class="panel"><h2>Comment ça marche</h2><ul>
-        <li>Une tâche GitHub (gratuite, sans rapport avec votre abonnement Claude) envoie un message toutes les ${cfg.pas_heures} heures, de ${cfg.debut} h à ${cfg.fin} h, heure d'Abidjan. Il arrive même quand Moka est fermé.</li>
-        <li>Les articles non lus passent avant les autres ; un article n'est pas reproposé tant que les autres ne l'ont pas été. Quand tout a été proposé, les rappels s'arrêtent d'eux-mêmes.</li>
-        <li>Un article supprimé de Moka n'est jamais proposé. Sans image, la notification affiche l'icône de Moka.</li>
-        <li>Sur cet appareil : ${lus} article(s) lu(s) et ${montres} rappel(s) affiché(s).</li>
-        <li><b>Désactiver :</b> bouton ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages du téléphone.</li></ul></div></section>`+footer();
+        <li>Une tâche GitHub gratuite (sans lien avec votre abonnement Claude) vérifie chaque heure ce qui est dû selon vos réglages et envoie un message à cet appareil.</li>
+        <li>Les archives sont présentées comme telles (« Dans les archives · publié le … ») ; seule la <b>date de publication</b> est affichée, jamais la date d'ajout à Moka.</li>
+        <li>Votre appareil choisit l'article en tenant compte de ce que vous avez lu et écouté : les non lus d'abord, vos rubriques préférées, en variant les sujets. Rien de cet historique ne quitte l'appareil.</li>
+        <li>Pas de répétition : un article déjà proposé n'est pas reproposé avant plusieurs jours (30 à 90 jours pour les archives, jamais pour les nouveautés et alertes).</li>
+        <li>Sur cet appareil : ${lus} article(s) lu(s), ${ecoutes} écoute(s), ${montres} notification(s) affichée(s).</li>
+        <li><b>Tout arrêter :</b> « Désactiver » ci-dessus, ou supprimez le secret <code>PUSH_SUBSCRIPTION</code> sur GitHub, ou coupez les notifications de Moka dans les réglages de l'appareil.</li></ul></div></section>`+footer();
     const on=document.getElementById("rpOn"); if(on) on.onclick=async()=>{ on.disabled=true; try{ const r=await RAPPELS.activer(); await draw(r.erreur||""); }catch(e){ await draw("Activation impossible : "+(e&&e.message||e)); } };
-    const off=document.getElementById("rpOff"); if(off) off.onclick=async()=>{ try{ await RAPPELS.desactiver(); await draw("Rappels désactivés sur cet appareil. Supprimez aussi le secret PUSH_SUBSCRIPTION sur GitHub."); }catch(e){ await draw("Désactivation impossible : "+(e&&e.message||e)); } };
-    const te=document.getElementById("rpTest"); if(te) te.onclick=async()=>{ try{ await RAPPELS.simuler(); document.getElementById("rpMsg").textContent="Notification envoyée à cet appareil."; }catch(e){ document.getElementById("rpMsg").textContent="Échec du test : "+(e&&e.message||e); } };
-    const cp=document.getElementById("rpCopy"); if(cp) cp.onclick=async()=>{ const m=document.getElementById("rpMsg"); try{ await navigator.clipboard.writeText(subJson); m.textContent="Copié."; }catch(e){ const t=document.getElementById("rpSub"); t.select(); m.textContent="Sélectionné : copiez-le à la main."; } };
+    const off=document.getElementById("rpOff"); if(off) off.onclick=async()=>{ try{ await RAPPELS.desactiver(); await draw("Notifications désactivées sur cet appareil. Supprimez aussi le secret PUSH_SUBSCRIPTION sur GitHub."); }catch(e){ await draw("Désactivation impossible : "+(e&&e.message||e)); } };
+    const cp=document.getElementById("rpCopy"); if(cp) cp.onclick=async()=>{ const m=document.getElementById("rpMsg"); try{ await navigator.clipboard.writeText(code); try{ localStorage.setItem("moka.notif.copie",code); }catch(e){} m.textContent="Copié."; }catch(e){ const t=document.getElementById("rpSub"); t.select(); m.textContent="Sélectionné : copiez-le à la main."; } };
+    const maj=(f)=>{ const p=RAPPELS.prefs(); f(p); RAPPELS.sauver(p); draw(""); };
+    document.querySelectorAll("[data-on]").forEach(i=>i.onchange=()=>maj(p=>{ p.cat[i.dataset.on].on=i.checked; }));
+    document.querySelectorAll(".nt-chips").forEach(box=>box.querySelectorAll(".nt-chip").forEach(b=>b.onclick=()=>maj(p=>{
+      const c=p.cat[box.dataset.k], f=box.dataset.f, v=+b.dataset.v; const l=new Set(c[f]); l.has(v)?l.delete(v):l.add(v); if(!l.size) return; c[f]=[...l].sort((x,y)=>x-y); })));
+    const mx=document.getElementById("ntMax"); if(mx) mx.onchange=()=>maj(p=>{ p.max_jour=+mx.value; });
+    const sd=document.getElementById("ntSd"), sf=document.getElementById("ntSf"); if(sd) sd.onchange=sf.onchange=()=>maj(p=>{ p.silence={debut:+sd.value,fin:+sf.value}; });
+    document.querySelectorAll("[data-test]").forEach(b=>b.onclick=async()=>{ try{ await RAPPELS.simuler(b.dataset.test); b.textContent="Notification envoyée à cet appareil ✓"; }catch(e){ b.textContent="Échec du test : "+(e&&e.message||e); } });
   };
   await draw("");
 }
@@ -1017,7 +1064,7 @@ function route(){
   if(h==="rubriques") return viewCats();
   if(h==="saved") return viewSaved();
   if(h==="sources") return viewSources();
-  if(h==="rappels") return viewRappels();
+  if(h==="rappels"||h==="notifications") return viewRappels();
   return viewHome();
 }
 const scrollMemo = {};
@@ -1116,7 +1163,7 @@ const MokaAudio = (()=>{
     set("stop",()=>stop());
   }
   function startMp3(a, e){
-    st.a=a; st.fmt=e.used; st.mode="mp3"; st.entry=e; st.done=false;
+    st.a=a; st.fmt=e.used; st.mode="mp3"; st.entry=e; st.done=false; try{ RAPPELS.ecoute(a.id); }catch(_){}
     el.src=e.src; el.playbackRate=st.rate; el.defaultPlaybackRate=st.rate; el.preload="auto";
     const pos=posGet(a.id, e.used, e.vid);
     if(pos>3){ const once=()=>{ el.removeEventListener("loadedmetadata",once); if(!el.duration||pos<el.duration-3) el.currentTime=pos; }; el.addEventListener("loadedmetadata",once); }

@@ -1,19 +1,23 @@
-name: Rappels de lecture
+name: Notifications Moka
 
-# Envoie une notification Moka toutes les 2 heures, de 8 h à 22 h (heure d'Abidjan = UTC).
-# Ne fait RIEN tant que les secrets VAPID_PRIVATE_KEY et PUSH_SUBSCRIPTION ne sont pas ajoutés (voir docs/RAPPELS.md).
-# Pour désactiver : supprimer le secret PUSH_SUBSCRIPTION, ou créer la variable de dépôt RAPPELS_ACTIFS=false.
-# N'utilise aucun service payant et n'écrit rien dans le dépôt.
+# Toutes les heures (UTC) : applique les réglages de l'appareil (types, horaires, plafond quotidien, silence) et envoie, s'il y a lieu,
+# UNE notification Web Push courante (+ une alerte éventuelle). Ne fait RIEN tant que les secrets VAPID_PRIVATE_KEY et PUSH_SUBSCRIPTION
+# ne sont pas ajoutés (voir docs/NOTIFICATIONS.md). Pour tout arrêter : supprimer PUSH_SUBSCRIPTION ou créer la variable RAPPELS_ACTIFS=false.
+# Gratuit (dépôt public) ; n'écrit rien dans le dépôt ; l'état anti-répétition est conservé dans le cache GitHub.
 on:
   schedule:
-    - cron: "0 8-22/2 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "test = notification d'essai · forcer = envoyer maintenant un vrai rappel · normal = respecter l'horaire"
+        description: "normal = selon horaires · test = notification d'essai · forcer = envoyer maintenant un type · essai-a-blanc = ne rien envoyer, afficher le plan"
         type: choice
-        options: [normal, test, forcer]
+        options: [normal, test, forcer, essai-a-blanc]
         default: normal
+      type:
+        description: "Type pour test / forcer : nouveau, ancien, theme, ecoute, alerte, hebdo (vide = nouveau pour test, prochain dû pour forcer)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -34,25 +38,27 @@ jobs:
       - name: Installer web-push
         working-directory: tools/rappels
         run: npm ci --silent
-      - name: Restaurer la liste des articles déjà proposés
+      - name: Restaurer l'état (articles déjà proposés, créneaux envoyés)
         uses: actions/cache/restore@v4
         with:
           path: .rappels-etat
           key: rappels-etat-none
           restore-keys: rappels-etat-
-      - name: Envoyer le rappel
+      - name: Envoyer
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
           RAPPELS_ACTIFS: ${{ vars.RAPPELS_ACTIFS }}
+          TYPE: ${{ inputs.type }}
         run: |
           case "${{ inputs.mode }}" in
-            test) node tools/rappels/envoyer.mjs --test ;;
-            forcer) node tools/rappels/envoyer.mjs --force ;;
-            *) node tools/rappels/envoyer.mjs ;;
+            test) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--test=$TYPE"; else node tools/rappels/notifier.mjs --test; fi ;;
+            forcer) if [ -n "$TYPE" ]; then node tools/rappels/notifier.mjs "--force=$TYPE"; else node tools/rappels/notifier.mjs --force; fi ;;
+            essai-a-blanc) node tools/rappels/notifier.mjs --dry ;;
+            *) node tools/rappels/notifier.mjs ;;
           esac
-      - name: Enregistrer la liste des articles déjà proposés
-        if: ${{ always() && hashFiles('.rappels-etat/proposes.json') != '' }}
+      - name: Enregistrer l'état
+        if: ${{ always() && hashFiles('.rappels-etat/etat.json') != '' }}
         uses: actions/cache/save@v4
         with:
           path: .rappels-etat
