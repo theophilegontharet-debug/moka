@@ -1,0 +1,9 @@
+Marvell rachète Lumentum pour cent quinze milliards de dollars, un pari sur l'optique pour l'intelligence artificielle.
+
+Marvell fabrique des puces pour centres de données. Lumentum fournit des lasers et des composants optiques. L'accord, annoncé le deux novembre, est entièrement en actions : chaque action Lumentum sera échangée contre quatre virgule cinq actions Marvell, soit une prime d'environ vingt-quatre pour cent sur le cours précédant les rumeurs. Après l'opération, les actionnaires de Marvell détiendront environ soixante-sept pour cent du groupe, ceux de Lumentum trente-trois.
+
+L'argument des deux entreprises : dans les centres de données pour l'IA, les liaisons en cuivre atteignent leurs limites, et l'optique devient incontournable. Marvell apporte les puces de traitement et de commutation, Lumentum les lasers, les émetteurs-récepteurs et les commutateurs optiques.
+
+Ce que cela pourrait changer : si l'optique devient le goulot d'étranglement, posséder lasers et puces au même endroit peut redistribuer les cartes entre Marvell, Broadcom et Nvidia.
+
+L'opération doit encore être approuvée par les actionnaires et les autorités, et devrait se conclure au premier semestre deux mille vingt-huit. Les calendriers de produits du groupe combiné ne sont pas communiqués.

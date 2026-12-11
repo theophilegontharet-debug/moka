@@ -911,7 +911,7 @@ function viewSources(){
     ${window.MOKA_STANDALONE?`<div class="panel"><h2>Édition de lecture</h2>
       <p>Cette version de Moka est indépendante de claude.ai : elle affiche l'édition du 7 novembre 2026, enregistrée dans des fichiers statiques. La collecte des newsletters n'y est pas encore active.</p>
       <p>Vos articles sauvegardés restent sur cet appareil. Ils ne sont pas synchronisés avec vos autres appareils.</p>
-      <p><a class="linkbtn" href="audio/essais/">Moka Audio : écouter les essais de voix</a> · <a class="linkbtn" href="audio/tests/">essais de diction</a></p></div>`:`<div class="panel"><h2>Relever les newsletters</h2>
+</div>`:`<div class="panel"><h2>Relever les newsletters</h2>
       <p>Moka passe par votre connecteur Gmail sur claude.ai, avec deux outils de lecture seulement : <b>rechercher</b> dans le libellé et <b>lire</b> un fil. Il ne peut ni envoyer, ni supprimer, ni modifier vos emails, et la page ne voit jamais vos identifiants.</p>
       <p>À chaque relève, Moka lit au plus 6 newsletters des 3 derniers jours qu'il n'a pas encore traitées, les fait résumer par Claude avec la consigne de n'utiliser que leur contenu, puis les ajoute avec la mention « Rédigé automatiquement ».</p>
       ${S.isOwner?"":`<p class="note-line">La relève est réservée au propriétaire de Moka.</p>`}
@@ -1052,7 +1052,7 @@ function toggleSave(id){
 
 
 /* ---------- Moka Audio ----------
-   Fichiers MP3 déjà produits (voix ElevenLabs, Patrick par défaut) : élément <audio>, lecture en arrière-plan,
+   Fichiers MP3 déjà produits (voix ElevenLabs Patrick, voix unique de Moka) : élément <audio>, lecture en arrière-plan,
    commandes sur l'écran verrouillé (Media Session), reprise de la position.
    Google Chirp est retiré (novembre 2026) et il n'y a plus de repli sur une voix de l'appareil : un article sans MP3
    se lit en texte, sans bouton d'écoute. Aucun appel à un service pendant l'écoute : les MP3 sont des fichiers statiques. */
@@ -1073,7 +1073,7 @@ const MokaAudio = (()=>{
   const isGoogle=v=>v&&(v.engine==="google"||/^google:/i.test(v.id||""));   // Google Chirp : jamais proposé
   Promise.all([getJ("audio/voix.json"), getJ("audio/narrations.json")]).then(([c,n])=>{
     st.narrIdx=n||{};
-    if(c && Array.isArray(c.voix)){ st.cat=c.voix.filter(v=>!isGoogle(v)); if(!st.narr || !st.cat.some(v=>v.id===st.narr)) st.narr=(st.cat.some(v=>v.id===c.defaut)?c.defaut:st.cat[0]?.id)||null; }
+    if(c && Array.isArray(c.voix)){ st.cat=c.voix.filter(v=>!isGoogle(v)&&v.id===c.defaut);   // Patrick est l'unique voix de Moka if(!st.narr || !st.cat.some(v=>v.id===st.narr)) st.narr=(st.cat.some(v=>v.id===c.defaut)?c.defaut:st.cat[0]?.id)||null; }
     const a=S.articles.find(x=>"#a-"+x.id===location.hash); if(a) bindButton(a); });
   const vInfo=id=>st.cat.find(v=>v.id===id)||{id, name:id, label:id};
   const vShort=id=>{ const v=vInfo(id); return String(v.name||id).split(/ [-–] /)[0].trim(); };

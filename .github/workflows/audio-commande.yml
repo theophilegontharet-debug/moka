@@ -53,4 +53,5 @@ jobs:
           [ -f audio/solde.json ] && git add audio/solde.json
           git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
           git commit -m "Moka Audio : ${{ steps.cmd.outputs.mode }}"
+          git pull --rebase origin ${GITHUB_REF_NAME}
           git push origin HEAD:${GITHUB_REF_NAME}

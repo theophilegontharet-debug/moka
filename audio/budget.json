@@ -1,0 +1,6 @@
+{
+ "voix": "el:sHDOgYycy7bpotWEX7uh",
+ "reserve": 15000,
+ "marge": 500,
+ "note": "Patrick est l'unique voix de Moka. 'reserve' : crédits jamais entamés par les générations de rattrapage, gardés pour les publications jusqu'au prochain renouvellement (reset dans audio/solde.json). À ajuster au rythme de publication."
+}

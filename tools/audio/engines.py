@@ -1,9 +1,9 @@
-"""Moteurs de synthèse de Moka Audio : Google Chirp 3 HD et ElevenLabs.
+"""Moteur de synthèse de Moka Audio : ElevenLabs, voix Patrick uniquement.
 
 Utilisé uniquement côté GitHub Actions. Les clés viennent des secrets (variables d'environnement),
 partent en en-tête HTTP, ne sont jamais écrites ni affichées. Aucun appel depuis le navigateur.
 """
-import os, json, base64, urllib.request, urllib.parse
+import os, json, urllib.request, urllib.parse
 
 APOS = lambda t: t.replace("'", "’")      # règle commune : apostrophes typographiques
 
@@ -24,24 +24,6 @@ def _req(url, body=None, headers=None, method=None, timeout=180):
         raise EngineError(f"HTTP {e.code} : {e.read()[:240].decode(errors='replace')}") from None
     except urllib.error.URLError as e:
         raise EngineError(f"réseau : {e.reason}") from None
-
-
-# ---------------- Google Chirp 3 HD ----------------
-def google_tts(text=None, markup=None, voice="fr-FR-Chirp3-HD-Aoede", rate=None, pron=None):
-    # Google Chirp est retiré de Moka (novembre 2026) : aucune génération, aucun appel réseau, aucune clé lue.
-    raise EngineError("Google Chirp est désactivé dans Moka")
-    key = os.environ.get("GOOGLE_TTS_API_KEY") or ""  # noqa : code conservé pour une éventuelle réactivation
-    if not key: raise EngineError("secret GOOGLE_TTS_API_KEY absent")
-    inp = {"markup": APOS(markup)} if markup else {"text": APOS(text)}
-    if pron:
-        inp["customPronunciations"] = {"pronunciations": [
-            {"phrase": APOS(p), "phoneticEncoding": "PHONETIC_ENCODING_IPA", "pronunciation": ipa} for p, ipa in pron]}
-    cfg = {"audioEncoding": "MP3"}
-    if rate: cfg["speakingRate"] = rate
-    raw, _ = _req("https://texttospeech.googleapis.com/v1/text:synthesize",
-                  {"input": inp, "voice": {"languageCode": "fr-FR", "name": voice}, "audioConfig": cfg},
-                  {"X-Goog-Api-Key": key})
-    return base64.b64decode(json.loads(raw)["audioContent"])
 
 
 # ---------------- ElevenLabs ----------------

@@ -1,1 +1,51 @@
-{"mode": "estimer", "demande": 4, "voix": "el:sHDOgYycy7bpotWEX7uh", "modele": "eleven_v4", "articles": ["afrique-octobre-2026", "afrique-bilan-2026", "logistique-depasse-fintech", "nigeria-en-tete", "energie-recule", "femmes-fondatrices", "base-qui-samincit", "ido-sum-le-mur", "les-mesures-locales-contre-les-data-centers-gagnent-presque--20261105", "moeve-vend-ses-actifs-petroliers-algeriens-a-pertamina-20261105", "posthog-abandonne-duckdb-cinq-mois-apres-l-avoir-adopte-20261105", "sagard-boucle-a-520-millions-d-euros-son-fonds-de-fonds-dedi-20261105", "apple-reduit-le-budget-ia-de-ses-employes-20261105", "les-plus-gros-depensiers-d-ia-ont-cale-au-troisieme-trimestr-20261105", "midterms-ia"], "formats": ["comprendre"], "scripts": ["audio/scripts-v2", "audio/scripts"]}
+{
+ "mode": "estimer",
+ "demande": 5,
+ "voix": "el:sHDOgYycy7bpotWEX7uh",
+ "modele": "eleven_v4",
+ "articles": [
+  "l-afrique-du-sud-relance-son-appel-d-offres-de-2-000-mw-de-c-20261210",
+  "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209",
+  "a-p-moller-capital-rachete-le-solde-d-arise-p-l-a-olam-pour-20261209",
+  "l-afc-investit-306-m-dans-gridworks-developpeur-de-reseaux-e-20261208",
+  "la-zambie-signe-l-accord-d-achat-d-electricite-de-la-central-20261208",
+  "atlas-capital-private-equity-leve-677-m-mad-pour-un-premier-20261204",
+  "spe-capital-boucle-son-troisieme-fonds-de-private-equity-20261202",
+  "vodafone-obtient-433-m-de-l-ue-et-de-la-bei-pour-ses-reseaux-20261201",
+  "l-opep-reporte-a-juin-2027-sa-decision-sur-les-quotas-de-production-20261129",
+  "fed-l-inflation-pce-a-3-8-pour-cent-et-un-pib-revise-a-4-3-pour-cent-confortent-la-hausse-de-decembre-20261127",
+  "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124",
+  "apis-partners-prend-une-participation-majoritaire-dans-korridor-fintech-logistique-20261123",
+  "first-circle-capital-boucle-26-millions-de-dollars-pour-la-fintech-africaine-20261118",
+  "petrole-le-brent-recule-a-92-dollars-apres-une-hausse-surprise-des-stocks-americains-20261118",
+  "orange-ventures-recoit-250-millions-d-euros-dont-50-pour-l-afrique-et-le-moyen-orient-20261117",
+  "l-ifc-annonce-plus-de-500-millions-de-dollars-de-projets-a-l-africa-financial-summit-20261116",
+  "petrole-le-brent-passe-brievement-sous-90-dollars-sur-l-espoir-d-une-desescalade-avec-l-iran-20261110",
+  "mercor-leve-750-millions-de-dollars-a-20-milliards-de-valorisation-20261110",
+  "marsh-rachete-wilshire-aupres-de-cc-capital-et-motive-partners-20261110",
+  "lumepay-devoile-6-millions-de-dollars-et-ouvre-le-kenya-20261110",
+  "kps-rachete-70-pour-cent-de-mm-packaging-sur-la-base-de-2-4-milliards-d-euros-20261109",
+  "les-chiffres-du-vc-africain-varient-du-simple-au-triple-20261109",
+  "yoco-obtient-100-millions-de-dollars-de-credit-aupres-de-victory-park-20261109",
+  "openai-rachete-pierre-computer-pour-integrer-un-stockage-git-a-codex-20261104",
+  "raffinerie-dangote-introduction-en-bourse-cloturee-et-production-record-20261103",
+  "marvell-rachete-lumentum-pour-115-milliards-de-dollars-20261102",
+  "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028",
+  "dpi-venture-capital-cloture-le-fonds-nclude-a-plus-de-112-m-20261027",
+  "airtel-money-premiers-resultats-apres-londres-et-action-sous-le-prix-d-introduction-20261026",
+  "tanmiya-capital-boucle-son-deuxieme-fonds-a-130-m-avec-37-5-20261026",
+  "le-marocain-aba-life-signe-40-m-avec-admaius-pour-viser-la-l-20261024",
+  "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018",
+  "mnt-halan-la-tranche-privee-de-son-ipo-souscrite-11-2-fois-a-20261014",
+  "east-africa-foods-leve-environ-40-m-pour-sa-chaine-du-froid-20261007",
+  "infinite-partners-boucle-son-fonds-core-equity-ii-a-2-8-md-z-20261006",
+  "les-start-up-africaines-ont-depasse-2-md-leves-en-2026-mais-20261002",
+  "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001"
+ ],
+ "formats": [
+  "comprendre"
+ ],
+ "scripts": [
+  "audio/scripts-v2"
+ ]
+}

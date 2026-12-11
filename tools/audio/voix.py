@@ -1,8 +1,7 @@
-"""Catalogue des narrateurs de Moka (gratuit : aucune génération).
+"""Catalogue de Moka Audio (gratuit : aucune génération) : Patrick est l'unique voix de Moka.
 
-Lit les voix enregistrées dans le compte ElevenLabs (identifiants exacts) et écrit site/audio/voix.json,
-(Google Chirp / Aoede est retiré de Moka depuis novembre 2026). Les voix par défaut d'ElevenLabs (« premade », anglaises)
-sont ignorées. Le tarif d'une voix de la bibliothèque (×1, ×2…) est relevé quand l'API le donne.
+Relève dans le compte ElevenLabs la voix Patrick (identifiant dans audio/budget.json) et écrit site/audio/voix.json.
+Les autres voix du compte sont ignorées. Relève aussi le solde (audio/solde.json).
 """
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -23,8 +22,9 @@ try:
 except EngineError as e:
     sys.exit(f"Lecture des voix impossible : {e}")
 
+PATRICK = json.loads((root / "audio/budget.json").read_text())["voix"].split(":", 1)[1]   # voix unique de Moka
 for v in voices:
-    if v.get("category") == "premade":
+    if v["voice_id"] != PATRICK:
         continue
     lab = {k.lower(): str(val).lower() for k, val in (v.get("labels") or {}).items()}
     gender = lab.get("gender") or ("female" if "female" in json.dumps(lab) else "male" if "male" in json.dumps(lab) else None)

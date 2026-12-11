@@ -1,22 +1,19 @@
-"""Génération d'une narration Moka avec UNE voix choisie (GitHub Actions uniquement).
+"""Génération des narrations Moka avec la voix Patrick, unique voix de Moka (GitHub Actions uniquement).
 
 Commande : audio/commande.json
-  {"mode": "estimer"|"generer", "demande": n, "voix": "el:<voice_id>"|"google:Aoede",
-   "modele": "eleven_v4"|"eleven_multilingual_v2", "articles": [...], "formats": [...],
-   "scripts": "audio/scripts-v2"}
-  - estimer : gratuit, aucun appel de synthèse ; affiche le coût prévisionnel et « solde suffisant : oui/non ».
-  - generer : payant ; uniquement après accord explicite. Une même « demande » n'est jamais exécutée deux fois.
+  {"mode": "estimer"|"generer", "demande": n, "modele": "eleven_v4", "articles": [...plus récents d'abord...],
+   "formats": [...], "scripts": [...]}
+  - estimer : gratuit, aucun appel de synthèse ; affiche le coût prévisionnel et ce qui tient dans le budget.
+  - generer : payant ; une même « demande » n'est jamais exécutée deux fois.
 
-Garde-fous ElevenLabs (registre public audio/phase.json, sans solde du compte) :
-  - plafond de phase (10 000 crédits), consommation déjà enregistrée comprise ;
-  - solde vérifié avant chaque fichier (marge de 500) ; coût réel relevé après chaque fichier ;
-  - arrêt si le coût réel est inconnu ou dépasse 1,25 × l'estimation + 20 ;
-  - MP3 déjà produit pour le même texte, la même voix et le même modèle : réutilisé, rien n'est payé.
-Le solde exact du compte n'est jamais affiché (journaux publics).
+Budget (audio/budget.json) : solde RÉEL du compte lu avant chaque requête, moins une réserve conservée pour les
+publications à venir jusqu'au prochain renouvellement. Dans l'ordre de la commande, un fichier qui ne tient pas dans
+le budget n'est pas généré (pas d'audio plutôt qu'une autre voix). Un MP3 déjà produit pour le même texte, la même voix
+et le même modèle est réutilisé : rien n'est régénéré ni payé. Le solde exact n'est jamais affiché (journaux publics).
 """
 import hashlib, json, os, pathlib, re, shutil, subprocess, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from engines import APOS, EngineError, el_models, el_subscription, el_tts, google_tts
+from engines import APOS, EngineError, el_models, el_subscription, el_tts
 
 root = pathlib.Path(__file__).resolve().parents[2]
 CMD = json.loads((root / "audio/commande.json").read_text())
@@ -24,8 +21,10 @@ MODE = os.environ.get("MODE") or CMD["mode"]
 PHASE_F = root / "audio/phase.json"
 NARR_F = root / "site/audio/narrations.json"
 CAT = json.loads((root / "site/audio/voix.json").read_text())
-MARGE = 500
-GOOGLE_MAX_CHARS = 25000
+BUDGET = json.loads((root / "audio/budget.json").read_text())
+MARGE = BUDGET.get("marge", 500)
+RESERVE = BUDGET["reserve"]
+VOIX_ID = BUDGET["voix"]
 
 PAUSE_F = root / "audio/pause.json"
 PAUSE = json.loads(PAUSE_F.read_text()) if PAUSE_F.exists() else {}
@@ -33,30 +32,34 @@ if MODE == "generer" and PAUSE.get("patrick"):
     sys.exit("Patrick est en pause (audio/pause.json) : aucune génération lancée, aucun crédit dépensé. "
              "Pour reprendre : mettre \"patrick\" à false dans audio/pause.json, avec l'accord explicite du propriétaire.")
 
-phase = json.loads(PHASE_F.read_text()) if PHASE_F.exists() else {"plafond": 10000, "consomme": 0, "demandes": [], "fichiers": []}
+phase = json.loads(PHASE_F.read_text()) if PHASE_F.exists() else {"demandes": [], "fichiers": []}
 narr = json.loads(NARR_F.read_text()) if NARR_F.exists() else {}
-# plafond effectif : celui de la phase, sans jamais dépasser la limite propre à la clé API
-LIM = min(phase["plafond"], phase.get("plafond_cle") or phase["plafond"])
+# solde réel du compte (lecture seule, gratuit) ; le budget exclut la réserve
+try:
+    SUB = el_subscription()
+except EngineError as e:
+    sys.exit(f"Lecture du solde impossible : {e}")
+phase["cycle"] = {"utilises": SUB["used"], "limite": SUB["limit"], "renouvellement_unix": SUB["reset"]}
+def dispo():
+    b = el_subscription(); return (b["limit"] or 0) - (b["used"] or 0)
+BUD0 = (SUB["limit"] or 0) - (SUB["used"] or 0) - RESERVE
 
-voix = next((v for v in CAT["voix"] if v["id"] == CMD["voix"]), None)
+voix = next((v for v in CAT["voix"] if v["id"] == VOIX_ID), None)
 if not voix:
-    sys.exit(f"Voix inconnue du catalogue : {CMD['voix']} (relancer le mode voix)")
-eng = voix["engine"]
-if eng == "google":
-    sys.exit("Google Chirp est retiré de Moka : aucune génération avec cette voix.")
-modele = CMD.get("modele", "eleven_v4") if eng == "elevenlabs" else "chirp3-hd"
-if eng == "elevenlabs" and voix.get("v4") is False and modele == "eleven_v4":
+    sys.exit(f"Voix inconnue du catalogue : {VOIX_ID} (relancer le mode voix)")
+if CMD.get("voix") not in (None, VOIX_ID):
+    sys.exit("Patrick est l'unique voix de Moka : commande refusée.")
+eng = "elevenlabs"
+modele = CMD.get("modele", "eleven_v4")
+if voix.get("v4") is False and modele == "eleven_v4":
     print("Voix non optimisée pour Eleven v4 : bascule sur Multilingual v2"); modele = "eleven_multilingual_v2"
 
 # ---------- texte : règles communes + ajustements par moteur ----------
-CHIRP_PAUSE = re.compile(r"\[pause(?: short| long)?\]")
 TAG = re.compile(r"\[[a-zA-Zéèàù' -]{2,30}\]")
 
 def adapter(t):
     t = APOS(t.strip())
-    if eng == "google":
-        return TAG.sub(lambda m: m.group(0) if CHIRP_PAUSE.fullmatch(m.group(0)) else "", t)
-    t = re.sub(r"\[pause short\]\s*", "", t)            # pauses Chirp → ponctuation pour ElevenLabs
+    t = re.sub(r"\[pause short\]\s*", "", t)            # pauses → ponctuation
     t = re.sub(r"\s*\[pause(?: long)?\]\s*", "… ", t)
     if modele != "eleven_v4":                              # balises d'expression : Eleven v4 seulement
         t = TAG.sub("", t)
@@ -122,32 +125,21 @@ for fmt in CMD["formats"]:            # ordre : formats d'abord (Approfondir, Co
         h = hashlib.sha256(f"{voix['id']}|{modele}\n{text}".encode()).hexdigest()[:10]
         prev = narr.get(art, {}).get(voix["id"], {}).get(fmt)
         reuse = bool(prev and prev.get("hash") == h and (root / "site/audio" / art / prev["file"]).exists())
-        est = 0 if (reuse or eng == "google") else (round(len(text) * ratio) if ratio else None)
+        est = 0 if reuse else (round(len(text) * ratio) if ratio else None)
         plan.append({"art": art, "fmt": fmt, "src": str(p.relative_to(root)), "text": text, "hash": h, "reuse": reuse, "est": est})
 
 total = sum(x["est"] or 0 for x in plan)
 print(f"Voix {voix['label']} ({voix['id']}) · modèle {modele} · multiplicateur {mult} · tarif voix ×{tarif}")
+budget = BUD0; tient = []
 for x in plan:
-    print(f"  {x['art']}/{x['fmt']:11} {len(x['text']):5} caractères  "
-          + ("déjà généré, réutilisé" if x["reuse"] else f"≈ {x['est']} crédits" if eng == "elevenlabs" else "Google (gratuit dans le quota)")
-          + f"  [{x['src']}]")
-reste_phase = LIM - phase["consomme"]
-print(f"Total prévisionnel : {total} crédits · consommés : {phase['consomme']} · plafond effectif {LIM} (phase {phase['plafond']}, clé {phase.get('plafond_cle')}) · reste {reste_phase}")
+    if x["reuse"]: etat = "déjà généré, réutilisé"
+    elif x["est"] is not None and x["est"] <= budget: etat = f"≈ {x['est']} crédits"; budget -= x["est"]; tient.append(x)
+    else: etat = f"≈ {x['est']} crédits : HORS BUDGET (réserve de {RESERVE} préservée), pas d'audio pour l'instant"
+    print(f"  {x['art']}/{x['fmt']:11} {len(x['text']):5} caractères  {etat}  [{x['src']}]")
+print(f"Prévisionnel retenu : {sum(x['est'] for x in tient)} crédits · budget disponible hors réserve : {max(BUD0,0)} · réserve : {RESERVE}")
 
-if eng == "elevenlabs" and any(x["est"] is None for x in plan):
+if any(x["est"] is None for x in plan):
     sys.exit("Coût prévisionnel inconnu (tarif ou multiplicateur absent) : arrêt.")
-if total > reste_phase:
-    print("Le total dépasse le reste du plafond : génération dans l'ordre, tant que le budget le permet.")
-if eng == "google" and sum(len(x["text"]) for x in plan if not x["reuse"]) > GOOGLE_MAX_CHARS:
-    sys.exit("Plus de 25 000 caractères Google : arrêt.")
-
-if eng == "elevenlabs":
-    try:
-        s = el_subscription(); dispo = (s["limit"] or 0) - (s["used"] or 0)
-        print(f"Solde suffisant pour cette demande (marge {MARGE} comprise) : {'oui' if dispo >= total + MARGE else 'non'}")
-    except EngineError as e:
-        sys.exit(f"Lecture du solde impossible : {e}")
-    if dispo < MARGE + min([x["est"] for x in plan if x["est"]] or [0]): sys.exit("Solde insuffisant : arrêt.")
 
 if MODE != "generer":
     print("Mode estimer : aucune synthèse lancée."); sys.exit(0)
@@ -167,34 +159,27 @@ SET.update(CMD.get("reglages") or {})
 try:
     for x in plan:
         if x["reuse"]: continue
+        # le budget est recalculé sur le solde réel avant chaque fichier : la réserve n'est jamais entamée
+        reste = dispo() - RESERVE
+        cs = decoupe(x["text"], reste)
+        if cs is None or sum(len(c) for c in cs) * ratio > reste:
+            print(f"  — {x['art']}/{x['fmt']} : hors budget (réserve de {RESERVE} préservée), non généré"); restants.append(x); continue
         parts, cost = [], 0
-        if eng == "elevenlabs":
-            reste = LIM - phase["consomme"]; cs = decoupe(x["text"], reste)
-            if cs is None:
-                print(f"  — {x['art']}/{x['fmt']} : ne tient pas dans le reste du plafond ({reste}), non généré"); restants.append(x); continue
-            for c in cs:
-                if LIM - phase["consomme"] < len(c) * pire: raise EngineError("plafond de phase atteint (pire cas)")
-                b = el_subscription()
-                if (b["limit"] or 0) - (b["used"] or 0) < len(c) * pire + MARGE: raise EngineError("solde insuffisant")
-                mp3, annonce = el_tts(c, voix["voice_id"], modele, SET, "fr")
-                a = el_subscription(); delta = (a["used"] or 0) - (b["used"] or 0)
-                reel = annonce if annonce is not None else (delta if delta > 0 else None)
-                if reel is None:
-                    phase["consomme"] += round(len(c) * mult * tarif); save()
-                    raise EngineError("coût réel inconnu : arrêt (estimation comptée par prudence)")
-                phase["consomme"] += reel; cost += reel; parts.append(mp3); save()
-                if reel > len(c) * ratio * 1.1 + 5: raise EngineError(f"coût réel anormal ({reel})")
-        else:
-            for c in chunks(x["text"], 4000):
-                parts.append(google_tts(markup=c, voice=voix["voice"]) if "[pause" in c else google_tts(text=c, voice=voix["voice"]))
+        for c in cs:
+            if dispo() - RESERVE < len(c) * ratio + MARGE: raise EngineError("réserve atteinte")
+            b = el_subscription()
+            mp3, annonce = el_tts(c, voix["voice_id"], modele, SET, "fr")
+            a = el_subscription(); delta = (a["used"] or 0) - (b["used"] or 0)
+            reel = annonce if annonce is not None else (delta if delta > 0 else None)
+            if reel is None: raise EngineError("coût réel inconnu : arrêt par prudence")
+            cost += reel; parts.append(mp3)
+            if reel > len(c) * ratio * 1.1 + 5: raise EngineError(f"coût réel anormal ({reel})")
         mp3 = joindre(parts); name = f"{x['fmt']}-{x['hash']}.mp3"
         (root / "site/audio" / x["art"]).mkdir(parents=True, exist_ok=True)
         (root / "site/audio" / x["art"] / name).write_bytes(mp3)
-        kbps = 128000 if eng == "elevenlabs" else 32000
         narr.setdefault(x["art"], {}).setdefault(voix["id"], {})[x["fmt"]] = {
-            "file": name, "hash": x["hash"], "voice": voix["name"].split(" - ")[0].split(" – ")[0].strip(),
-            "engine": eng, "model": modele, "chars": len(x["text"]), "bytes": len(mp3),
-            "seconds": round(len(mp3) * 8 / kbps), "credits": cost}
+            "file": name, "hash": x["hash"], "voice": "Patrick", "engine": eng, "model": modele,
+            "chars": len(x["text"]), "bytes": len(mp3), "seconds": round(len(mp3) * 8 / 128000), "credits": cost}
         phase["fichiers"].append({"demande": dem, "voix": voix["id"], "modele": modele, "fichier": f"{x['art']}/{name}", "chars": len(x["text"]), "credits": cost})
         save()
         print(f"  ✓ {x['art']}/{name} · {cost} crédits")
@@ -203,6 +188,7 @@ except EngineError as e:
     for x in plan:
         if not x["reuse"] and not (root / "site/audio" / x["art"] / f"{x['fmt']}-{x['hash']}.mp3").exists(): print(f"  reste à faire : {x['art']}/{x['fmt']}")
     sys.exit(1)
+fin = el_subscription(); phase["cycle"]["utilises"] = fin["used"]
 save()
-print(f"Terminé. {phase['consomme']} crédits consommés sur un plafond effectif de {LIM}.")
+print("Terminé : réserve préservée.")
 for x in restants: print(f"  reste à faire : {x['art']}/{x['fmt']}")

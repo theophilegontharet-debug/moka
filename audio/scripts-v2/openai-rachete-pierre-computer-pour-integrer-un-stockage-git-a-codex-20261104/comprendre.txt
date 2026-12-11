@@ -1,0 +1,9 @@
+OpenAI rachète Pierre Computer, pour doter Codex de son propre stockage de code.
+
+L'annonce date du quatre novembre. Pierre Computer, une start-up de San Francisco, est la société derrière Code Storage, un service qui permet à des applications de stocker du code et de suivre son historique avec Git. Elle a aussi créé des outils open source, déjà utilisés dans l'application Codex pour naviguer dans les fichiers et relire du code. Elle compte à peine plus d'une dizaine de salariés, selon CIO.
+
+OpenAI veut intégrer les fonctions de Code Storage à Codex. Les clients actuels peuvent continuer à l'utiliser d'ici là, et les projets open source de Pierre restent ouverts.
+
+Pourquoi c'est logique : quand des agents d'intelligence artificielle écrivent du code en parallèle, la gestion des versions devient un enjeu en soi. OpenAI cherche à maîtriser cette couche, plutôt que de dépendre d'autres.
+
+On ne connaît ni le prix ni la date de finalisation. Et l'on ne sait pas si OpenAI proposera un hébergement ouvert au public, concurrent de GitHub.
