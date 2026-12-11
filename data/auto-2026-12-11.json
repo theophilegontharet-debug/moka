@@ -1,0 +1,1291 @@
+[
+ {
+  "id": "vodafone-obtient-433-m-de-l-ue-et-de-la-bei-pour-ses-reseaux-20261201",
+  "category": "tech",
+  "kind": "actu",
+  "score": 74,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-01",
+  "event_date": "2026-12-01",
+  "event_label": "1er décembre 2026",
+  "title": "Vodafone obtient 433 M€ de l'UE et de la BEI pour ses réseaux en Afrique",
+  "dek": "Un prêt de 350 M€ et une subvention de 83 M€ doivent financer des antennes et de la fibre dans cinq pays. L'UE parle de son plus gros investissement dans les télécoms africains.",
+  "brief": "La Banque européenne d'investissement et la Commission européenne ont annoncé le 1er décembre un financement de 433 M€ pour Vodafone en Égypte, Éthiopie, Mozambique, Afrique du Sud et Tanzanie. Il comprend un prêt de 350 M€ de la BEI et une subvention de 83 M€ de la Commission.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le paquet doit élargir et moderniser des réseaux mobiles et fixes dans cinq pays, au bénéfice de plus de 65 millions de clients selon Vodafone. Via sa filiale Vodacom, le groupe construira environ 5 500 sites mobiles en Égypte, en Éthiopie et en Afrique du Sud, et modernisera des sites existants."
+   },
+   {
+    "h": null,
+    "p": "Selon la BEI, le financement permettra aussi d'amener la fibre à 463 000 foyers, avec des équipements d'Ericsson et de Nokia. La BEI y voit un moyen de promouvoir des fournisseurs « de confiance » dans les infrastructures numériques stratégiques."
+   }
+  ],
+  "figures": [
+   {
+    "v": "433 M€",
+    "l": "de financement total",
+    "n": "350 M€ de prêt + 83 M€ de subvention"
+   },
+   {
+    "v": "65 M",
+    "l": "de clients concernés",
+    "n": "selon Vodafone"
+   },
+   {
+    "v": "5 500",
+    "l": "sites mobiles à construire",
+    "n": "Égypte, Éthiopie, Afrique du Sud"
+   },
+   {
+    "v": "463 000",
+    "l": "foyers raccordés en fibre",
+    "n": "selon la BEI"
+   }
+  ],
+  "moka_context": "Un prêt est remboursé avec intérêts ; une subvention ne l'est pas. Ici, l'UE mélange les deux dans sa stratégie « Global Gateway », qui vise à mobiliser des investissements dans les infrastructures à l'étranger.",
+  "why": "L'opération montre comment l'Europe finance des réseaux africains par l'intermédiaire d'un grand opérateur européen. Elle fixe aussi un critère de choix des équipementiers qui favorise des fournisseurs européens.",
+  "unknowns": [
+   "La répartition du financement par pays n'est pas détaillée dans les articles consultés",
+   "Les taux et la durée du prêt ne sont pas publiés"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Vodafone : l'UE et la BEI soutiennent Vodafone à hauteur de 433 M€",
+    "date": "2026-12-01",
+    "web": "https://www.vodafone.com/news/newsroom/public-policy/eu-eib-expansion",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "DatacenterDynamics : Vodafone obtient un prêt de 433 M€",
+    "date": "2026-12-01",
+    "web": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Brussels Times : 433 M€ pour la connectivité de 65 millions d'Africains",
+    "date": "2026-12-01",
+    "web": "https://www.brusselstimes.com/2431720/eu-backed-e433m-telecom-investment-promises-connectivity-for-65-million-africans",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "l-ifc-annonce-plus-de-500-millions-de-dollars-de-projets-a-l-africa-financial-summit-20261116"
+  ],
+  "tags": [
+   "Télécoms",
+   "BEI",
+   "Global Gateway",
+   "Afrique"
+  ],
+  "entities": [
+   "Vodafone",
+   "Vodacom",
+   "Banque européenne d'investissement",
+   "Commission européenne"
+  ],
+  "cover": {
+   "big": "433 M€",
+   "small": "Vodafone · BEI"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que Global Gateway ?",
+    "a": "Une stratégie lancée en 2021 par l'UE pour mobiliser des investissements publics et privés dans le numérique, l'énergie et les transports hors d'Europe, selon Benin Web TV."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BEI prête 350 M€ et la Commission ajoute 83 M€ de subvention.",
+     "Cinq pays : Égypte, Éthiopie, Mozambique, Afrique du Sud, Tanzanie.",
+     "Environ 5 500 sites mobiles et la fibre pour 463 000 foyers."
+    ],
+    "why": "Un des plus gros financements européens pour les télécoms africains, orienté vers des équipementiers européens.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "vf",
+       "ddn",
+       "bt"
+      ],
+      "p": [
+       "La BEI a annoncé le 1er décembre un paquet de 433 M€ pour Vodafone Group, composé d'un prêt de 350 M€ et d'une subvention de 83 M€ de la Commission européenne. L'argent doit servir à étendre et moderniser des réseaux mobiles et fixes en Égypte, en Éthiopie, au Mozambique, en Afrique du Sud et en Tanzanie.",
+       "Vodafone met en avant plus de 65 millions de clients concernés. L'UE qualifie l'opération de plus grand investissement dans les télécoms africains au titre de Global Gateway."
+      ]
+     },
+     {
+      "h": "Où va l'argent",
+      "refs": [
+       "vf",
+       "ddn",
+       "bt"
+      ],
+      "p": [
+       "Vodacom construira environ 5 500 sites mobiles en Égypte, en Éthiopie et en Afrique du Sud, et modernisera des sites existants. La BEI chiffre aussi la fibre à 463 000 foyers. Les équipements viendront d'Ericsson et de Nokia, un choix que la BEI rattache à son objectif de promouvoir des fournisseurs de confiance, ce que la presse spécialisée lit comme une référence aux fournisseurs chinois."
+      ]
+     }
+    ],
+    "limits": [
+     "Les sources reprennent surtout le communiqué de la BEI et de Vodafone.",
+     "Les conditions financières du prêt ne sont pas détaillées."
+    ],
+    "sources": [
+     {
+      "id": "vf",
+      "name": "Vodafone : l'UE et la BEI soutiennent Vodafone à hauteur de 433 M€",
+      "url": "https://www.vodafone.com/news/newsroom/public-policy/eu-eib-expansion",
+      "date": "2026-12-01"
+     },
+     {
+      "id": "ddn",
+      "name": "DatacenterDynamics : Vodafone obtient un prêt de 433 M€",
+      "url": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
+      "date": "2026-12-01"
+     },
+     {
+      "id": "bt",
+      "name": "Brussels Times : 433 M€ pour la connectivité de 65 millions d'Africains",
+      "url": "https://www.brusselstimes.com/2431720/eu-backed-e433m-telecom-investment-promises-connectivity-for-65-million-africans",
+      "date": "2026-12-01"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "spe-capital-boucle-son-troisieme-fonds-de-private-equity-20261202",
+  "category": "capital",
+  "kind": "actu",
+  "score": 74,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-02",
+  "event_date": "2026-12-02",
+  "event_label": "2 décembre 2026",
+  "title": "SPE Capital boucle son troisième fonds de private equity",
+  "dek": "Quinze investisseurs engagés dans SPE PEF III, qui a déjà placé plus de 200 M$ dans cinq sociétés en Égypte, au Maroc et en Côte d'Ivoire. Le montant final n'est pas publié.",
+  "brief": "SPE Capital a annoncé le 2 décembre la clôture finale de SPE PEF III, avec les engagements de 15 investisseurs. Le fonds avait levé 171,27 M$ à sa première clôture, pour un objectif de 350 M$ ; la taille finale n'est pas dévoilée.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le fonds a déjà investi plus de 200 M$, avec ses investisseurs, dans cinq sociétés de santé, d'industrie et de services financiers : Orchidia Pharmaceutical Industries et Delta Holdings en Égypte, Groupe Tilila Santé au Maroc, OMOA Group en Côte d'Ivoire et Tamweely Financial Services en Égypte."
+   },
+   {
+    "h": null,
+    "p": "Parmi les investisseurs cités, la BERD a engagé jusqu'à 40 M$ pour soutenir des entreprises de taille moyenne en Égypte, au Maroc et en Tunisie, et la Banque africaine de développement a approuvé 15 M$ en mars 2026. SPE prévoit cinq à six nouvelles sociétés d'ici 18 à 24 mois, surtout en contrôle."
+   }
+  ],
+  "figures": [
+   {
+    "v": "171,27 M$",
+    "l": "levés à la première clôture",
+    "n": "objectif de 350 M$"
+   },
+   {
+    "v": "15",
+    "l": "investisseurs engagés",
+    "n": "clôture finale"
+   },
+   {
+    "v": "200 M$+",
+    "l": "déjà investis",
+    "n": "cinq sociétés"
+   },
+   {
+    "v": "400 M$+",
+    "l": "investissements cumulés visés",
+    "n": "d'ici 18 à 24 mois"
+   }
+  ],
+  "moka_context": "La clôture finale d'un fonds marque la fin de la collecte : le gérant ne peut plus accepter de nouveaux investisseurs et continue d'investir ou de revendre les sociétés.",
+  "why": "Un fonds de private equity africain boucle sa levée sans publier son montant final, ce qui empêche de dire s'il a atteint son objectif de 350 M$. L'activité reste concentrée sur l'Afrique du Nord et la Côte d'Ivoire.",
+  "unknowns": [
+   "Le montant final du fonds n'est pas publié",
+   "Le sort de la vente de Tamweely à eFinance, annoncée en novembre comme proche de se conclure, reste à confirmer"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Empower Africa : SPE Capital boucle son troisième fonds africain",
+    "date": "2026-12-02",
+    "web": "https://empowerafrica.com/spe-capital-closes-third-africa-fund-after-investing-over-200-million-with-partners/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Africa Global Funds : actualités",
+    "date": "2026-12-02",
+    "web": "https://www.africaglobalfunds.com/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Innovation Village : SPE Capital atteint la clôture finale",
+    "date": "2026-12-02",
+    "web": "https://innovation-village.com/spe-capital-reaches-final-close-of-third-private-equity-fund/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "kps-rachete-70-pour-cent-de-mm-packaging-sur-la-base-de-2-4-milliards-d-euros-20261109"
+  ],
+  "tags": [
+   "Private equity",
+   "Levée de fonds",
+   "Égypte",
+   "Maroc",
+   "Côte d'Ivoire"
+  ],
+  "entities": [
+   "SPE Capital",
+   "SPE PEF III",
+   "BERD",
+   "Banque africaine de développement"
+  ],
+  "cover": {
+   "big": "15 LP",
+   "small": "SPE PEF III"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une première clôture ?",
+    "a": "C'est une étape où le fonds reçoit un premier lot d'engagements pour pouvoir investir, avant la clôture finale qui arrête le montant total."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Clôture finale de SPE PEF III, avec 15 investisseurs.",
+     "Première clôture : 171,27 M$ pour un objectif de 350 M$.",
+     "Plus de 200 M$ déjà placés dans cinq sociétés."
+    ],
+    "why": "Le fonds est bouclé, mais sans montant final public.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "ea",
+       "ag",
+       "iv"
+      ],
+      "p": [
+       "SPE Capital a annoncé la clôture finale de son troisième fonds, SPE PEF III, avec 15 investisseurs. La taille finale n'est pas communiquée. À la première clôture, le fonds avait levé 171,27 M$ face à un objectif de 350 M$.",
+       "Depuis la première clôture, il a investi plus de 200 M$ avec ses investisseurs dans cinq sociétés en Égypte, au Maroc et en Côte d'Ivoire, dans la santé, l'industrie et les services financiers."
+      ]
+     },
+     {
+      "h": "Le portefeuille et la suite",
+      "refs": [
+       "ea",
+       "ag",
+       "iv"
+      ],
+      "p": [
+       "Les cinq sociétés sont Orchidia Pharmaceutical Industries (médicaments pour les yeux), Delta Holdings (chimie de spécialité), Groupe Tilila Santé (cliniques à Agadir), OMOA Group (paiement, racheté à Adenia en 2024) et Tamweely Financial Services (crédit non bancaire). Un consortium dont SPE fait partie a accepté en août 2026 de vendre Tamweely à eFinance.",
+       "SPE vise cinq à six sociétés de plus dans les 18 à 24 mois, ce qui porterait ses investissements cumulés au-delà de 400 M$, avec une préférence pour les participations de contrôle."
+      ]
+     }
+    ],
+    "limits": [
+     "Le montant final n'étant pas public, la comparaison à l'objectif de 350 M$ n'est pas possible.",
+     "Les trois sources reprennent l'annonce de SPE."
+    ],
+    "sources": [
+     {
+      "id": "ea",
+      "name": "Empower Africa : SPE Capital boucle son troisième fonds africain",
+      "url": "https://empowerafrica.com/spe-capital-closes-third-africa-fund-after-investing-over-200-million-with-partners/",
+      "date": "2026-12-02"
+     },
+     {
+      "id": "ag",
+      "name": "Africa Global Funds : actualités",
+      "url": "https://www.africaglobalfunds.com/",
+      "date": "2026-12-02"
+     },
+     {
+      "id": "iv",
+      "name": "Innovation Village : SPE Capital atteint la clôture finale",
+      "url": "https://innovation-village.com/spe-capital-reaches-final-close-of-third-private-equity-fund/",
+      "date": "2026-12-02"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "atlas-capital-private-equity-leve-677-m-mad-pour-un-premier-20261204",
+  "category": "capital",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-04",
+  "event_date": "2026-12-04",
+  "event_label": "4 décembre 2026",
+  "title": "Atlas Capital Private Equity lève 677 M MAD pour un premier fonds marocain",
+  "dek": "Le fonds 114Fund I vise 1,2 Md MAD et des PME marocaines en croissance ou en transmission. La clôture finale est prévue au premier trimestre 2028.",
+  "brief": "La branche de capital-investissement d'Atlas Capital a tenu en novembre la première clôture de 114Fund I, à 677 millions de dirhams (environ 66,6 M$), selon Africa Private Equity News. L'objectif est de 1,2 milliard de dirhams (environ 118,1 M$).",
+  "body": [
+   {
+    "h": null,
+    "p": "Le fonds est généraliste. Il prendra des participations minoritaires ou majoritaires dans des PME et entreprises moyennes marocaines, pour de la croissance et de la transmission. Les tickets iront de 80 à 240 millions de dirhams par société (environ 7,9 à 23,6 M$)."
+   },
+   {
+    "h": null,
+    "p": "La clôture finale est prévue au premier trimestre 2028. L'article ne nomme pas les investisseurs ni les secteurs visés. La responsable de l'activité est Khaoula Ramdi, associée gérante."
+   }
+  ],
+  "figures": [
+   {
+    "v": "677 M MAD",
+    "l": "à la première clôture",
+    "n": "environ 66,6 M$"
+   },
+   {
+    "v": "1,2 Md MAD",
+    "l": "objectif visé",
+    "n": "environ 118,1 M$"
+   },
+   {
+    "v": "80–240 M MAD",
+    "l": "par société",
+    "n": "environ 7,9 à 23,6 M$"
+   },
+   {
+    "v": "T1 2028",
+    "l": "clôture finale prévue",
+    "n": ""
+   }
+  ],
+  "moka_context": "Le capital de transmission aide un propriétaire de PME à passer la main : le fonds rachète tout ou partie de l'entreprise et accompagne la suite.",
+  "why": "Les fonds de taille modeste comme celui-ci ciblent le tissu de PME marocaines, moins couvert que les grandes opérations. Le calendrier de collecte, jusqu'en 2028, est long.",
+  "unknowns": [
+   "Les investisseurs du fonds ne sont pas nommés",
+   "Les secteurs visés ne sont pas précisés"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : première clôture pour Atlas Capital Private Equity",
+    "date": "2026-12-04",
+    "web": "https://www.africaprivateequitynews.com/p/morocco-first-close-for-atlas-capital",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "pe-sous-pression"
+  ],
+  "tags": [
+   "Private equity",
+   "Maroc",
+   "PME",
+   "Transmission"
+  ],
+  "entities": [
+   "Atlas Capital",
+   "Atlas Capital Private Equity",
+   "Khaoula Ramdi"
+  ],
+  "cover": {
+   "big": "677 M MAD",
+   "small": "114Fund I"
+  },
+  "explain": [
+   {
+    "q": "Que veut dire « capital de transmission » ?",
+    "a": "Un fonds rachète une entreprise dont le dirigeant veut partir, souvent une PME familiale, et prépare la suite avec une équipe de gestion."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Première clôture à 677 M MAD (≈ 66,6 M$) en novembre.",
+     "Objectif de 1,2 Md MAD, clôture finale au T1 2028.",
+     "Cible : PME marocaines, tickets de 80 à 240 M MAD."
+    ],
+    "why": "Un petit fonds local qui dépend d'une collecte étalée sur plus d'un an.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "apen"
+      ],
+      "p": [
+       "Atlas Capital Private Equity, filiale de la banque d'investissement marocaine Atlas Capital, a tenu la première clôture de 114Fund I en novembre 2026 à 677 millions de dirhams. Il vise 1,2 milliard de dirhams, avec une clôture finale au premier trimestre 2028.",
+       "Le fonds est généraliste. Il prendra des participations minoritaires ou majoritaires dans des PME et entreprises moyennes marocaines, avec un rôle actif au conseil d'administration et une création de valeur par la croissance interne, l'acquisition de petites sociétés, ou les deux."
+      ]
+     }
+    ],
+    "limits": [
+     "Une seule source a été trouvée ; les montants en dollars sont des conversions de cette source.",
+     "Aucun investisseur ni secteur n'est nommé."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : première clôture pour Atlas Capital Private Equity",
+      "url": "https://www.africaprivateequitynews.com/p/morocco-first-close-for-atlas-capital",
+      "date": "2026-12-04"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 sources."
+   }
+  }
+ },
+ {
+  "id": "l-afc-investit-306-m-dans-gridworks-developpeur-de-reseaux-e-20261208",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 76,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "L'AFC investit 306 M$ dans Gridworks, développeur de réseaux électriques africains",
+  "dek": "Africa Finance Corporation et sa filiale prendront la majorité de la société créée en 2019 par l'institution britannique BII, qui reste actionnaire minoritaire.",
+  "brief": "Africa Finance Corporation et AFC Capital Partners ont annoncé le 8 décembre un investissement de 306 M$ dans Gridworks, développeur de lignes de transport et de distribution d'électricité. Ils en deviendront les actionnaires majoritaires, sous réserve d'approbations.",
+  "body": [
+   {
+    "h": null,
+    "p": "Gridworks a été créé en 2019 par British International Investment (BII), l'institution britannique de financement du développement, qui garde une participation minoritaire importante. La société investit dans des projets de transport, de distribution et hors réseau en Afrique."
+   },
+   {
+    "h": null,
+    "p": "Jusqu'à 75 M$ viendront du fonds Infrastructure Climate Resilient Fund d'AFC Capital Partners, doté de 750 M$ et adossé au Fonds vert pour le climat. Gridworks a récemment bouclé le financement d'un projet de 50 M$ en Ouganda, la modernisation du poste d'Amari, et avance des projets au Mozambique et au Burundi."
+   }
+  ],
+  "figures": [
+   {
+    "v": "306 M$",
+    "l": "investis par AFC et ACP",
+    "n": "majorité de Gridworks"
+   },
+   {
+    "v": "75 M$",
+    "l": "au plus, via le fonds ICRF",
+    "n": "fonds de 750 M$"
+   },
+   {
+    "v": "2019",
+    "l": "création de Gridworks",
+    "n": "par BII"
+   },
+   {
+    "v": "50 M$",
+    "l": "projet Amari en Ouganda",
+    "n": "financement bouclé"
+   }
+  ],
+  "moka_context": "Transport et distribution désignent les lignes à haute tension et les réseaux locaux qui acheminent le courant des centrales aux clients. Leur faiblesse limite la production utile en Afrique.",
+  "why": "Le réseau est un goulet d'étranglement du secteur électrique africain. Le passage d'un fonds de développement britannique à un investisseur panafricain majoritaire signale un relais par des capitaux africains.",
+  "unknowns": [
+   "La part de capital détenue par chacun après l'opération n'est pas publiée",
+   "L'opération reste soumise aux conditions habituelles et à des approbations"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "IPE Real Assets : l'AFC investit 306 M$ dans Gridworks",
+    "date": "2026-12-08",
+    "web": "https://realassets.ipe.com/news/afc-invests-306m-in-african-grid-developer-gridworks/10139703.article",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "APO Group : communiqué d'Africa Finance Corporation",
+    "date": "2026-12-08",
+    "web": "https://africa.com/apo/africa-finance-corporation-afc-and-afc-capital-partners-to-invest-us306-million-in-gridworks-to-accelerate-electrification-across-africa",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "T&D World : l'AFC investit 306 M$ dans les réseaux africains",
+    "date": "2026-12-08",
+    "web": "https://www.tdworld.com/utility-business/news/55423724/afc-makes-306-million-investment-in-african-transmission-and-distribution-infrastructure",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028"
+  ],
+  "tags": [
+   "Réseaux électriques",
+   "AFC",
+   "BII",
+   "Infrastructures"
+  ],
+  "entities": [
+   "Africa Finance Corporation",
+   "AFC Capital Partners",
+   "Gridworks",
+   "British International Investment"
+  ],
+  "cover": {
+   "big": "306 M$",
+   "small": "Gridworks · AFC"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi les réseaux comptent-ils ?",
+    "a": "Sans lignes pour relier centrales, industries et foyers, produire plus d'électricité ne suffit pas. Gridworks vise justement ces lignes."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "AFC et ACP investissent 306 M$ et deviennent majoritaires.",
+     "BII, fondateur en 2019, reste minoritaire.",
+     "Jusqu'à 75 M$ via un fonds de 750 M$ adossé au Fonds vert pour le climat."
+    ],
+    "why": "Un capital panafricain prend le relais d'un bailleur britannique dans les réseaux électriques.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'opération",
+      "refs": [
+       "ipe",
+       "apo",
+       "tdw"
+      ],
+      "p": [
+       "AFC et sa filiale AFC Capital Partners investiront 306 M$ dans Gridworks et en deviendront les actionnaires majoritaires conjoints. BII, qui a créé la société en 2019, reste actionnaire minoritaire important. L'opération est soumise aux conditions de clôture et aux approbations réglementaires.",
+       "Jusqu'à 75 M$ viendront du fonds ICRF d'AFC Capital Partners, un véhicule de financement mixte de 750 M$ dont le Fonds vert pour le climat est l'ancre."
+      ]
+     },
+     {
+      "h": "Le contexte de Gridworks",
+      "refs": [
+       "ipe",
+       "apo",
+       "tdw"
+      ],
+      "p": [
+       "Gridworks développe et finance des projets de transport, de distribution et hors réseau. Elle a récemment bouclé le financement du projet Amari en Ouganda, d'environ 50 M$, présenté comme la première ligne de transport indépendante à ce stade en Afrique, et avance au Mozambique et au Burundi."
+      ]
+     }
+    ],
+    "limits": [
+     "Le prix et la part de capital de chacun ne sont pas détaillés.",
+     "Les sources reprennent surtout le communiqué d'AFC."
+    ],
+    "sources": [
+     {
+      "id": "ipe",
+      "name": "IPE Real Assets : l'AFC investit 306 M$ dans Gridworks",
+      "url": "https://realassets.ipe.com/news/afc-invests-306m-in-african-grid-developer-gridworks/10139703.article",
+      "date": "2026-12-08"
+     },
+     {
+      "id": "apo",
+      "name": "APO Group : communiqué d'Africa Finance Corporation",
+      "url": "https://africa.com/apo/africa-finance-corporation-afc-and-afc-capital-partners-to-invest-us306-million-in-gridworks-to-accelerate-electrification-across-africa",
+      "date": "2026-12-08"
+     },
+     {
+      "id": "tdw",
+      "name": "T&D World : l'AFC investit 306 M$ dans les réseaux africains",
+      "url": "https://www.tdworld.com/utility-business/news/55423724/afc-makes-306-million-investment-in-african-transmission-and-distribution-infrastructure",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "a-p-moller-capital-rachete-le-solde-d-arise-p-l-a-olam-pour-20261209",
+  "category": "capital",
+  "kind": "actu",
+  "score": 72,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-12-09",
+  "event_label": "9 décembre 2026",
+  "title": "A.P. Moller Capital rachète le solde d'Arise P&L à Olam pour 185 M$ au plus",
+  "dek": "Le fonds Africa Infrastructure Fund I passera de 42,3 % à 74,7 % de l'opérateur de ports de Gabon et de Côte d'Ivoire, après l'échec d'une première vente.",
+  "brief": "A.P. Moller Capital a accepté d'acheter les 32,41 % d'Arise Ports & Logistics encore détenus par Olam, pour 185 M$ au plus. Son fonds Africa Infrastructure Fund I deviendra actionnaire majoritaire, avec 74,7 %.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le prix comprend 25 M$ en numéraire à la signature, 140 M$ sous forme de billet remboursable à deux ans avec un intérêt de 8 %, et un complément pouvant atteindre 20 M$ selon l'EBITDA des exercices 2027 et 2028, d'après Dealroom."
+   },
+   {
+    "h": null,
+    "p": "Olam avait signé plus tôt un accord de 175 M$ avec la société dubaïote Equitane, qui a été résilié en novembre. Arise P&L exploite trois ports au Gabon et en Côte d'Ivoire ; A.P. Moller Capital la détient depuis 2020 avec Olam et Africa Finance Corporation."
+   }
+  ],
+  "figures": [
+   {
+    "v": "185 M$",
+    "l": "au plus, pour 32,41 %",
+    "n": "dont 25 M$ comptant"
+   },
+   {
+    "v": "74,7 %",
+    "l": "part future du fonds",
+    "n": "contre 42,3 % aujourd'hui"
+   },
+   {
+    "v": "8 %",
+    "l": "intérêt du billet de 140 M$",
+    "n": "remboursable en 2 ans"
+   },
+   {
+    "v": "175 M$",
+    "l": "accord précédent avec Equitane",
+    "n": "résilié en novembre"
+   }
+  ],
+  "moka_context": "Une clause de complément de prix (« earn-out ») lie une partie du paiement aux résultats futurs de la société achetée, ici l'EBITDA de 2027 et 2028.",
+  "why": "L'opération fait d'A.P. Moller Capital le contrôleur d'un des rares opérateurs portuaires d'Afrique de l'Ouest et du Centre détenus par un fonds. Elle clôt un feuilleton de vente commencé en 2025.",
+  "unknowns": [
+   "La date de finalisation n'est pas précisée",
+   "Les approbations réglementaires nécessaires ne sont pas détaillées"
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Africa Private Equity News : A.P. Moller Capital va prendre la majorité d'Arise P&L",
+    "date": "2026-12-09",
+    "web": "https://www.africaprivateequitynews.com/p/ap-moller-capital-to-take-majority",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Dealroom : Olam conclut un nouvel accord de 185 M$",
+    "date": "2026-12-09",
+    "web": "https://dealroom.co/news/180147-olam-strikes-new-185m-deal-to-exit-arise-p-l-after-failed-sale/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "apis-partners-prend-une-participation-majoritaire-dans-korridor-fintech-logistique-20261123"
+  ],
+  "tags": [
+   "Ports",
+   "Private equity",
+   "Infrastructures",
+   "Gabon",
+   "Côte d'Ivoire"
+  ],
+  "entities": [
+   "A.P. Moller Capital",
+   "Arise P&L",
+   "Olam",
+   "Equitane",
+   "Africa Finance Corporation"
+  ],
+  "cover": {
+   "big": "74,7 %",
+   "small": "Arise P&L"
+  },
+  "explain": [
+   {
+    "q": "Qui détient Arise P&L aujourd'hui ?",
+    "a": "Selon Africa Private Equity News, le fonds de A.P. Moller Capital détient 42,3 % dans une coentreprise avec Olam et Africa Finance Corporation."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "185 M$ au plus pour 32,41 % d'Arise P&L.",
+     "Part du fonds : de 42,3 % à 74,7 %.",
+     "Un accord de 175 M$ avec Equitane avait été résilié en novembre."
+    ],
+    "why": "Un fonds prend le contrôle d'un opérateur portuaire après une vente avortée.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'accord",
+      "refs": [
+       "apen",
+       "dr"
+      ],
+      "p": [
+       "Olam International a accepté une offre ferme d'AIF GPP Arise Limited, véhicule britannique lié à Africa Infrastructure Fund I d'A.P. Moller Capital, pour ses 32,41 % d'Arise P&L, pour 185 M$ au plus. Après l'opération, le fonds détiendra 74,7 %.",
+       "Le prix comporte 25 M$ comptant, un billet de 140 M$ à deux ans à 8 % et un complément pouvant atteindre 20 M$ lié à l'EBITDA de 2027 et 2028."
+      ]
+     },
+     {
+      "h": "Une vente déjà tentée",
+      "refs": [
+       "apen",
+       "dr"
+      ],
+      "p": [
+       "Olam avait annoncé en avril 2025 la vente de la même part à Equitane DMCC pour 175 M$. Cet accord a pris fin en novembre 2026, ce qui a ouvert la voie à la nouvelle offre. Arise P&L exploite trois ports au Gabon et en Côte d'Ivoire."
+      ]
+     }
+    ],
+    "limits": [
+     "Deux sources seulement détaillent le prix.",
+     "La date de finalisation n'est pas connue."
+    ],
+    "sources": [
+     {
+      "id": "apen",
+      "name": "Africa Private Equity News : A.P. Moller Capital va prendre la majorité d'Arise P&L",
+      "url": "https://www.africaprivateequitynews.com/p/ap-moller-capital-to-take-majority",
+      "date": "2026-12-09"
+     },
+     {
+      "id": "dr",
+      "name": "Dealroom : Olam conclut un nouvel accord de 185 M$",
+      "url": "https://dealroom.co/news/180147-olam-strikes-new-185m-deal-to-exit-arise-p-l-after-failed-sale/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 2 sources."
+   }
+  }
+ },
+ {
+  "id": "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209",
+  "category": "monde",
+  "kind": "actu",
+  "score": 80,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-12-09",
+  "event_label": "9 décembre 2026",
+  "title": "La Fed relève ses taux de 0,25 point, à 4,00–4,25 %, et prévoit deux hausses en 2027",
+  "dek": "Le vote est unanime (12 voix contre 0). C'est la deuxième hausse de l'année, après celle de septembre, sous la présidence de Kevin Warsh.",
+  "brief": "La Réserve fédérale américaine a relevé le 9 décembre son taux directeur de 25 points de base, à 4,00–4,25 %, à l'unanimité. Les projections médianes des responsables montrent un taux de 4,6 % fin 2027.",
+  "body": [
+   {
+    "h": null,
+    "p": "Il s'agit de la deuxième hausse de 2026 : la Fed avait déjà monté ses taux en septembre, puis fait une pause en octobre. Les marchés tablent sur deux nouvelles hausses de 25 points en 2027, selon Advisor Perspectives."
+   },
+   {
+    "h": null,
+    "p": "Le lendemain, l'inflation américaine de novembre est ressortie à 3,7 % sur un an, avec 2,9 % hors énergie et alimentation, selon Journal Arta. Le président du comité, Kevin Warsh, a défendu la décision, malgré des protestations de Donald Trump rapportées par CNBC."
+   }
+  ],
+  "figures": [
+   {
+    "v": "4,00–4,25 %",
+    "l": "nouvelle cible du taux directeur",
+    "n": "+25 points de base"
+   },
+   {
+    "v": "12–0",
+    "l": "vote du comité",
+    "n": "unanimité"
+   },
+   {
+    "v": "4,6 %",
+    "l": "taux médian prévu fin 2027",
+    "n": "contre 4,1 % en septembre"
+   },
+   {
+    "v": "3,7 %",
+    "l": "inflation de novembre",
+    "n": "sur un an"
+   }
+  ],
+  "moka_context": "Le taux directeur est le taux auquel les banques se prêtent à très court terme. Quand il monte, le crédit coûte plus cher et le dollar tend à se renforcer, ce qui pèse sur les pays africains endettés en dollars.",
+  "why": "Des taux américains plus élevés plus longtemps renchérissent la dette en dollars des États et des entreprises africains, et peuvent freiner les levées de fonds en capital-risque.",
+  "unknowns": [
+   "L'effet précis sur les taux de refinancement des pays africains n'est pas mesuré dans les sources consultées"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "Advisor Perspectives : décision de taux de la Fed du 9 décembre 2026",
+    "date": "2026-12-09",
+    "web": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "CNBC : la Fed relève ses taux et annonce deux hausses en 2027",
+    "date": "2026-12-09",
+    "web": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "Journal Arta : la Fed relève à 4,25 %, inflation à 3,7 %",
+    "date": "2026-12-09",
+    "web": "https://journalarta.com/en/2026/12/10/fed-rate-hike-december-2026-cpi-3-7-percent/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "fed-l-inflation-pce-a-3-8-pour-cent-et-un-pib-revise-a-4-3-pour-cent-confortent-la-hausse-de-decembre-20261127"
+  ],
+  "tags": [
+   "Fed",
+   "Taux directeur",
+   "Inflation",
+   "Dollar"
+  ],
+  "entities": [
+   "Réserve fédérale",
+   "Kevin Warsh",
+   "Donald Trump"
+  ],
+  "cover": {
+   "big": "4,00–4,25 %",
+   "small": "Fed"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi la Fed relève-t-elle ses taux ?",
+    "a": "Pour freiner une inflation toujours bien au-dessus de sa cible de 2 %, selon Seeking Alpha. Le communiqué cite aussi une activité forte et des dépenses résilientes."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Hausse de 25 points de base à 4,00–4,25 %, à l'unanimité.",
+     "Deuxième hausse de 2026 après septembre.",
+     "Taux médian de 4,6 % attendu fin 2027."
+    ],
+    "why": "Un dollar cher et des taux élevés plus longtemps compliquent le financement de l'Afrique.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "La décision",
+      "refs": [
+       "ap",
+       "cnbc",
+       "ja"
+      ],
+      "p": [
+       "Le comité de politique monétaire de la Fed a voté 12 voix contre 0 pour relever le taux directeur de 25 points de base, à 4,00–4,25 %. C'est le dernier rendez-vous de 2026 et la deuxième hausse de l'année.",
+       "Le nouveau graphique des projections place le taux médian à 4,6 % fin 2027, contre 4,1 % en septembre, et les marchés anticipent deux hausses supplémentaires."
+      ]
+     },
+     {
+      "h": "Le contexte",
+      "refs": [
+       "ap",
+       "cnbc",
+       "ja"
+      ],
+      "p": [
+       "L'inflation américaine de novembre est ressortie à 3,7 % sur un an, selon Journal Arta. Le communiqué de la Fed invoque une activité solide, des dépenses résilientes, un investissement soutenu et une inflation élevée. Warsh dirige la Fed et a défendu la hausse face aux critiques de Donald Trump rapportées par CNBC."
+      ]
+     }
+    ],
+    "limits": [
+     "La page de CNBC n'a pas pu être lue en entier ; ses éléments viennent de l'extrait de recherche.",
+     "Plusieurs sources secondaires reprennent les mêmes chiffres."
+    ],
+    "sources": [
+     {
+      "id": "ap",
+      "name": "Advisor Perspectives : décision de taux de la Fed du 9 décembre 2026",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+      "date": "2026-12-09"
+     },
+     {
+      "id": "cnbc",
+      "name": "CNBC : la Fed relève ses taux et annonce deux hausses en 2027",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+      "date": "2026-12-09"
+     },
+     {
+      "id": "ja",
+      "name": "Journal Arta : la Fed relève à 4,25 %, inflation à 3,7 %",
+      "url": "https://journalarta.com/en/2026/12/10/fed-rate-hike-december-2026-cpi-3-7-percent/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 3 sources."
+   }
+  }
+ },
+ {
+  "id": "la-zambie-signe-l-accord-d-achat-d-electricite-de-la-central-20261208",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "La Zambie signe l'accord d'achat d'électricité de la centrale solaire de Mumbwa, 250 MW",
+  "dek": "Le contrat lie le service public ZESCO à Orascom Mumbwa Power Company. Le pays cherche à moins dépendre d'une hydroélectricité touchée par la sécheresse.",
+  "brief": "Un contrat d'achat d'électricité pour le projet solaire de Mumbwa, de 250 MW, a été signé le 8 décembre à Lusaka entre ZESCO et Orascom Mumbwa Power Company, selon PV Tech.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le développeur est une coentreprise entre le groupe d'infrastructures Orascom et la société égyptienne EGAAD. La centrale sera située dans le district de Mumbwa, province centrale. Le ministre de l'Énergie, Peter Kapala, a appelé à poursuivre les investissements privés dans les renouvelables et à privilégier l'emploi et les compétences locaux."
+   },
+   {
+    "h": null,
+    "p": "Le projet doit diversifier le bouquet énergétique du pays et réduire sa dépendance à l'hydroélectricité, affectée par la sécheresse. PV Tech ne précise ni le tarif, ni le financement, ni le calendrier."
+   }
+  ],
+  "figures": [
+   {
+    "v": "250 MW",
+    "l": "de capacité",
+    "n": "solaire photovoltaïque"
+   },
+   {
+    "v": "8 déc.",
+    "l": "signature du contrat",
+    "n": "à Lusaka"
+   },
+   {
+    "v": "350 MW",
+    "l": "projet Nambala voisin",
+    "n": "à terme, selon PV Tech"
+   }
+  ],
+  "moka_context": "Un contrat d'achat d'électricité (PPA) fixe qu'un producteur vendra son courant à un acheteur, ici l'opérateur public, à des conditions convenues. Il est souvent exigé par les banques avant de financer une centrale.",
+  "why": "La Zambie dépend de l'hydroélectricité et subit les sécheresses. Chaque centrale solaire signée réduit ce risque, mais le tarif et le financement de celle-ci ne sont pas publics.",
+  "unknowns": [
+   "Le tarif du contrat n'est pas publié",
+   "Le financement et la date de mise en service ne sont pas précisés"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "PV Tech : PPA pour une centrale solaire de 250 MW en Zambie",
+    "date": "2026-12-08",
+    "web": "https://www.pv-tech.org/ppa-250mw-zambian-pv-power-plant-mumbwa/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "SolarQuarter : la Zambie signe le PPA de Mumbwa",
+    "date": "2026-12-08",
+    "web": "https://solarquarter.com/2026/12/09/zambia-signs-ppa-for-250-mw-mumbwa-solar-power-project/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028"
+  ],
+  "tags": [
+   "Solaire",
+   "Zambie",
+   "PPA",
+   "Hydroélectricité"
+  ],
+  "entities": [
+   "ZESCO",
+   "Orascom",
+   "EGAAD",
+   "Peter Kapala"
+  ],
+  "cover": {
+   "big": "250 MW",
+   "small": "Mumbwa"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi diversifier au-delà de l'hydroélectricité ?",
+    "a": "La production hydraulique baisse quand les rivières manquent d'eau. Le solaire apporte une source indépendante des pluies, selon l'argument avancé dans PV Tech."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "PPA de 250 MW signé le 8 décembre à Lusaka.",
+     "Développeur : Orascom et EGAAD.",
+     "Objectif : moins dépendre d'une hydroélectricité fragilisée par la sécheresse."
+    ],
+    "why": "Un nouveau contrat solaire pour la Zambie, sans tarif connu.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "L'accord",
+      "refs": [
+       "pvt",
+       "sq"
+      ],
+      "p": [
+       "Le PPA du projet solaire de Mumbwa a été signé à Lusaka le 8 décembre entre ZESCO et Orascom Mumbwa Power Company, une coentreprise d'Orascom et d'EGAAD. La centrale de 250 MW sera installée dans la province centrale.",
+       "Le ministre Peter Kapala a demandé aux développeurs de privilégier la participation locale, l'emploi et les compétences."
+      ]
+     },
+     {
+      "h": "Les projets voisins",
+      "refs": [
+       "pvt",
+       "sq"
+      ],
+      "p": [
+       "PV Tech cite aussi le projet Nambala, à terme 350 MW, un projet de 112 MW de Solarcentury Africa annoncé en octobre et une centrale de 100 MW mise en service par Nava Limited un mois plus tôt."
+      ]
+     }
+    ],
+    "limits": [
+     "Peu de détails financiers dans les sources.",
+     "Les deux sources reprennent la même cérémonie."
+    ],
+    "sources": [
+     {
+      "id": "pvt",
+      "name": "PV Tech : PPA pour une centrale solaire de 250 MW en Zambie",
+      "url": "https://www.pv-tech.org/ppa-250mw-zambian-pv-power-plant-mumbwa/",
+      "date": "2026-12-08"
+     },
+     {
+      "id": "sq",
+      "name": "SolarQuarter : la Zambie signe le PPA de Mumbwa",
+      "url": "https://solarquarter.com/2026/12/09/zambia-signs-ppa-for-250-mw-mumbwa-solar-power-project/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 2 sources."
+   }
+  }
+ },
+ {
+  "id": "l-afrique-du-sud-relance-son-appel-d-offres-de-2-000-mw-de-c-20261210",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 74,
+  "origin": "claude-session",
+  "collected_at": "2026-12-11T10:30:00.000Z",
+  "published_date": "2026-12-10",
+  "event_date": "2026-12-10",
+  "event_label": "10 décembre 2026",
+  "title": "L'Afrique du Sud relance son appel d'offres de 2 000 MW de centrales à gaz",
+  "dek": "Le premier appel d'offres s'était clos en octobre sans lauréat à cause de l'approvisionnement en gaz. La mise en service est repoussée de 2030 à 2032/33.",
+  "brief": "L'Afrique du Sud a lancé le 10 décembre un nouvel appel d'offres pour 2 000 MW de production à partir de gaz par des producteurs privés, avec des règles révisées, a indiqué le ministre Kgosientsho Ramokgopa, d'après Reuters.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le premier appel d'offres a été clos en octobre sans retenir de soumissionnaire, à cause de difficultés d'approvisionnement en gaz. Le nouveau texte traite l'accès au réseau, les garanties de fourniture de combustible et des délais plus longs, en raison de la durée d'obtention des turbines à gaz."
+   },
+   {
+    "h": null,
+    "p": "La date de mise en service passe de 2030 à 2032/33. Une grande partie du gaz arrive par gazoduc depuis les champs de Pande et Temane au Mozambique, décrits comme en déclin rapide. Le calendrier du terminal GNL de Zululand est intégré à cette date."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2 000 MW",
+    "l": "de capacité à attribuer",
+    "n": "gaz, producteurs privés"
+   },
+   {
+    "v": "2032/33",
+    "l": "nouvelle mise en service",
+    "n": "contre 2030"
+   },
+   {
+    "v": "Octobre",
+    "l": "clôture sans lauréat",
+    "n": "premier appel d'offres"
+   }
+  ],
+  "moka_context": "Le gaz sert de relais entre le charbon et les renouvelables : les centrales démarrent vite quand le soleil et le vent manquent. Mais il faut du gaz, d'où l'importance d'un terminal de GNL.",
+  "why": "Le retard de deux ans ou plus montre que l'offre de gaz, et pas seulement l'argent, limite le programme. L'Afrique du Sud devra remplacer des centrales à charbon vieillissantes tout en gérant un gaz mozambicain en déclin.",
+  "unknowns": [
+   "Le nombre de soumissionnaires attendus et la date limite de dépôt des offres ne sont pas indiqués dans les extraits consultés"
+  ],
+  "verification": "confirme",
+  "sources": [
+   {
+    "name": "CNBC Africa (Reuters) : l'Afrique du Sud lance un nouvel appel d'offres de 2 000 MW de gaz",
+    "date": "2026-12-10",
+    "web": "https://www.cnbcafrica.com/2026/south-africa-launches-new-2000-mw-gas-tender",
+    "web_label": "Article d'origine",
+    "pub": 1
+   },
+   {
+    "name": "IOL : Ramokgopa relance le programme de gaz de 2 000 MW",
+    "date": "2026-12-10",
+    "web": "https://iol.co.za/business/2026-12-10-ramokgopa-moves-to-revive-stalled-2000mw-gas-to-power-programme/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [
+   "l-opep-reporte-a-juin-2027-sa-decision-sur-les-quotas-de-production-20261129"
+  ],
+  "tags": [
+   "Gaz",
+   "Afrique du Sud",
+   "Appel d'offres",
+   "GNL"
+  ],
+  "entities": [
+   "Kgosientsho Ramokgopa",
+   "Sasol",
+   "Zululand Energy Terminal"
+  ],
+  "cover": {
+   "big": "2 000 MW",
+   "small": "Gaz · Afrique du Sud"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi le premier appel d'offres a-t-il échoué ?",
+    "a": "Le gouvernement l'a clos en octobre sans choisir de lauréat, en citant des difficultés d'approvisionnement en gaz."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Nouvel appel d'offres de 2 000 MW de gaz lancé le 10 décembre.",
+     "Mise en service repoussée de 2030 à 2032/33.",
+     "Règles révisées sur le réseau, le combustible et les délais."
+    ],
+    "why": "L'approvisionnement en gaz reste le point faible du programme.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui change",
+      "refs": [
+       "cnbca",
+       "iol"
+      ],
+      "p": [
+       "Le gouvernement a lancé un nouvel appel d'offres de 2 000 MW de gaz pour des producteurs privés, après l'échec du premier en octobre. Le ministre de l'Électricité et de l'Énergie, Kgosientsho Ramokgopa, a présenté les nouvelles règles lors d'un point presse au Cap.",
+       "Elles couvrent l'accès au réseau, les garanties de fourniture de gaz et des délais plus longs. Les projets devraient livrer en 2032/33."
+      ]
+     },
+     {
+      "h": "Pourquoi le gaz pose problème",
+      "refs": [
+       "cnbca",
+       "iol"
+      ],
+      "p": [
+       "La plus grande part du gaz du pays arrive par gazoduc des champs de Pande et Temane, au Mozambique, que l'article décrit comme en déclin rapide. Le terminal de GNL de Zululand, le premier du pays, est intégré au calendrier de mise en service."
+      ]
+     }
+    ],
+    "limits": [
+     "Les deux sources reprennent le même briefing du ministre.",
+     "Aucune information sur le calendrier des offres."
+    ],
+    "sources": [
+     {
+      "id": "cnbca",
+      "name": "CNBC Africa (Reuters) : l'Afrique du Sud lance un nouvel appel d'offres de 2 000 MW de gaz",
+      "url": "https://www.cnbcafrica.com/2026/south-africa-launches-new-2000-mw-gas-tender",
+      "date": "2026-12-10"
+     },
+     {
+      "id": "iol",
+      "name": "IOL : Ramokgopa relance le programme de gaz de 2 000 MW",
+      "url": "https://iol.co.za/business/2026-12-10-ramokgopa-moves-to-revive-stalled-2000mw-gas-to-power-programme/",
+      "date": "2026-12-10"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 2 sources."
+   }
+  }
+ }
+]
