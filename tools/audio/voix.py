@@ -6,7 +6,7 @@ sont ignorées. Le tarif d'une voix de la bibliothèque (×1, ×2…) est relev�
 """
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from engines import EngineError, el_my_voices, el_find_shared, el_models
+from engines import EngineError, el_my_voices, el_find_shared, el_models, el_subscription
 
 root = pathlib.Path(__file__).resolve().parents[2]
 OUT = root / "site/audio/voix.json"
@@ -50,3 +50,14 @@ OUT.write_text(json.dumps({"defaut": default, "voix": cat,
 print(f"{len(cat)} voix ElevenLabs du compte. Narrateur par défaut : {default}")
 for c in cat:
     print(f"  {c['id']:32} {c['label']:40} genre={c['gender']} tarif={c['rate']} v4={c.get('v4')}")
+
+# Relevé du solde (gratuit, lecture seule). Écrit audio/solde.json, hors du site public ; sans permission de lecture, on le note.
+import time as _t
+try:
+    _s = el_subscription()
+    (root / "audio/solde.json").write_text(json.dumps({**_s, "reste": (_s["limit"] or 0) - (_s["used"] or 0),
+        "releve_le": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime())}, indent=1))
+    print("Solde relevé : audio/solde.json")
+except EngineError as e:
+    (root / "audio/solde.json").write_text(json.dumps({"erreur": str(e)[:200], "releve_le": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime())}, indent=1))
+    print("Solde illisible :", str(e)[:200])
