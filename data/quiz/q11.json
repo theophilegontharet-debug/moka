@@ -1,0 +1,457 @@
+{
+ "le-marocain-aba-life-signe-40-m-avec-admaius-pour-viser-la-l-20261024": [
+  {
+   "q": "Quel montant le marocain ABA Life a-t-il signé avec le fonds Admaius Capital Partners ?",
+   "o": [
+    "40 millions de dollars, soit environ 400 millions de dirhams",
+    "4 millions de dollars",
+    "400 millions de dollars",
+    "15 millions de dollars"
+   ],
+   "e": "L'accord reste soumis à l'approbation du Conseil de la concurrence ; c'est l'une des plus grosses levées de santé numérique de l'année en Afrique.",
+   "d": 1
+  },
+  {
+   "q": "Que fait ABA Life ?",
+   "o": [
+    "Elle combine dispositifs médicaux, infrastructures connectées et opérations de soins, avec une technologie développée au Maroc",
+    "Elle exploite des hôpitaux publics",
+    "Elle fabrique des médicaments génériques",
+    "Elle vend des assurances santé"
+   ],
+   "e": "L'argent finance l'industrialisation, l'expansion internationale et sa plateforme d'IA médicale.",
+   "d": 2
+  },
+  {
+   "q": "Que montre ce tour sur la géographie du capital-risque africain ?",
+   "o": [
+    "Le Maroc entre dans le top des destinations en octobre, loin des quatre grands marchés habituels",
+    "Que le Nigeria perd son rang",
+    "Que l'Égypte domine",
+    "Que le Maroc est exclu"
+   ],
+   "e": "Il confirme l'intérêt des fonds de private equity pour la santé numérique.",
+   "d": 3
+  }
+ ],
+ "nigeria-en-tete": [
+  {
+   "q": "Quel pays africain repasse en tête du financement des startups sur neuf mois en 2026 ?",
+   "o": [
+    "Le Nigeria, avec 635 M$ levés",
+    "Le Kenya",
+    "L'Égypte",
+    "L'Afrique du Sud"
+   ],
+   "e": "C'est 2,6 fois plus qu'en 2025, grâce à de gros tours (Moove, Flutterwave, Jumia, Yellow Card) mais aussi au nombre : 77 startups financées.",
+   "d": 1
+  },
+  {
+   "q": "Que montre le recul du Kenya et de l'Afrique du Sud ?",
+   "o": [
+    "Leur plus faible nombre de startups financées depuis 2021, avec une chute des montants (−73 % et −58 %)",
+    "Une hausse de leurs levées",
+    "Une stabilité",
+    "Leur sortie des Big Four"
+   ],
+   "e": "L'Égypte, elle, est stable (445 M$, +10 %).",
+   "d": 2
+  },
+  {
+   "q": "Quel pays a mené le classement hors des quatre grands marchés ?",
+   "o": [
+    "La Tanzanie, grâce surtout à la facilité de dette de 50 M$ de NALA",
+    "Le Sénégal",
+    "Le Ghana",
+    "Le Maroc"
+   ],
+   "e": "Suivent la Côte d'Ivoire (GoCab), la Zambie, le Maroc et le Ghana ; le Sénégal, premier hors Big Four l'an dernier, n'a levé que 5 M$.",
+   "d": 3
+  }
+ ],
+ "logistique-depasse-fintech": [
+  {
+   "q": "Quel fait inédit les chiffres de neuf mois montrent-ils sur les secteurs financés ?",
+   "o": [
+    "La logistique et le transport lèvent plus que la fintech, pour la première fois en sept ans",
+    "La fintech double",
+    "L'énergie domine",
+    "La santé passe en tête"
+   ],
+   "e": "780 M$ contre 760 M$ de janvier à septembre ; la fintech reste première en nombre de startups financées (80).",
+   "d": 1
+  },
+  {
+   "q": "Quelles deux entreprises expliquent l'essentiel de ce record ?",
+   "o": [
+    "Spiro (345 M$) et Moove (250 M$)",
+    "Flutterwave et Moniepoint",
+    "Jumia et Glovo",
+    "Wave et NALA"
+   ],
+   "e": "Elles pèsent les trois quarts des fonds du secteur ; sans elles, la logistique aurait levé environ 185 M$.",
+   "d": 1
+  },
+  {
+   "q": "Comment faut-il lire un record sectoriel porté par deux entreprises ?",
+   "o": [
+    "Comme un signal sur ces deux entreprises plus que sur l'ensemble du secteur",
+    "Comme une tendance de fond",
+    "Comme une erreur",
+    "Comme une bulle générale"
+   ],
+   "e": "Une partie de l'argent levé en Afrique finance des flottes et des actifs, que d'autres marchés financent par de la dette.",
+   "d": 3
+  }
+ ],
+ "femmes-fondatrices": [
+  {
+   "q": "Pourquoi la hausse de la part des fonds levés par des startups dirigées par une femme est-elle trompeuse ?",
+   "o": [
+    "Une seule entreprise, Odyssey Energy Solutions (74 M$), explique presque toute la hausse",
+    "Les chiffres sont inventés",
+    "La part a en réalité doublé partout",
+    "Le nombre de startups féminines a doublé"
+   ],
+   "e": "Sans elle, on serait autour de 2 % ; le nombre de startups à CEO femme financées baisse de 28 %.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi la concentration des fonds sur de gros tours pénalise-t-elle les startups menées par des femmes ?",
+   "o": [
+    "Elles lèvent souvent des montants plus modestes, et les petits tickets se raréfient",
+    "Elles refusent les gros tours",
+    "Elles lèvent plus de dette",
+    "Elles sont exclues par la loi"
+   ],
+   "e": "Le tour médian est de 240 k$ pour des équipes avec au moins une cofondatrice, contre 750 k$ avec un cofondateur homme.",
+   "d": 3
+  }
+ ],
+ "energie-recule": [
+  {
+   "q": "Quel recul les startups africaines de l'énergie ont-elles connu en neuf mois de 2026 ?",
+   "o": [
+    "−74 % à 187 M$, contre 721 M$ en 2025",
+    "+74 %",
+    "−10 %",
+    "Stabilité à 700 M$"
+   ],
+   "e": "L'énergie passe de 32 % à 9 % des fonds levés.",
+   "d": 1
+  },
+  {
+   "q": "Quelle cause The Big Deal désigne-t-il ?",
+   "o": [
+    "La contraction de la dette, dont le secteur dépend beaucoup, souvent apportée par des institutions de développement",
+    "La fin de la demande",
+    "Une réglementation",
+    "Le prix du pétrole"
+   ],
+   "e": "Quand ce robinet ralentit, le secteur plonge, même si la demande est là.",
+   "d": 2
+  },
+  {
+   "q": "Quelle part des fonds de octobre la climate tech a-t-elle captée ?",
+   "o": [
+    "55 %",
+    "5 %",
+    "20 %",
+    "90 %"
+   ],
+   "e": "Elle recoupe plusieurs secteurs ; la santé s'effondre aussi, à 21 M$ pour 35 startups, son plus bas depuis 2019.",
+   "d": 3
+  }
+ ],
+ "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018": [
+  {
+   "q": "Combien la BEI envisage-t-elle d'investir dans le fonds Virunga Africa Fund II ?",
+   "o": [
+    "85 millions de dollars, environ 17 % de la cible de 500 M$",
+    "8,5 millions de dollars",
+    "850 millions de dollars",
+    "25 millions de dollars"
+   ],
+   "e": "Gestion par Admaius Capital Partners, basé à Kigali ; l'IFC avait approuvé en juin jusqu'à 25 M$.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce que le capital-croissance ?",
+   "o": [
+    "Des fonds propres apportés à des entreprises déjà rentables ou en forte expansion pour financer leur développement",
+    "Du financement d'amorçage",
+    "Un prêt bancaire",
+    "Une subvention"
+   ],
+   "e": "Le fonds vise de grandes et moyennes entreprises dans la santé, l'éducation, la consommation, le numérique et les services financiers.",
+   "d": 2
+  },
+  {
+   "q": "Quels marchés Virunga II cible-t-il ?",
+   "o": [
+    "Égypte, Kenya, Maroc, Rwanda et Afrique du Sud",
+    "Nigeria, Ghana, Côte d'Ivoire, Sénégal, Cameroun",
+    "Éthiopie et Soudan",
+    "Toute l'Afrique sans distinction"
+   ],
+   "e": "Le premier fonds comptait environ 280 M$ d'engagements et huit sociétés.",
+   "d": 3
+  }
+ ],
+ "mnt-halan-la-tranche-privee-de-son-ipo-souscrite-11-2-fois-a-20261014": [
+  {
+   "q": "De combien la tranche privée de l'IPO de MNT-Halan a-t-elle été souscrite ?",
+   "o": [
+    "11,2 fois, à 24,50 EGP par action",
+    "1,2 fois",
+    "50 fois",
+    "Elle n'a pas été souscrite"
+   ],
+   "e": "272 millions d'actions pour la tranche privée sur 320 millions vendues (20 % du capital).",
+   "d": 1
+  },
+  {
+   "q": "Quelle différence y a-t-il entre tranches privée et publique d'une IPO ?",
+   "o": [
+    "La tranche privée vise les institutionnels, la tranche publique les particuliers",
+    "La privée est gratuite",
+    "La publique est réservée à l'État",
+    "Aucune"
+   ],
+   "e": "Offre entièrement secondaire, vendue par MNT Investments B.V.",
+   "d": 2
+  },
+  {
+   "q": "Que signifie une forte demande pour cette IPO ?",
+   "o": [
+    "Un signal pour d'autres candidats à la cotation à la Bourse du Caire, dans une région où peu d'IPO ont lieu",
+    "Une crise bancaire",
+    "Une baisse de la livre",
+    "Un retrait des investisseurs"
+   ],
+   "e": "MNT-Halan dit avoir servi environ 7,9 millions de clients depuis ses débuts.",
+   "d": 3
+  }
+ ],
+ "base-qui-samincit": [
+  {
+   "q": "Que signifie l'expression « la base s'amincit » pour le capital-risque africain ?",
+   "o": [
+    "Moins de startups financées et moins d'investisseurs, avec des chèques plus gros : un premier ticket devient plus dur à obtenir",
+    "Plus de petites startups financées",
+    "Plus d'investisseurs locaux",
+    "Une baisse des valorisations"
+   ],
+   "e": "311 startups ont levé au moins 100 k$ en neuf mois, un plus bas historique, contre 381 un an plus tôt.",
+   "d": 1
+  },
+  {
+   "q": "Quelle part de l'argent passe par des tours d'au moins 10 M$ ?",
+   "o": [
+    "83 %",
+    "20 %",
+    "50 %",
+    "5 %"
+   ],
+   "e": "Les petits tours reculent le plus : 171 tours de 100 k$ à 1 M$ contre 220.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi une base qui rétrécit aujourd'hui compte-t-elle pour demain ?",
+   "o": [
+    "Les tours d'amorçage d'aujourd'hui sont les séries A et B de demain : moins de gros tours à terme",
+    "Parce que les startups meurent",
+    "Parce que les taux montent",
+    "Parce que les sorties sont interdites"
+   ],
+   "e": "Les investisseurs les plus actifs restent DEG et Launch Africa.",
+   "d": 3
+  }
+ ],
+ "east-africa-foods-leve-environ-40-m-pour-sa-chaine-du-froid-20261007": [
+  {
+   "q": "Que fait East Africa Foods, qui lève environ 40 M$ ?",
+   "o": [
+    "Une chaîne du froid agricole en Tanzanie : stockage, camions, distribution, avec une expansion au Kenya",
+    "Une banque",
+    "Une compagnie aérienne",
+    "Un opérateur télécoms"
+   ],
+   "e": "26 M$ de série B menés par InfraCo (PIDG) avec Oikocredit et FMO, et de la dette dont 14 M$.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi la chaîne du froid compte-t-elle ?",
+   "o": [
+    "Une grande partie des pertes de nourriture a lieu après la récolte, faute de stockage, de tri et de transport adaptés",
+    "Pour vendre des glaces",
+    "Pour exporter du poisson",
+    "Pour réduire l'électricité"
+   ],
+   "e": "Les pertes après récolte peuvent atteindre 40 % de la production au Kenya et en Tanzanie.",
+   "d": 2
+  },
+  {
+   "q": "Que montre le financement de ce type de chaînes agricoles ?",
+   "o": [
+    "Qu'il passe surtout par des institutions de développement",
+    "Qu'il vient des fonds de pension européens",
+    "Qu'il est autofinancé",
+    "Qu'il vient des banques commerciales"
+   ],
+   "e": "C'est l'une des plus grosses opérations d'octobre hors des quatre grands marchés.",
+   "d": 3
+  }
+ ],
+ "infinite-partners-boucle-son-fonds-core-equity-ii-a-2-8-md-z-20261006": [
+  {
+   "q": "Quelle est la particularité de la base d'investisseurs du fonds Infinite Partners Core Equity II ?",
+   "o": [
+    "Il est entièrement soutenu par des institutions sud-africaines locales",
+    "Il est financé par des banques de développement européennes",
+    "Il est financé par des fonds du Golfe",
+    "Il est financé par des particuliers"
+   ],
+   "e": "Fonds de pension, assureurs, gestionnaires d'actifs et banques locales, contrairement à l'Afrique de l'Est ou de l'Ouest, plus dépendantes des institutions de développement.",
+   "d": 2
+  },
+  {
+   "q": "Quel montant le fonds a-t-il réuni ?",
+   "o": [
+    "2,8 milliards de rands, au-dessus de l'objectif de 2,5 milliards",
+    "280 millions de rands",
+    "28 milliards de rands",
+    "2,5 milliards de rands exactement"
+   ],
+   "e": "Soit environ 170 M$ ; tickets de 100 à 500 M ZAR par entreprise moyenne.",
+   "d": 1
+  },
+  {
+   "q": "Que signifie « clôture finale » d'un fonds ?",
+   "o": [
+    "La fin de la collecte de capitaux : le gérant n'accepte plus de nouveaux investisseurs",
+    "La liquidation du fonds",
+    "Le premier investissement",
+    "La fin des investissements"
+   ],
+   "e": "Le fonds compte pour l'instant deux investissements, e4 et CYNK.",
+   "d": 2
+  }
+ ],
+ "les-start-up-africaines-ont-depasse-2-md-leves-en-2026-mais-20261002": [
+  {
+   "q": "Quel seuil les startups africaines ont-elles franchi en 2026 selon The Big Deal ?",
+   "o": [
+    "2 milliards de dollars levés (hors sorties) à la troisième semaine de septembre",
+    "10 milliards",
+    "500 millions",
+    "100 millions"
+   ],
+   "e": "Sur huit mois, 1,92 Md$, soit environ 9 % de moins qu'un an plus tôt.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi le mois d'août 2026 est-il trompeur ?",
+   "o": [
+    "84 % des 455 M$ viennent des cinq plus gros tours, avec le Nigeria très dominant",
+    "Il est inférieur à juillet",
+    "Il est tiré par des petits tours",
+    "Il est dominé par le Kenya"
+   ],
+   "e": "Moove (250 M$ en série C) est en tête, puis Jumia (50 M$).",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que la concentration signifie pour le marché ?",
+   "o": [
+    "Quelques tours énormes dominent le total, ce qui peut masquer une baisse du nombre d'entreprises financées",
+    "Que tout est équilibré",
+    "Que le marché s'élargit",
+    "Que les petits tours dominent"
+   ],
+   "e": "Le nombre de startups financées a reculé de 332 à 269 sur huit mois.",
+   "d": 2
+  }
+ ],
+ "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001": [
+  {
+   "q": "Que veut dire que l'IPO de MNT-Halan est « entièrement secondaire » ?",
+   "o": [
+    "320 millions d'actions existantes sont vendues par l'actionnaire, sans émission d'actions nouvelles, donc l'argent va aux vendeurs",
+    "L'entreprise émet de nouvelles actions",
+    "L'IPO est reportée",
+    "Elle est réservée aux employés"
+   ],
+   "e": "L'offre porte sur 20 % du capital, vendus par MNT Investments B.V.",
+   "d": 1
+  },
+  {
+   "q": "Que veut dire « investisseur d'ancrage » ?",
+   "o": [
+    "Un grand investisseur qui s'engage à l'avance à acheter des titres, ce qui rassure les autres acheteurs",
+    "Un investisseur qui garde ses titres dix ans",
+    "Un fonds de garantie",
+    "Un courtier"
+   ],
+   "e": "La banque CIB joue ce rôle pour la tranche internationale, jusqu'à environ 37 M$.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi cette IPO est-elle un test ?",
+   "o": [
+    "Une grosse fintech cote au Caire alors que la région est quasi sans autre IPO : la demande dira si les investisseurs étrangers reviennent",
+    "Elle est la première IPO d'Afrique",
+    "Elle est financée par l'État",
+    "Elle est cotée à New York"
+   ],
+   "e": "MNT-Halan est devenue une licorne en 2023, après l'entrée de Chimera pour 200 M$.",
+   "d": 3
+  }
+ ],
+ "ido-sum-le-mur": [
+  {
+   "q": "Quel déséquilibre Ido Sum met-il en évidence dans le capital-risque africain ?",
+   "o": [
+    "Beaucoup de startups ont levé davantage que ce qu'aucune sortie africaine n'a jamais rapporté : 21 ont levé plus de 120 M$ alors que seules six sorties ont dépassé ce montant",
+    "Trop de sorties pour peu de levées",
+    "Une pénurie de startups",
+    "Des sorties toutes supérieures aux levées"
+   ],
+   "e": "Sa thèse : l'Afrique a adopté la structure de capital d'un écosystème mûr avant d'en avoir les débouchés.",
+   "d": 2
+  },
+  {
+   "q": "Que signifie « clear le dernier mark » pour une sortie ?",
+   "o": [
+    "Que le prix payé dépasse la dernière valorisation fixée lors d'un tour de financement",
+    "Que la sortie est annulée",
+    "Que le prix est le plus bas",
+    "Que l'acheteur est local"
+   ],
+   "e": "Les acheteurs locaux paient sur ce qui existe aujourd'hui, les tours de VC sur la promesse de croissance future.",
+   "d": 3
+  },
+  {
+   "q": "Quelle est la médiane des sorties de startups africaines dont le prix est connu ?",
+   "o": [
+    "20 millions de dollars",
+    "200 millions de dollars",
+    "2 millions de dollars",
+    "2 milliards de dollars"
+   ],
+   "e": "Seules 59 sorties sur près de 250 ont un prix public ; le 90e centile est de 135 M$.",
+   "d": 2
+  },
+  {
+   "q": "Que veut dire un rachat à « 4,6 fois l'EBITDA » ?",
+   "o": [
+    "Un prix égal à 4,6 années de résultat avant intérêts, impôts et amortissements",
+    "Un prix 4,6 fois la dette",
+    "Un rendement de 4,6 %",
+    "Un prix de 4,6 M$"
+   ],
+   "e": "L'EBITDA est le résultat d'exploitation avant amortissements ; le multiple est un repère de valorisation.",
+   "d": 2
+  }
+ ]
+}

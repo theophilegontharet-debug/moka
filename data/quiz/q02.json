@@ -1,0 +1,424 @@
+{
+ "le-senat-americain-adopte-trois-lois-de-controle-des-exportati-20261221": [
+  {
+   "q": "Que cherchent à encadrer les trois lois votées par le Sénat américain en décembre ?",
+   "o": [
+    "Les exportations de puces avancées et d'équipements de fabrication vers la Chine",
+    "Les ventes d'armes à l'Iran",
+    "Les impôts des géants du numérique",
+    "Les cryptomonnaies"
+   ],
+   "e": "AI OVERWATCH, Chip Security Act et MATCH Act visent respectivement le contrôle du Congrès sur les ventes de puces, le suivi anti-détournement et la limitation des équipements de fabrication vendus à la Chine.",
+   "d": 1
+  },
+  {
+   "q": "Qu'impose la Chip Security Act aux puces avancées vendues à l'étranger ?",
+   "o": [
+    "Des protections pour détecter un détournement illégal",
+    "Un prix plancher",
+    "Un marquage « fabriqué aux États-Unis »",
+    "Une taxe à l'export"
+   ],
+   "e": "Il s'agit de lutter contre le contournement des restrictions, par exemple des puces revendues vers la Chine via des pays tiers.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que le « consentement unanime » au Sénat américain ?",
+   "o": [
+    "Une procédure où aucun sénateur ne s'oppose, le texte passant sans vote nominal",
+    "Un vote à la majorité des deux tiers",
+    "Une décision du président du Sénat",
+    "Un vote réservé aux commissions"
+   ],
+   "e": "Une rare unanimité sur un sujet technologique : à la Chambre, il fallait en revanche les deux tiers des voix via une suspension des règles.",
+   "d": 2
+  }
+ ],
+ "epharm-leve-10-m-pour-racheter-90-de-l-usine-pharmaceutique-et-20261221": [
+  {
+   "q": "Que rachète EPHARM grâce à son financement de 10 M$ ?",
+   "o": [
+    "90 % de l'usine pharmaceutique éthiopienne d'Africure",
+    "Un réseau de pharmacies kényanes",
+    "Une fabrique de vaccins au Maroc",
+    "Un laboratoire d'analyses au Nigeria"
+   ],
+   "e": "L'usine, située dans la zone économique spéciale de Kilinto à Addis-Abeba, produit comprimés, gélules, sachets et sirops.",
+   "d": 1
+  },
+  {
+   "q": "Quel schéma illustre cette opération dans la pharmacie africaine ?",
+   "o": [
+    "Un acteur local reprend un site industriel que quitte un groupe étranger",
+    "Un groupe étranger rachète une pharmacie locale",
+    "Une privatisation d'un laboratoire d'État",
+    "Une introduction en Bourse"
+   ],
+   "e": "Africure quittait ses opérations éthiopiennes ; le vendeur a utilisé 4 M$ du produit pour rembourser sa dette senior.",
+   "d": 2
+  },
+  {
+   "q": "Quel rôle joue le programme Manufacturing Africa dans l'opération ?",
+   "o": [
+    "Un programme financé par le Royaume-Uni qui a conseillé EPHARM et l'a présenté à BluePeak Capital",
+    "Il prête directement les 10 M$",
+    "Il garantit les médicaments produits",
+    "Il rachète l'usine"
+   ],
+   "e": "Manufacturing Africa aide des entreprises à investir dans l'industrie en Afrique.",
+   "d": 3
+  }
+ ],
+ "shelter-afrique-approuve-30-m-pour-financer-1-560-logements-au-20261220": [
+  {
+   "q": "À quoi Shelter Afrique destine-t-elle sa facilité d'environ 30 M$ ?",
+   "o": [
+    "Au logement abordable au Burkina Faso, en Guinée et en Sierra Leone",
+    "À des routes en Afrique de l'Est",
+    "À l'agriculture irriguée",
+    "À des centrales solaires"
+   ],
+   "e": "1 560 logements neufs sont visés, ainsi que plus de 8 580 emplois, pour le promoteur Vista Group Holding : ce sont des cibles, pas des réalisations.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une facilité en deux devises ?",
+   "o": [
+    "Un financement dont une partie est en monnaie locale (FCFA) et l'autre en dollars",
+    "Un prêt remboursé en or",
+    "Un prêt à deux taux fixes",
+    "Un prêt accordé par deux banques"
+   ],
+   "e": "Ici : 8,7 Md FCFA et 15 M$, pour s'adapter aux revenus (locaux) et aux coûts (parfois en dollars) du projet.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que Shelter Afrique ?",
+   "o": [
+    "Une banque de développement spécialisée dans le logement",
+    "Un fonds souverain",
+    "Une agence de notation",
+    "Une compagnie d'assurance"
+   ],
+   "e": "Elle a clos en novembre 2026 une obligation durable de 60 Md FCFA, ancrée par l'IFC et Ecobank.",
+   "d": 2
+  }
+ ],
+ "la-banque-egyptienne-saib-leve-5-md-egp-lors-de-sa-premiere-em-20261220": [
+  {
+   "q": "Combien la banque égyptienne saib a-t-elle levé pour sa première émission obligataire ?",
+   "o": [
+    "5 milliards de livres égyptiennes",
+    "500 millions de livres égyptiennes",
+    "20 milliards de livres égyptiennes",
+    "50 milliards de livres égyptiennes"
+   ],
+   "e": "5 Md EGP (environ 92 M$), à trois ans, première tranche d'un programme de 20 Md EGP, avec EFG Hermes.",
+   "d": 1
+  },
+  {
+   "q": "Sur quoi le taux de cette obligation est-il indexé ?",
+   "o": [
+    "Le taux de dépôt à un jour de la Banque centrale d'Égypte moins 0,30 %",
+    "Le taux de change livre-dollar",
+    "L'inflation",
+    "Un taux fixe de 20 %"
+   ],
+   "e": "Un taux variable suit un indice et change avec lui : ici directement la politique monétaire, avec un taux de dépôt à 20 % en décembre.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi les banques égyptiennes se tournent-elles vers le marché obligataire ?",
+   "o": [
+    "Pour diversifier leurs sources de financement",
+    "Parce que les dépôts sont interdits",
+    "Pour financer leur rachat par l'État",
+    "Pour échapper à la banque centrale"
+   ],
+   "e": "Le recours aux obligations élargit la base de prêteurs au-delà des dépôts et des prêts bancaires.",
+   "d": 2
+  }
+ ],
+ "la-berd-accorde-20-m-a-cbi-benin-pour-le-financement-du-commer-20261218": [
+  {
+   "q": "À quoi sert la ligne de 20 M€ accordée par la BERD à CBI Bénin ?",
+   "o": [
+    "Au financement du commerce, notamment l'import-export",
+    "À l'achat de licences 5G",
+    "À la construction d'agences",
+    "Au rachat de sa maison mère"
+   ],
+   "e": "Elle relève du programme de facilitation du commerce de la BERD : garanties aux banques confirmantes et financements à court terme.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une banque correspondante ?",
+   "o": [
+    "Une banque étrangère avec laquelle une banque locale traite ses paiements internationaux",
+    "Une banque centrale régionale",
+    "Une banque en ligne",
+    "Une banque qui octroie uniquement des crédits immobiliers"
+   ],
+   "e": "La ligne de la BERD aide CBI Bénin à diversifier ses correspondants, donc à sécuriser ses opérations de commerce.",
+   "d": 2
+  }
+ ],
+ "la-bad-approuve-500-000-pour-moderniser-le-marche-des-capitaux-20261218": [
+  {
+   "q": "Que finance la subvention de 500 000 $ de la BAD en Tunisie ?",
+   "o": [
+    "La modernisation du marché des capitaux de la Bourse de Tunis",
+    "Une autoroute",
+    "Une centrale solaire",
+    "Un fonds de capital-risque"
+   ],
+   "e": "Il s'agit d'assistance technique : nouveaux instruments (ETF, sukuk, obligations vertes) et reporting numérique XBRL.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce que le XBRL ?",
+   "o": [
+    "Un format numérique standard pour publier des données financières lisibles par machine",
+    "Un indice boursier",
+    "Une cryptomonnaie",
+    "Un type d'obligation"
+   ],
+   "e": "Il facilite la comparaison des comptes des sociétés cotées ; l'objectif est que 30 % au moins l'utilisent.",
+   "d": 2
+  }
+ ],
+ "gemcorp-lance-avec-le-fonds-souverain-angolais-fsdea-un-fonds-20261218": [
+  {
+   "q": "Quel montant le fonds d'infrastructures panafricain de Gemcorp et du FSDEA atteint-il ?",
+   "o": [
+    "200 millions de dollars",
+    "50 millions de dollars",
+    "500 millions de dollars",
+    "2 milliards de dollars"
+   ],
+   "e": "Le plan de 2025 visait environ 500 M$ : le fonds lancé est donc nettement plus petit que prévu.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que le FSDEA ?",
+   "o": [
+    "Le fonds souverain de l'Angola",
+    "Une banque de développement ouest-africaine",
+    "Un fonds de pension sud-africain",
+    "Un fonds de l'Union européenne"
+   ],
+   "e": "Il investit une partie des revenus pétroliers angolais en Afrique et à l'étranger.",
+   "d": 1
+  },
+  {
+   "q": "Quels secteurs ce fonds vise-t-il principalement ?",
+   "o": [
+    "Énergie et transition, transports, sécurité alimentaire et hydrique, logistique, communications",
+    "Technologies financières et jeux vidéo",
+    "Immobilier de luxe",
+    "Mines d'or uniquement"
+   ],
+   "e": "Le mandat est flexible, en capital et en dette ; gestion depuis Abu Dhabi (ADGM).",
+   "d": 2
+  },
+  {
+   "q": "Quelle incertitude subsiste sur ce fonds ?",
+   "o": [
+    "On ne sait pas s'il est entièrement levé ou s'il s'agit d'un premier closing",
+    "On ignore le nom du gérant",
+    "On ignore le pays du FSDEA",
+    "Il n'a aucun investisseur"
+   ],
+   "e": "L'écart avec l'objectif de 500 M$ peut signifier un premier closing, avec une levée à poursuivre.",
+   "d": 3
+  }
+ ],
+ "anthropic-depasse-2-000-md-de-capitalisation-apres-une-hausse-20261218": [
+  {
+   "q": "Que signifie la capitalisation boursière d'une entreprise ?",
+   "o": [
+    "Le prix de l'action multiplié par le nombre d'actions, qui reflète les attentes des investisseurs",
+    "Son chiffre d'affaires annuel",
+    "Ses bénéfices cumulés",
+    "Sa dette totale"
+   ],
+   "e": "Une capitalisation de 2 000 Md$ n'est pas du revenu : elle reflète des anticipations et peut baisser aussi vite.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi l'entrée dans le Nasdaq-100 peut-elle faire monter une action ?",
+   "o": [
+    "Les fonds qui répliquent l'indice doivent acheter le titre",
+    "L'indice garantit un dividende",
+    "Elle supprime l'impôt sur les plus-values",
+    "Elle double le nombre d'actions"
+   ],
+   "e": "Les fonds indiciels (ETF) achètent mécaniquement les valeurs de l'indice : c'est une source de demande.",
+   "d": 2
+  },
+  {
+   "q": "Quel montant de capitalisation l'introduction en Bourse de novembre avait-elle valorisé ?",
+   "o": [
+    "1 800 milliards de dollars",
+    "180 milliards de dollars",
+    "800 milliards de dollars",
+    "3 000 milliards de dollars"
+   ],
+   "e": "Introduction record à 1 800 Md$ ; l'action a gagné 109 % depuis son plus bas du 25 novembre.",
+   "d": 3
+  }
+ ],
+ "le-procureur-general-de-new-york-enquete-sur-ce-que-le-conseil-20261217": [
+  {
+   "q": "Que cherche à établir la procureure générale de New York dans son enquête sur Nvidia ?",
+   "o": [
+    "Ce que le conseil et les dirigeants savaient des relations de Jensen Huang avec un ancien dirigeant de Megaspeed",
+    "Si Nvidia a vendu des puces à des particuliers",
+    "Si Nvidia a payé ses impôts",
+    "Si Nvidia a brisé un brevet"
+   ],
+   "e": "Un subpoena a été envoyé en novembre ; la Californie, des agences fédérales et le Congrès s'intéressent aussi aux questions d'exportation.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'un subpoena ?",
+   "o": [
+    "Une injonction officielle de produire des documents ou de témoigner",
+    "Une amende administrative",
+    "Un accord à l'amiable",
+    "Une demande d'extradition"
+   ],
+   "e": "C'est une étape d'enquête, pas une condamnation ni une accusation.",
+   "d": 1
+  }
+ ],
+ "la-berd-prete-jusqu-a-15-m-tnd-a-daam-tunisie-pour-financer-le-20261217": [
+  {
+   "q": "Quel public cible le prêt de la BERD à DAAM, en Tunisie ?",
+   "o": [
+    "Les entrepreneurs de moins de 35 ans, avec une attention aux jeunes femmes",
+    "Les grandes entreprises exportatrices",
+    "Les agriculteurs de plus de 50 ans",
+    "Les administrations locales"
+   ],
+   "e": "DAAM, microfinance, reprêtera à des micro, petites et moyennes entreprises dirigées par des jeunes, dans le programme Youth in Business.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi une banque de développement prête-t-elle à une institution de microfinance plutôt qu'à chaque entrepreneur ?",
+   "o": [
+    "La microfinance relaie les fonds vers un grand nombre de petits emprunteurs",
+    "Les entrepreneurs n'ont pas le droit d'emprunter",
+    "Les taux sont plus élevés",
+    "Les États l'imposent"
+   ],
+   "e": "Un prêt de 15 M TND (environ 4,9 M$) touche ainsi de nombreuses petites entreprises via un intermédiaire local.",
+   "d": 2
+  }
+ ],
+ "axian-energy-obtient-jusqu-a-50-m-de-l-eaaif-pour-six-projets-20261217": [
+  {
+   "q": "Que finance le prêt de l'EAAIF à AXIAN Energy ?",
+   "o": [
+    "Six projets solaires et de stockage",
+    "Une centrale à charbon",
+    "Un barrage hydroélectrique",
+    "Un oléoduc"
+   ],
+   "e": "Environ 430 MW de solaire et 60 MWh de stockage ; l'objectif du groupe est de dépasser 2 GW de renouvelables en 2030.",
+   "d": 1
+  },
+  {
+   "q": "Que signifie la « clôture financière » d'un projet ?",
+   "o": [
+    "Le moment où tous les contrats et financements sont signés et où la construction peut commencer",
+    "La fin de l'exercice comptable",
+    "La mise en service de la centrale",
+    "La fermeture d'une société de projet"
+   ],
+   "e": "Elle n'est pas encore acquise pour ces six projets : le prêt les aide à y parvenir.",
+   "d": 2
+  },
+  {
+   "q": "Quel type de prêt AXIAN obtient-il ?",
+   "o": [
+    "Un prêt senior garanti de jusqu'à 50 M$",
+    "Une subvention sans remboursement",
+    "Une obligation convertible",
+    "Une prise de participation de 50 %"
+   ],
+   "e": "L'EAAIF, fonds du PIDG géré par Ninety One, avait déjà prêté 30 M$ à AXIAN en 2023.",
+   "d": 2
+  }
+ ],
+ "nvidia-suspend-ses-ventes-de-puces-d-ia-en-chine-35-md-de-comm-20261216": [
+  {
+   "q": "Que rapporte Reuters sur les ventes de Nvidia en Chine ?",
+   "o": [
+    "Nvidia suspend les livraisons de quatre puces d'IA conformes aux règles d'exportation américaines",
+    "Nvidia ouvre une usine à Shanghai",
+    "Nvidia baisse ses prix de 50 %",
+    "Nvidia annonce son retrait de Hong Kong"
+   ],
+   "e": "Le gel, rapporté via des sources anonymes, n'est pas expliqué officiellement.",
+   "d": 1
+  },
+  {
+   "q": "Quelles entreprises auraient commandé plus de 3 millions de cartes RTX Pro 5500 ?",
+   "o": [
+    "ByteDance, Alibaba et Tencent",
+    "Huawei, Baidu et Xiaomi",
+    "Samsung, SK Hynix et LG",
+    "Foxconn, TSMC et SMIC"
+   ],
+   "e": "Soit plus de 35 Md$ de commandes au prix catalogue, avec des livraisons attendues au premier trimestre 2027.",
+   "d": 2
+  },
+  {
+   "q": "Quel poids la Chine et Hong Kong représentaient-ils dans le chiffre d'affaires de Nvidia au trimestre clos le 25 octobre 2026 ?",
+   "o": [
+    "Environ 11 milliards de dollars, contre moins de 3 milliards un an plus tôt",
+    "Environ 1 milliard de dollars",
+    "Environ 30 milliards de dollars",
+    "Un chiffre stable d'environ 3 milliards"
+   ],
+   "e": "11,05 Md$ contre 2,97 Md$ : une croissance qui rend l'exposition de Nvidia à la politique d'exportation américaine très sensible.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi des puces « conformes » aux règles peuvent-elles malgré tout être suspendues ?",
+   "o": [
+    "Les règles d'exportation peuvent être durcies, ou le fabricant veut éviter un nouveau risque réglementaire",
+    "Parce qu'elles sont trop chères",
+    "Parce qu'elles ne fonctionnent pas",
+    "Parce que la Chine les interdit"
+   ],
+   "e": "La source ne donne pas la raison ; c'est une hypothèse. Le risque de réglementation est un facteur central pour Nvidia en Chine.",
+   "d": 3
+  }
+ ],
+ "mcnichols-nigeria-lance-une-levee-de-3-05-md-ngn-combinant-off-20261216": [
+  {
+   "q": "Que fait McNichols pour lever 3,05 Md NGN ?",
+   "o": [
+    "Combiner une offre publique et une émission de droits",
+    "Émettre des obligations vertes",
+    "Vendre une filiale",
+    "Contracter un prêt syndiqué"
+   ],
+   "e": "Les deux offres sont ouvertes du 15 décembre au 25 janvier 2027, avec l'accord de la SEC nigériane.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une émission de droits ?",
+   "o": [
+    "Une société propose à ses actionnaires existants d'acheter de nouvelles actions, en priorité et souvent à prix réduit",
+    "Une vente d'actions au grand public uniquement",
+    "Une émission de dettes",
+    "Un rachat d'actions"
+   ],
+   "e": "Ici : deux actions nouvelles pour trois détenues au 8 juillet 2026, à 1,50 NGN.",
+   "d": 2
+  }
+ ]
+}

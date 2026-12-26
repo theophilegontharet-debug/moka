@@ -1,0 +1,470 @@
+{
+ "le-fonds-talanton-momentum-depasse-23-m-et-releve-sa-taille-ci-20261127": [
+  {
+   "q": "Dans quel type d'entreprises le Talanton Momentum Fund investit-il ?",
+   "o": [
+    "Des entreprises établies d'Afrique subsaharienne, créatrices d'emplois",
+    "Des startups d'amorçage en Europe",
+    "Des mines d'or",
+    "Des banques centrales"
+   ],
+   "e": "Il compte cinq investissements, dont le fournisseur de solaire hors réseau d.light.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'un rendement préférentiel (hurdle) de 8 % ?",
+   "o": [
+    "Un rendement minimal que les investisseurs doivent recevoir avant que le gestionnaire touche sa part des profits",
+    "Un taux d'intérêt garanti par l'État",
+    "Les frais de gestion annuels",
+    "Un dividende fixe"
+   ],
+   "e": "Les frais de gestion sont distincts, ici de 2 % ; le fonds est passé de 20 M$ visés à 25 M$.",
+   "d": 3
+  },
+  {
+   "q": "Que montre le chiffre de 2,1 Md$ de clôtures finales au troisième trimestre 2026 selon l'APEVCA ?",
+   "o": [
+    "Une levée de fonds de capital-investissement africain en hausse de 40 % sur un an",
+    "Une chute des levées",
+    "Un record mondial",
+    "Un déficit de financement"
+   ],
+   "e": "Un petit fonds relève sa cible : la demande des investisseurs dépasse l'offre.",
+   "d": 2
+  }
+ ],
+ "la-pic-sud-africaine-prend-le-controle-total-de-gateway-real-e-20261127": [
+  {
+   "q": "Quelle part de Gateway Real Estate Africa la PIC rachète-t-elle à Grit ?",
+   "o": [
+    "Les 48,08 % restants, pour 149 M$ en espèces",
+    "10 %",
+    "51 %",
+    "Tout, pour 1,49 Md$"
+   ],
+   "e": "La PIC était déjà premier actionnaire : elle prend le contrôle total et reprend la dette de Gateway.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi Grit vend-elle cette participation ?",
+   "o": [
+    "Elle restructure son bilan et ses prêteurs exigent des cessions d'actifs",
+    "Elle quitte le secteur immobilier par choix",
+    "Elle a perdu un procès",
+    "Elle fusionne avec la PIC"
+   ],
+   "e": "Un acteur public reprend un portefeuille immobilier africain parce que son vendeur doit se désendetter.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que la PIC ?",
+   "o": [
+    "Le plus grand gestionnaire d'actifs d'Afrique du Sud, détenu par l'État, qui gère notamment les retraites des fonctionnaires",
+    "Une banque privée",
+    "Un fonds souverain angolais",
+    "Une agence de notation"
+   ],
+   "e": "Elle agit ici pour le fonds de pension des fonctionnaires (GEPF).",
+   "d": 2
+  }
+ ],
+ "fed-l-inflation-pce-a-3-8-pour-cent-et-un-pib-revise-a-4-3-pour-cent-confortent-la-hausse-de-decembre-20261127": [
+  {
+   "q": "Quel niveau d'inflation PCE les États-Unis ont-ils atteint en octobre 2026 sur un an ?",
+   "o": [
+    "3,8 %",
+    "1,8 %",
+    "5,8 %",
+    "0,8 %"
+   ],
+   "e": "3,3 % hors alimentation et énergie, plus haut depuis novembre 2023 ; les marchés donnaient plus de 90 % de chances à une hausse en décembre.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi un investisseur en Afrique suit-il la Fed ?",
+   "o": [
+    "Les taux américains influencent le dollar, le coût de la dette en dollars et l'appétit pour les marchés émergents",
+    "La Fed décide des taux africains",
+    "La Fed contrôle les banques africaines",
+    "Elle publie les cours des matières premières africaines"
+   ],
+   "e": "Des taux plus élevés renchérissent le dollar et peuvent peser sur les valorisations des investissements non cotés.",
+   "d": 2
+  },
+  {
+   "q": "Quel indicateur de croissance a été révisé à la hausse pour le troisième trimestre ?",
+   "o": [
+    "La croissance du PIB, à 4,3 % au lieu de 3,4 %",
+    "Le chômage",
+    "Les salaires",
+    "Le déficit commercial"
+   ],
+   "e": "Une activité forte conforte l'idée d'un resserrement monétaire supplémentaire.",
+   "d": 3
+  }
+ ],
+ "sahel-capital-accorde-3-m-a-kuapa-kokoo-pour-acheter-le-cacao-20261126": [
+  {
+   "q": "À quoi sert le prêt de 3 M$ de Sahel Capital à Kuapa Kokoo ?",
+   "o": [
+    "À acheter le cacao des producteurs pendant la campagne 2026/2027",
+    "À construire une usine de chocolat",
+    "À planter de nouveaux arbres",
+    "À exporter vers la Chine"
+   ],
+   "e": "C'est un financement de fonds de roulement en cedis ; c'est la troisième facilité du fonds SEFAA, les deux premières ayant été remboursées.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce que le fonds de roulement ?",
+   "o": [
+    "L'argent dont une entreprise a besoin pour acheter ses matières premières avant de les revendre",
+    "Un fonds de pension",
+    "Le capital social",
+    "Les bénéfices non distribués"
+   ],
+   "e": "Kuapa Kokoo est détenue à 99,4 % par un syndicat de plus de 100 000 producteurs.",
+   "d": 1
+  }
+ ],
+ "la-bei-accorde-jusqu-a-5-8-md-zar-a-l-idc-sud-africaine-pour-l-20261126": [
+  {
+   "q": "Que finance la facilité de la BEI à l'IDC sud-africaine ?",
+   "o": [
+    "Les chaînes de valeur des minerais critiques : extraction, raffinage, recyclage",
+    "Des centrales à charbon",
+    "Des écoles",
+    "Des vaccins"
+   ],
+   "e": "Environ 5,8 Md ZAR (330 M$) ; l'IDC reprêtera aux projets, la BEI attendant environ 900 M€ d'investissements au total.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'un minerai critique ?",
+   "o": [
+    "Un minerai essentiel aux technologies d'avenir (batteries, éoliennes, électronique), dont l'approvisionnement est concentré dans peu de pays",
+    "Un minerai rare uniquement décoratif",
+    "Un minerai radioactif",
+    "Un minerai exporté uniquement vers l'Europe"
+   ],
+   "e": "L'Europe cherche à sécuriser ses approvisionnements ailleurs qu'en Chine.",
+   "d": 2
+  },
+  {
+   "q": "Qu'a de particulier cette opération pour la BEI ?",
+   "o": [
+    "C'est son premier financement de minerais critiques hors de l'UE depuis 2025",
+    "C'est son premier prêt en Afrique",
+    "C'est le plus gros prêt de son histoire",
+    "C'est un prêt à taux zéro"
+   ],
+   "e": "Le chiffre de 900 M€ est un objectif, non un montant déployé.",
+   "d": 3
+  }
+ ],
+ "bank-windhoek-leve-650-m-n-a-la-bourse-de-johannesbourg-offre-20261126": [
+  {
+   "q": "Comment le taux des obligations de Bank Windhoek est-il fixé ?",
+   "o": [
+    "Taux variable : ZARONIA composé plus 120 points de base",
+    "Taux fixe de 12 %",
+    "Taux de la banque centrale namibienne",
+    "Taux d'inflation"
+   ],
+   "e": "Le ZARONIA est le taux de référence à un jour du rand sud-africain ; la marge est de 0,66 point inférieure à la précédente émission.",
+   "d": 3
+  },
+  {
+   "q": "Que traduit le fait que l'offre ait été sursouscrite environ cinq fois ?",
+   "o": [
+    "Un fort appétit des investisseurs, qui a permis de resserrer la marge",
+    "Une crise de liquidité",
+    "Un défaut de paiement",
+    "Un rachat par l'État"
+   ],
+   "e": "Plus de 3,3 Md N$ d'offres pour 650 M N$ émis, cotés à la Bourse de Johannesbourg.",
+   "d": 2
+  },
+  {
+   "q": "Que signifie « senior non garanti » pour ces obligations ?",
+   "o": [
+    "Elles sont remboursées en priorité sur la dette subordonnée, sans garantie spécifique sur un actif",
+    "Elles sont garanties par l'État",
+    "Elles sont convertibles en actions",
+    "Elles sont perpétuelles"
+   ],
+   "e": "Échéance en novembre 2029 ; le programme atteint 960 M N$ sur 5 Md N$ autorisés.",
+   "d": 3
+  }
+ ],
+ "la-bei-prete-75-m-a-biovac-pour-une-usine-de-vaccins-au-cap-20261125": [
+  {
+   "q": "Que construit Biovac avec le prêt de 75 M€ de la BEI ?",
+   "o": [
+    "Une usine de vaccins au Cap, avec une capacité visée d'environ 150 millions de doses par an",
+    "Un hôpital",
+    "Un laboratoire de recherche en Asie",
+    "Un centre de données"
+   ],
+   "e": "Dont 30 à 40 M de doses contre le choléra si le vaccin est approuvé.",
+   "d": 1
+  },
+  {
+   "q": "Quelle part des vaccins consommés en Afrique y est produite localement ?",
+   "o": [
+    "Environ 1 %",
+    "Environ 25 %",
+    "Environ 50 %",
+    "Environ 90 %"
+   ],
+   "e": "L'Afrique a besoin de plus d'un milliard de doses par an ; l'Union africaine vise 60 % de production locale d'ici 2040.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi produire des vaccins en Afrique ?",
+   "o": [
+    "Réduire la dépendance aux importations et accélérer les réponses lors d'épidémies",
+    "Pour exporter vers l'Europe",
+    "Parce que c'est moins cher à fabriquer",
+    "Pour contourner les brevets"
+   ],
+   "e": "Le financement est acquis, mais l'usine n'est pas bâtie et le vaccin anticholérique dépend d'essais en cours.",
+   "d": 2
+  }
+ ],
+ "cell-c-rachete-melon-mobile-et-renforce-sa-place-sur-le-marche-20261125": [
+  {
+   "q": "Qu'est-ce qu'un MVNO ?",
+   "o": [
+    "Un opérateur virtuel qui vend des forfaits sous sa marque mais utilise le réseau d'un opérateur existant",
+    "Un fabricant de téléphones",
+    "Un fournisseur de fibre",
+    "Un fonds d'investissement"
+   ],
+   "e": "Melon Mobile démarrait sur le réseau de MTN en 2023 ; Cell C héberge environ 5,71 millions de lignes MVNO.",
+   "d": 1
+  },
+  {
+   "q": "Quelle est la logique du rachat de Melon par Cell C ?",
+   "o": [
+    "Consolider les opérateurs virtuels qui utilisent son réseau, au moment où ses relations avec MTN sont tendues",
+    "Se désengager des mobiles",
+    "Entrer sur le marché américain",
+    "Racheter une banque"
+   ],
+   "e": "Cell C estime représenter 80 à 85 % du marché des MVNO ; le prix n'est pas communiqué.",
+   "d": 2
+  }
+ ],
+ "bluepeak-private-capital-leve-40-millions-de-dollars-de-plus-pour-son-fonds-ii-20261124": [
+  {
+   "q": "Combien d'engagements BluePeak Private Capital Fund II a-t-il réunis au total ?",
+   "o": [
+    "153 millions de dollars",
+    "40 millions de dollars",
+    "250 millions de dollars",
+    "80 millions de dollars"
+   ],
+   "e": "Soit 61,2 % de son objectif de 250 M$ ; DEG, Norfund et BII viennent de s'engager à nouveau.",
+   "d": 1
+  },
+  {
+   "q": "Quel type d'entreprises BluePeak cible-t-il ?",
+   "o": [
+    "Des entreprises africaines de taille moyenne dans l'industrie, la pharmacie, la logistique et les services financiers",
+    "Des startups technologiques d'amorçage",
+    "Des grandes entreprises cotées",
+    "Des administrations publiques"
+   ],
+   "e": "Tickets de 15 à 25 M$ ; déjà 75 M$ investis dans quatre sociétés, dont AFG Holding.",
+   "d": 2
+  },
+  {
+   "q": "Qui sont DEG et Norfund ?",
+   "o": [
+    "Des institutions de financement du développement allemande et norvégienne",
+    "Des banques commerciales",
+    "Des fonds souverains du Golfe",
+    "Des agences de notation"
+   ],
+   "e": "Ces institutions investissent dans des fonds et entreprises de pays en développement.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi des fonds comme BluePeak comblent-ils un vide ?",
+   "o": [
+    "Les entreprises africaines de taille moyenne manquent de financement long : les banques prêtent peu, et le capital-risque vise les jeunes pousses",
+    "Parce qu'elles sont trop riches",
+    "Parce qu'elles sont interdites d'emprunter",
+    "Parce qu'elles préfèrent les subventions"
+   ],
+   "e": "Ce type de fonds, financé par des institutions de développement, comble cet espace.",
+   "d": 3
+  }
+ ],
+ "afreximbank-prete-30-m-a-dfcu-bank-pour-le-financement-des-exp-20261124": [
+  {
+   "q": "Que finance la ligne de 30 M€ d'Afreximbank à dfcu Bank ?",
+   "o": [
+    "Les entreprises ougandaises de la chaîne d'exportation",
+    "Des particuliers",
+    "Le gouvernement ougandais",
+    "Des projets pétroliers uniquement"
+   ],
+   "e": "dfcu reprêtera pour le fonds de roulement et les investissements ; Afreximbank la présente comme une première pour une banque ougandaise.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une ligne de crédit renouvelable ?",
+   "o": [
+    "Une ligne dont les montants remboursés peuvent être empruntés à nouveau pendant la durée du contrat",
+    "Une ligne qui se renouvelle par un vote",
+    "Un crédit immobilier",
+    "Un prêt non remboursable"
+   ],
+   "e": "Elle permet de reprêter plusieurs fois les mêmes fonds ; l'effet dépend de la part qui atteindra les exportateurs.",
+   "d": 2
+  }
+ ],
+ "nvidia-reintegre-jensen-huang-comme-directeur-general-l-action-20261123": [
+  {
+   "q": "Que s'est-il passé chez Nvidia en novembre 2026 ?",
+   "o": [
+    "Le conseil a réintégré Jensen Huang comme directeur général moins de deux semaines après sa démission",
+    "Nvidia a été rachetée",
+    "Jensen Huang a vendu ses actions",
+    "Nvidia a quitté la Bourse"
+   ],
+   "e": "Le conseil a voté à l'unanimité ; une enquête indépendante reste en cours.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi l'action Nvidia a-t-elle bondi de plus de 30 % ?",
+   "o": [
+    "Nvidia est une pièce centrale du marché de l'IA : les investisseurs ont valorisé le retour d'un dirigeant jugé irremplaçable",
+    "Un dividende exceptionnel a été annoncé",
+    "Nvidia a été rachetée",
+    "Une fusion a été annoncée"
+   ],
+   "e": "Environ 900 Md$ de valeur si le mouvement tient, après plus de 2 500 Md$ perdus depuis octobre.",
+   "d": 2
+  },
+  {
+   "q": "Quel était le chiffre d'affaires de Nvidia au troisième trimestre fiscal ?",
+   "o": [
+    "115,8 milliards de dollars, +103 % sur un an",
+    "11,6 milliards de dollars",
+    "58 milliards de dollars",
+    "500 milliards de dollars"
+   ],
+   "e": "Une croissance qui illustre la dépendance du secteur à la demande en puces d'IA.",
+   "d": 3
+  }
+ ],
+ "la-bce-alerte-sur-plus-de-4-000-md-d-engagements-hors-bilan-de-20261123": [
+  {
+   "q": "Que pointe la BCE dans sa revue de stabilité financière ?",
+   "o": [
+    "Plus de 4 000 milliards de dollars d'engagements hors bilan des géants de la tech liés à l'IA",
+    "Une crise bancaire en Europe",
+    "Une chute du dollar",
+    "Une hausse des loyers"
+   ],
+   "e": "Elle signale des vulnérabilités, évoque des échos des bulles internet et des subprimes, mais ne déclare pas de bulle.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'un engagement hors bilan ?",
+   "o": [
+    "Un engagement financier qui n'apparaît pas comme dette au bilan, comme la location de centres de données ou un achat futur de puces",
+    "Une dette cachée illégale",
+    "Un dividende",
+    "Un actif en or"
+   ],
+   "e": "Ces engagements dépassent largement les dettes visibles au bilan.",
+   "d": 2
+  },
+  {
+   "q": "Quel risque lié aux « accords circulaires » la BCE évoque-t-elle ?",
+   "o": [
+    "Des échanges croisés entre fournisseurs de cloud, laboratoires d'IA et fabricants de puces, qui peuvent gonfler artificiellement la demande",
+    "Des fraudes fiscales",
+    "Des taux négatifs",
+    "Une pénurie d'électricité"
+   ],
+   "e": "Elle s'inquiète aussi d'émissions obligataires qui pourraient évincer d'autres emprunteurs.",
+   "d": 3
+  }
+ ],
+ "apis-partners-prend-une-participation-majoritaire-dans-korridor-fintech-logistique-20261123": [
+  {
+   "q": "Que fait Apis Partners avec Korridor ?",
+   "o": [
+    "Il en prend une participation majoritaire via son fonds de 1,23 Md$",
+    "Il rachète une banque",
+    "Il lance une application de paiement",
+    "Il vend sa participation"
+   ],
+   "e": "Korridor est une fintech du transport de marchandises transfrontalier en Afrique ; le prix n'est pas public.",
+   "d": 1
+  },
+  {
+   "q": "Que signifie « fintech logistique » ?",
+   "o": [
+    "Une entreprise qui fournit des services financiers (paiement, crédit) aux acteurs du transport de marchandises",
+    "Une société de livraison de repas",
+    "Un fabricant de camions",
+    "Une compagnie aérienne"
+   ],
+   "e": "Le financement du transport transfrontalier est un maillon coûteux du commerce intra-africain.",
+   "d": 2
+  },
+  {
+   "q": "Quelle est la stratégie habituelle du fonds Apis Growth Fund III ?",
+   "o": [
+    "Des participations minoritaires significatives dans des entreprises rentables, la majorité restant l'exception",
+    "Le contrôle systématique",
+    "Le prêt aux États",
+    "Le capital-risque d'amorçage"
+   ],
+   "e": "Korridor constitue un cas de prise de contrôle.",
+   "d": 3
+  }
+ ],
+ "airtel-money-cotee-a-londres-7-md-de-valorisation-un-titre-leg-20261123": [
+  {
+   "q": "Quelle est la valorisation d'Airtel Money à son introduction à Londres ?",
+   "o": [
+    "Environ 7 milliards de dollars",
+    "Environ 700 millions de dollars",
+    "Environ 70 milliards de dollars",
+    "Environ 2 milliards de dollars"
+   ],
+   "e": "1,96 £ par action, soit environ 5,3 Md£ ; environ 53 millions d'utilisateurs actifs mensuels dans 13 pays.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une vente secondaire en Bourse ?",
+   "o": [
+    "Les actionnaires existants vendent leurs actions ; la société ne reçoit aucun argent",
+    "La société émet de nouvelles actions",
+    "Une vente à un fonds de pension",
+    "Une vente à perte"
+   ],
+   "e": "Ici 270 millions d'actions existantes : les vendeurs encaissent, pas l'entreprise.",
+   "d": 2
+  },
+  {
+   "q": "Qui reste actionnaire majoritaire après l'introduction ?",
+   "o": [
+    "Airtel Africa",
+    "Bharti uniquement",
+    "Le public",
+    "Vodafone"
+   ],
+   "e": "Airtel Africa détenait 77,85 % avant l'opération.",
+   "d": 2
+  }
+ ]
+}

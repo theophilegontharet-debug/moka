@@ -1,0 +1,536 @@
+{
+ "sun-king-obtient-40-m-en-kwacha-aupres-de-stanbic-zambie-pour-20261215": [
+  {
+   "q": "Pourquoi Sun King emprunte-t-il en kwacha, la monnaie locale zambienne, plutôt qu'en dollars ?",
+   "o": [
+    "Pour réduire le risque de change, ses clients remboursant en kwacha",
+    "Parce que le dollar est interdit en Zambie",
+    "Pour payer moins d'impôts",
+    "Parce que Stanbic ne prête qu'en kwacha"
+   ],
+   "e": "Un revenu en monnaie locale adossé à une dette en monnaie locale évite qu'une dépréciation du kwacha n'alourdisse la dette : c'est la clé du solaire domestique à crédit.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'une facilité « borrowing base » ?",
+   "o": [
+    "Une ligne de crédit dont le montant dépend de la valeur des créances, ici les paiements des clients de kits solaires",
+    "Un prêt à taux fixe sur dix ans",
+    "Une obligation cotée en Bourse",
+    "Un prêt sans remboursement"
+   ],
+   "e": "Plus le portefeuille de ventes à tempérament est important, plus la ligne peut monter.",
+   "d": 3
+  },
+  {
+   "q": "Quelle est la taille de la facilité obtenue par Sun King en Zambie ?",
+   "o": [
+    "40 millions de dollars",
+    "4 millions de dollars",
+    "80 millions de dollars",
+    "400 millions de dollars"
+   ],
+   "e": "40 M$ auprès de Stanbic Bank Zambia ; un schéma similaire de 80 M$ en nairas avait été bouclé au Nigeria avec l'IFC.",
+   "d": 1
+  },
+  {
+   "q": "Quel taux d'accès à l'électricité la Zambie affiche-t-elle environ ?",
+   "o": [
+    "Environ 54 %",
+    "Environ 10 %",
+    "Environ 80 %",
+    "Environ 99 %"
+   ],
+   "e": "Environ 54 % selon le Pacte énergétique national : d'où l'intérêt des kits solaires hors réseau.",
+   "d": 2
+  }
+ ],
+ "s-p-global-prend-le-controle-d-agusto-co-agence-de-notation-pa-20261214": [
+  {
+   "q": "Quelle opération S&P Global a-t-elle réalisée en Afrique ?",
+   "o": [
+    "Une prise de participation majoritaire dans l'agence de notation Agusto & Co",
+    "Le rachat d'une Bourse africaine",
+    "Le lancement d'un fonds d'infrastructures",
+    "L'achat d'une banque nigériane"
+   ],
+   "e": "Agusto, présente au Nigeria, au Kenya, au Rwanda et au Ghana, garde son identité et ses méthodologies ; les conditions financières ne sont pas publiées.",
+   "d": 1
+  },
+  {
+   "q": "À quoi sert une agence de notation ?",
+   "o": [
+    "À évaluer la capacité d'un emprunteur à rembourser, ce qui influence ses taux d'emprunt",
+    "À fixer le prix du pétrole",
+    "À contrôler les banques",
+    "À distribuer des subventions"
+   ],
+   "e": "Une meilleure note réduit en général le coût de financement d'un État ou d'une entreprise.",
+   "d": 1
+  },
+  {
+   "q": "Quel débat africain cette opération éclaire-t-elle ?",
+   "o": [
+    "La « prime Afrique » sur les coûts d'emprunt et la crédibilité des notes en monnaie locale",
+    "La création d'une monnaie unique",
+    "La fin des investissements étrangers",
+    "Le prix des matières premières"
+   ],
+   "e": "Avec l'agence de l'Union africaine en projet, l'arrivée d'un acteur mondial peut renforcer la crédibilité des notes locales, ou soulever des questions d'indépendance.",
+   "d": 3
+  }
+ ],
+ "la-berd-ancre-le-fonds-helios-investors-v-750-m-avec-jusqu-a-7-20261214": [
+  {
+   "q": "Combien la BERD s'engage-t-elle à investir au maximum dans le fonds Helios Investors V ?",
+   "o": [
+    "75 millions de dollars",
+    "750 millions de dollars",
+    "7,5 millions de dollars",
+    "300 millions de dollars"
+   ],
+   "e": "Jusqu'à 75 M$ pour un fonds qui vise 750 M$ : c'est la première souscription de la BERD à un fonds conseillé par Helios.",
+   "d": 1
+  },
+  {
+   "q": "Quelles entreprises le fonds Helios V cible-t-il ?",
+   "o": [
+    "Des moyennes et grandes entreprises africaines : consommation essentielle, infrastructures numériques, services financiers",
+    "Des startups en phase d'amorçage",
+    "Des entreprises minières",
+    "Des administrations publiques"
+   ],
+   "e": "Helios Investment Partners gère environ 3 Md$ : c'est un acteur du private equity panafricain.",
+   "d": 2
+  },
+  {
+   "q": "Que signifie « ancrer » un fonds ?",
+   "o": [
+    "Un investisseur important s'engage tôt, ce qui rassure les autres",
+    "Fixer le siège du fonds",
+    "Garantir les pertes du fonds",
+    "Prêter au fonds à taux zéro"
+   ],
+   "e": "Un investisseur institutionnel comme la BERD crédibilise la levée et facilite l'arrivée d'autres souscripteurs.",
+   "d": 2
+  },
+  {
+   "q": "Quelle stratégie la BERD illustre-t-elle avec Helios et DPI en deux semaines ?",
+   "o": [
+    "Construire un portefeuille de gestionnaires de fonds africains",
+    "Racheter directement des entreprises",
+    "Quitter le private equity",
+    "Financer uniquement des États"
+   ],
+   "e": "Elle s'est aussi engagée jusqu'à 75 M$ dans le fonds ADP IV de DPI, qui vise 1 Md$.",
+   "d": 3
+  }
+ ],
+ "bii-prete-100-m-a-etg-pour-les-intrants-agricoles-dans-32-pays-20261214": [
+  {
+   "q": "Pourquoi ETG emprunte-t-il 100 M$ à BII ?",
+   "o": [
+    "Pour acheter des engrais et continuer d'acheter des produits aux agriculteurs",
+    "Pour construire un port",
+    "Pour racheter un concurrent",
+    "Pour lancer une banque"
+   ],
+   "e": "La première tranche finance des engrais pour la Zambie, l'Ouganda, la Tanzanie et le Malawi.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt lié à la durabilité ?",
+   "o": [
+    "Un prêt dont les conditions s'améliorent si l'emprunteur atteint des objectifs environnementaux ou sociaux",
+    "Un prêt sur très longue durée",
+    "Un prêt remboursé en nature",
+    "Un prêt sans intérêt"
+   ],
+   "e": "Ici les objectifs portent sur les émissions, la déforestation et le reboisement ; ils ne sont pas chiffrés publiquement.",
+   "d": 2
+  },
+  {
+   "q": "Dans combien de pays africains ETG est-il actif ?",
+   "o": [
+    "32",
+    "8",
+    "15",
+    "54"
+   ],
+   "e": "ETG travaille avec plus de 570 000 agriculteurs et vise un million de producteurs conseillés par an en 2030.",
+   "d": 2
+  }
+ ],
+ "ifc-et-norfund-apportent-83-2-m-de-dette-a-des-mini-reseaux-so-20261211": [
+  {
+   "q": "Que finance le paquet de dette de 83,2 M$ de l'IFC et de Norfund au Nigeria ?",
+   "o": [
+    "Des mini-réseaux solaires hybrides, via le programme DARES",
+    "Un oléoduc",
+    "Une raffinerie",
+    "Un réseau 5G"
+   ],
+   "e": "315 sites sont prévus pour environ 500 000 foyers et entreprises, dans un programme soutenu par la Banque mondiale.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'un mini-réseau ?",
+   "o": [
+    "Une petite installation de production, ici solaire et batteries, qui alimente une communauté non reliée au réseau national",
+    "Un petit câble de fibre optique",
+    "Un compteur intelligent",
+    "Un transformateur"
+   ],
+   "e": "C'est une voie d'électrification rapide, mais rien n'indique encore que les sites soient construits.",
+   "d": 1
+  },
+  {
+   "q": "Quel est l'investissement total visé dans le programme DARES ?",
+   "o": [
+    "Environ 271 millions de dollars",
+    "Environ 27 millions de dollars",
+    "Environ 2,7 milliards de dollars",
+    "Environ 83 millions de dollars"
+   ],
+   "e": "Dont 35,3 M$ de financement concessionnel ; la dette IFC–Norfund finance deux développeurs, GVE et Darway Coast.",
+   "d": 3
+  }
+ ],
+ "absa-fusionne-ses-deux-banques-tanzaniennes-nbc-reprend-absa-b-20261211": [
+  {
+   "q": "Que fait Absa de ses deux banques tanzaniennes ?",
+   "o": [
+    "NBC reprend Absa Bank Tanzania, fusionnant les deux",
+    "Elle les vend",
+    "Elle les met en Bourse",
+    "Elle ferme l'une des deux"
+   ],
+   "e": "La fusion est soumise au régulateur et attendue au second semestre 2027 ; la valeur n'est pas indiquée.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi fusionner deux banques d'un même groupe sur un même marché ?",
+   "o": [
+    "Réduire les coûts (conformité, systèmes, réseau) et gagner en taille et en capital",
+    "Éviter l'impôt",
+    "Changer de régulateur",
+    "Se préparer à une faillite"
+   ],
+   "e": "Absa estime que faire fonctionner deux banques sur un même marché n'a jamais été idéal.",
+   "d": 2
+  },
+  {
+   "q": "Quelles banques resteraient devant la banque fusionnée en Tanzanie ?",
+   "o": [
+    "CRDB et NMB",
+    "Stanbic et Equity",
+    "Ecobank et UBA",
+    "KCB et Cooperative Bank"
+   ],
+   "e": "La fusion simplifie la structure d'Absa en Afrique de l'Est mais ne change pas le classement.",
+   "d": 2
+  },
+  {
+   "q": "Quelle autre manœuvre Absa a-t-elle réalisée récemment en Afrique de l'Est ?",
+   "o": [
+    "Relever sa participation dans Absa Bank Kenya à environ 72 % et racheter l'activité de Standard Chartered en Ouganda",
+    "Quitter le Kenya",
+    "Racheter une banque sud-africaine",
+    "Se retirer de Tanzanie"
+   ],
+   "e": "Absa mène une stratégie de consolidation ; le Nigeria et l'Angola sont à l'étude.",
+   "d": 3
+  }
+ ],
+ "la-bei-accorde-25-m-a-nmb-bank-zimbabwe-pour-financer-l-agricu-20261210": [
+  {
+   "q": "À quoi servira la ligne de 25 M$ de la BEI à NMB Bank, au Zimbabwe ?",
+   "o": [
+    "Financer l'agro-industrie, avec 7,5 M$ pour les énergies renouvelables agricoles",
+    "Financer des mines d'or",
+    "Construire un barrage",
+    "Payer des dettes publiques"
+   ],
+   "e": "Horticulture et céréales sont ciblées ; NMB reprêtera aux PME et entreprises intermédiaires.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi la BEI prête-t-elle à une banque privée plutôt qu'à chaque entreprise ?",
+   "o": [
+    "La banque locale connaît ses clients et peut reprêter à de nombreuses PME",
+    "Les PME ne peuvent pas emprunter",
+    "C'est une obligation légale",
+    "Les taux sont plus bas"
+   ],
+   "e": "Une grande institution ne pourrait pas financer une à une des PME agricoles.",
+   "d": 2
+  }
+ ],
+ "l-afrique-du-sud-relance-son-appel-d-offres-de-2-000-mw-de-c-20261210": [
+  {
+   "q": "Pourquoi le premier appel d'offres de 2 000 MW de gaz sud-africain a-t-il échoué ?",
+   "o": [
+    "À cause de difficultés d'approvisionnement en gaz",
+    "Faute de candidats étrangers",
+    "À cause d'un recours en justice",
+    "Parce que le prix était trop bas"
+   ],
+   "e": "Il a été clos en octobre sans lauréat ; le nouveau texte traite l'accès au réseau et les garanties de fourniture de combustible.",
+   "d": 1
+  },
+  {
+   "q": "À quelle échéance la mise en service est-elle désormais prévue ?",
+   "o": [
+    "2032/33, au lieu de 2030",
+    "2027, au lieu de 2030",
+    "2040",
+    "2029"
+   ],
+   "e": "Les délais s'allongent à cause de la durée d'obtention des turbines à gaz et du calendrier du terminal GNL de Zululand.",
+   "d": 2
+  },
+  {
+   "q": "Quel problème le gaz mozambicain pose-t-il au projet ?",
+   "o": [
+    "Les champs de Pande et Temane, qui alimentent le pays par gazoduc, sont en déclin rapide",
+    "Il est trop cher à transporter par camion",
+    "Il est interdit à l'export",
+    "Il contient trop de soufre"
+   ],
+   "e": "L'offre de gaz, et pas seulement l'argent, limite le programme ; l'Afrique du Sud doit aussi remplacer des centrales à charbon vieillissantes.",
+   "d": 3
+  }
+ ],
+ "broadcom-ventes-de-puces-d-ia-en-hausse-de-245-a-22-3-md-relev-20261210": [
+  {
+   "q": "Quel est le moteur de la forte croissance de Broadcom au trimestre clos le 1er novembre ?",
+   "o": [
+    "Les puces d'IA, en hausse de 245 % à 22,3 milliards de dollars",
+    "Les téléphones",
+    "Les logiciels de sécurité uniquement",
+    "Les écrans"
+   ],
+   "e": "Les puces d'IA représentent environ 63 % du chiffre d'affaires de 35,4 Md$ (+97 % sur un an).",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'une puce d'IA « sur mesure » ?",
+   "o": [
+    "Un circuit conçu pour un client précis afin d'exécuter ses modèles d'IA plus efficacement qu'un processeur généraliste",
+    "Une puce sans logiciel",
+    "Un composant de smartphone",
+    "Une puce recyclée"
+   ],
+   "e": "Google, Anthropic, Meta et OpenAI figurent parmi les clients cités ; la perte d'un grand client est un risque.",
+   "d": 2
+  },
+  {
+   "q": "Vers quel montant Broadcom relève-t-il sa prévision de revenus IA pour l'exercice 2027 ?",
+   "o": [
+    "125 milliards de dollars",
+    "50 milliards de dollars",
+    "12,5 milliards de dollars",
+    "250 milliards de dollars"
+   ],
+   "e": "Contre 115 Md$ précédemment ; le titre reste pourtant en baisse de plus d'un tiers depuis son sommet de juin.",
+   "d": 2
+  }
+ ],
+ "quickmart-chaine-de-supermarches-kenyane-s-introduit-a-la-bour-20261209": [
+  {
+   "q": "Qui reçoit le produit de l'introduction en Bourse de Quickmart à Nairobi ?",
+   "o": [
+    "L'actionnaire vendeur, Sokoni Retail Kenya, et non l'entreprise",
+    "Quickmart pour ouvrir des magasins",
+    "L'État kényan",
+    "Les clients de la chaîne"
+   ],
+   "e": "Ce sont 2 milliards d'actions existantes : il n'y a pas de capital frais pour l'entreprise, mais de la liquidité pour les actionnaires.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'un « investisseur de référence » dans une introduction en Bourse ?",
+   "o": [
+    "Un investisseur important qui s'engage à acheter une grande part avant l'ouverture au public",
+    "Un régulateur",
+    "Un client fidèle",
+    "Un conseiller juridique"
+   ],
+   "e": "Ici : l'IFC, 337 Frontier, RWC Asset Management et le programme britannique Mobilist.",
+   "d": 2
+  },
+  {
+   "q": "Quelle est la valorisation de Quickmart à l'introduction ?",
+   "o": [
+    "30 milliards de shillings kényans",
+    "3 milliards de shillings kényans",
+    "150 milliards de shillings kényans",
+    "15 milliards de shillings kényans"
+   ],
+   "e": "Les 15 Md KES proposés au public correspondent à 50 % du capital : 7,50 KES par action.",
+   "d": 2
+  },
+  {
+   "q": "Quels sont les deux concurrents principaux de Quickmart dans la grande distribution kényane ?",
+   "o": [
+    "Naivas et Carrefour",
+    "Shoprite et Walmart",
+    "Jumia et Glovo",
+    "Woolworths et Spar"
+   ],
+   "e": "Avec eux, Quickmart représenterait environ 60 % de la grande distribution formelle.",
+   "d": 3
+  }
+ ],
+ "la-fed-releve-son-taux-a-44-25-et-prevoit-au-moins-deux-autres-20261209": [
+  {
+   "q": "À quel niveau la Fed a-t-elle relevé son taux directeur le 9 décembre 2026 ?",
+   "o": [
+    "4–4,25 %",
+    "2–2,25 %",
+    "5–5,25 %",
+    "6 %"
+   ],
+   "e": "Une hausse d'un quart de point, la deuxième en trois mois, à l'unanimité du FOMC.",
+   "d": 1
+  },
+  {
+   "q": "Que signalent les projections de la Fed pour 2027 ?",
+   "o": [
+    "Au moins deux nouvelles hausses de taux",
+    "Une baisse de taux",
+    "Un maintien des taux",
+    "Une sortie des taux négatifs"
+   ],
+   "e": "Au moins un demi-point supplémentaire d'ici fin 2027 ; l'inflation dépasse la cible de 2 % depuis plus de cinq ans.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi une hausse des taux américains touche-t-elle l'Afrique ?",
+   "o": [
+    "Elle renchérit les emprunts en dollars et attire les capitaux vers les États-Unis, ce qui peut affaiblir les monnaies africaines",
+    "Elle augmente le prix du cacao",
+    "Elle ferme les marchés africains",
+    "Elle interdit les prêts en dollars"
+   ],
+   "e": "Les États et entreprises africains endettés en dollars paient plus cher ; les levées de fonds en capital-risque peuvent aussi ralentir.",
+   "d": 2
+  },
+  {
+   "q": "Quelle pression le président américain exerce-t-il sur la Fed ?",
+   "o": [
+    "Il réclame une baisse « géante » des taux",
+    "Il demande une hausse massive",
+    "Il exige sa suppression",
+    "Il demande un taux fixe à 10 %"
+   ],
+   "e": "Donald Trump a aussi écrit directement au conseil des gouverneurs ; le président de la Fed, Kevin Warsh, défend la décision.",
+   "d": 3
+  }
+ ],
+ "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209": [
+  {
+   "q": "Selon les projections médianes, vers quel niveau le taux de la Fed devrait-il se situer fin 2027 ?",
+   "o": [
+    "Environ 4,6 %",
+    "Environ 2 %",
+    "Environ 8 %",
+    "Environ 4,1 %"
+   ],
+   "e": "Contre 4,1 % projetés en septembre : le cycle de resserrement est plus long qu'attendu.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi la Fed relève-t-elle ses taux ?",
+   "o": [
+    "Pour freiner une inflation bien au-dessus de sa cible de 2 %",
+    "Pour soutenir le dollar faible",
+    "Pour financer l'État",
+    "Pour répondre à une récession"
+   ],
+   "e": "L'inflation américaine de novembre est ressortie à 3,7 % sur un an ; l'activité forte et les dépenses résilientes jouent aussi.",
+   "d": 1
+  },
+  {
+   "q": "Quel effet des taux américains élevés « plus longtemps » sur les startups africaines ?",
+   "o": [
+    "Ils peuvent freiner les levées de fonds en capital-risque et renchérir la dette en dollars",
+    "Ils font monter la valeur des startups",
+    "Ils n'ont aucun effet",
+    "Ils obligent les startups à se coter"
+   ],
+   "e": "Quand le dollar rapporte plus, les investisseurs prennent moins de risque sur les marchés émergents.",
+   "d": 2
+  }
+ ],
+ "l-ifc-apporte-jusqu-a-14-m-a-jumo-pour-le-pret-mobile-au-ghana-20261209": [
+  {
+   "q": "Que finance la dette de l'IFC à JUMO au Ghana et en Ouganda ?",
+   "o": [
+    "Des véhicules de titrisation qui financent des prêts mobiles",
+    "Des antennes télécoms",
+    "Des banques d'État",
+    "Des immeubles de bureaux"
+   ],
+   "e": "Jusqu'à 14 M$ : 10 M$ au Ghana (senior et mezzanine) et 4 M$ mezzanine en Ouganda.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'un prêt mezzanine ?",
+   "o": [
+    "Un financement intermédiaire entre la dette senior et les fonds propres, plus risqué donc mieux rémunéré",
+    "Un prêt garanti par l'État",
+    "Un prêt à taux zéro",
+    "Un prêt sur un an"
+   ],
+   "e": "Il est remboursé après la dette senior : le prêteur prend plus de risque.",
+   "d": 2
+  },
+  {
+   "q": "Quelle est l'activité de JUMO ?",
+   "o": [
+    "Une fintech de prêt qui travaille avec opérateurs mobiles, banques et émetteurs de monnaie électronique",
+    "Un opérateur télécoms",
+    "Un assureur",
+    "Une banque d'affaires"
+   ],
+   "e": "Les volumes (jusqu'à 200 M$ de prêts) sont des projections, non décaissées.",
+   "d": 1
+  }
+ ],
+ "fcmb-signe-40-m-avec-l-ifc-pour-doubler-ses-prets-aux-petites-20261209": [
+  {
+   "q": "Que veut faire FCMB avec le financement de 40 M$ de l'IFC ?",
+   "o": [
+    "Doubler ses prêts aux petites entreprises pour atteindre 500 M$ d'ici 2029",
+    "Lancer une application de trading",
+    "Racheter une banque rivale",
+    "Financer l'immobilier de luxe"
+   ],
+   "e": "Dont 154 M$ pour l'agriculture ; l'IFC attend plus de 90 000 emplois soutenus sur cinq ans.",
+   "d": 1
+  },
+  {
+   "q": "Quel constat FCMB avance-t-elle sur le crédit aux PME nigérianes ?",
+   "o": [
+    "Elles pèsent 84 % de l'emploi, mais moins de 5 % obtiennent un crédit formel",
+    "Elles ont accès au crédit à 90 %",
+    "Elles représentent 5 % de l'emploi",
+    "Elles sont toutes informelles"
+   ],
+   "e": "Chiffres avancés par la banque, non vérifiés ici : ils illustrent le déficit de financement des PME.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce que la « blended finance » ?",
+   "o": [
+    "Un financement qui combine argent public ou concessionnel et argent privé pour réduire le risque des investisseurs",
+    "Un prêt en deux monnaies",
+    "Un fonds de pension",
+    "Un crédit immobilier"
+   ],
+   "e": "Ici, le financement mélange des ressources du guichet secteur privé de l'IDA.",
+   "d": 2
+  }
+ ]
+}

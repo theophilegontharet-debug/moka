@@ -102,13 +102,27 @@ if site.exists():
         shutil.rmtree(x) if x.is_dir() else x.unlink()
 (site / "data").mkdir(parents=True)
 (site / "data/articles.json").write_text(blob)
+
+# ---------- Banque de questions du quiz (data/quiz/*.json) ----------
+import subprocess, sys as _sys
+_v = subprocess.run([_sys.executable, str(root / "tools/quiz/valider.py")], capture_output=True, text=True)
+if _v.returncode: print(_v.stdout + _v.stderr); raise SystemExit("banque de questions invalide : corriger data/quiz/*.json")
+_ids = {a["id"] for a in arts}; quiz = {}
+for f in sorted((D / "quiz").glob("*.json")):
+    for aid, qs in json.loads(f.read_text()).items():
+        for q in qs: quiz.setdefault(aid, []).append({"i": hashlib.sha1((aid + q["q"]).encode()).hexdigest()[:8], "q": q["q"], "o": q["o"], "e": q["e"], "d": q["d"]})
+assert set(quiz) <= _ids, "question rattachée à un article inconnu"
+_sans = sorted(_ids - set(quiz))
+if _sans: print(f"ATTENTION : {len(_sans)} article(s) sans question de quiz :", ", ".join(x[:40] for x in _sans[:8]))
+(site / "data/quiz.json").write_text(json.dumps(quiz, ensure_ascii=False, separators=(",", ":")))
+print("quiz :", sum(len(v) for v in quiz.values()), "questions sur", len(quiz), "articles")
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")
-version = hashlib.sha1((blob + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]
+version = hashlib.sha1((blob + "".join(f.read_text() for f in sorted((root / "data/quiz").glob("*.json"))) + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]
 
 adapter = """<script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
-window.MOKA_STANDALONE = true;
+window.MOKA_STANDALONE = true; window.MOKA_V = "__V__";
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
   const load = fetch("data/articles.json?v=__V__").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });

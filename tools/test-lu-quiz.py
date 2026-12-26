@@ -38,6 +38,25 @@ try:
             if pg.locator(".q-score").count(): break
         pg.wait_for_selector(".q-score",timeout=5000); v("score affiché",True); pg.screenshot(path="/tmp/quiz-fin.png")
         pg.click("#qAgain"); pg.wait_for_selector("#qGo"); v("rejouer",True)
+        # --- moteur de mémorisation ---
+        def serie():
+            pg.click("#qGo"); ids=pg.evaluate("S.quiz.qs.map(q=>[q.id,q.a.id,q.q])")
+            pg.evaluate("S.quiz=null"); pg.evaluate("viewQuiz()"); pg.wait_for_selector("#qGo"); return ids
+        s1=serie()
+        v("série : 8 questions", len(s1)==8)
+        v("série : un article différent par question", len({x[1] for x in s1})==8)
+        v("série : aucune formulation interdite", not any(("dans l'article" in x[2].lower() or "intitul" in x[2].lower() or "associé à" in x[2]) for x in s1))
+        pg.evaluate("S.quiz={qs:[],i:0}; S.quiz=null"); pg.evaluate("localStorage.removeItem('moka.quiz.p'); QP._m=null")
+        # une question ratée il y a 2 h doit revenir ; les autres, maîtrisées hier, ne reviennent pas
+        r=pg.evaluate("""()=>{ const lus=S.articles.filter(a=>luDe(a.id)&&S.qbank[a.id]); const now=Date.now(); const P=QP.tout(); let rate=null;
+          for(const a of lus) for(const q of S.qbank[a.id]){ P[q.i]=[now-864e5, 5, 3, 0]; }
+          const a0=lus[0], q0=S.qbank[a0.id][0]; P[q0.i]=[now-72e5, 0, 1, 1]; QP.sauver(); return q0.i; }""")
+        pg.evaluate("viewQuiz()"); pg.wait_for_selector("#qGo")
+        ok=0
+        for _ in range(5):
+            ids=serie(); ok+= any(x[0]==r for x in ids)
+        v("question ratée : revient à la série suivante", ok==5)
+        pg.evaluate("QP._m=null; localStorage.removeItem('moka.quiz.p')")
         v("bouton tabbar Quiz présent", pg.locator('.tabbar [data-tab=quiz]').count()==1)
         v("aucune erreur JS", not errs)
         if errs: print(errs)

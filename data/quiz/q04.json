@@ -1,0 +1,481 @@
+{
+ "a-p-moller-capital-rachete-le-solde-d-arise-p-l-a-olam-pour-20261209": [
+  {
+   "q": "Quel investisseur rachète les dernières participations d'Olam dans Arise P&L ?",
+   "o": [
+    "A.P. Moller Capital",
+    "Africa Finance Corporation",
+    "Equitane",
+    "Brookfield"
+   ],
+   "e": "Via son fonds Africa Infrastructure Fund I, A.P. Moller Capital passe de 42,3 % à 74,7 % du capital et devient majoritaire.",
+   "d": 1
+  },
+  {
+   "q": "Quelle est l'activité d'Arise P&L ?",
+   "o": [
+    "Elle exploite des ports au Gabon et en Côte d'Ivoire",
+    "Elle produit de l'huile de palme",
+    "Elle gère des compagnies aériennes",
+    "Elle fabrique du ciment"
+   ],
+   "e": "Trois ports en Afrique de l'Ouest et du Centre, un des rares opérateurs portuaires de la région détenus par un fonds.",
+   "d": 1
+  },
+  {
+   "q": "Quel est le montant maximal de cette transaction ?",
+   "o": [
+    "185 millions de dollars",
+    "18,5 millions de dollars",
+    "850 millions de dollars",
+    "1,85 milliard de dollars"
+   ],
+   "e": "Prix étalé : 25 M$ comptants, 140 M$ en billet remboursable à deux ans à 8 %, et jusqu'à 20 M$ selon l'EBITDA 2027-2028.",
+   "d": 2
+  },
+  {
+   "q": "Comment le prix est-il structuré ?",
+   "o": [
+    "Un peu de numéraire, un billet à deux ans et un complément lié aux résultats",
+    "Entièrement en numéraire",
+    "En actions du fonds",
+    "En échange d'un port"
+   ],
+   "e": "Un complément de prix conditionné à la performance (earn-out) partage le risque entre vendeur et acheteur.",
+   "d": 3
+  },
+  {
+   "q": "Quelle est la stratégie d'investissement d'A.P. Moller Capital en Afrique ?",
+   "o": [
+    "Investir dans des infrastructures, comme ports et logistique, en prenant le contrôle d'actifs",
+    "Financer des startups en amorçage",
+    "Prêter à des États",
+    "Spéculer sur les devises"
+   ],
+   "e": "Le fonds détient Arise depuis 2020 avec Olam et l'AFC ; la prise de contrôle clôt un feuilleton de vente débuté en 2025.",
+   "d": 2
+  }
+ ],
+ "sonatel-prend-35-de-comium-gambia-et-vise-le-controle-total-20261208": [
+  {
+   "q": "Quelle part de Comium Gambia Sonatel acquiert-elle ?",
+   "o": [
+    "35 %",
+    "10 %",
+    "51 %",
+    "100 %"
+   ],
+   "e": "Elle vise le contrôle total, sans calendrier ni prix publié ; les régulateurs n'ont pas encore statué.",
+   "d": 1
+  },
+  {
+   "q": "Quelle est la logique d'expansion de Sonatel dans les petits marchés voisins ?",
+   "o": [
+    "Ajouter des clients à moindre coût et mutualiser réseau et services",
+    "Quitter le Sénégal",
+    "Réduire son chiffre d'affaires",
+    "Éviter la concurrence d'Orange"
+   ],
+   "e": "La Gambie serait son sixième marché ouest-africain ; Sonatel revendique plus de 40 millions de clients.",
+   "d": 2
+  },
+  {
+   "q": "Quel est le partenaire de Sonatel dans les télécoms africaines ?",
+   "o": [
+    "Orange",
+    "Vodafone",
+    "MTN",
+    "Airtel"
+   ],
+   "e": "Sonatel, basée à Dakar, est le partenaire d'Orange en Afrique de l'Ouest.",
+   "d": 1
+  }
+ ],
+ "mutandis-rachete-enosis-maroc-pour-153-m-et-passe-a-100-du-cap-20261208": [
+  {
+   "q": "Quelle opération Mutandis réalise-t-elle au Maroc ?",
+   "o": [
+    "Le rachat de 100 % d'Enosis, fabricant d'hygiène du foyer",
+    "Une introduction en Bourse",
+    "La vente de Magix",
+    "Une fusion avec une banque"
+   ],
+   "e": "Enosis possède les marques Mio et Zen ; le prix est de 153 M$, avec transfert attendu mi-décembre.",
+   "d": 1
+  },
+  {
+   "q": "Que signifie un prix de 10,3 fois l'EBITDA ?",
+   "o": [
+    "Le prix équivaut à environ dix ans et demi de résultat d'exploitation avant amortissements",
+    "Un rendement de 10,3 %",
+    "Une dette de 10,3 fois les fonds propres",
+    "Un loyer annuel"
+   ],
+   "e": "C'est un repère de valorisation : Enosis apporterait environ 150 M MAD d'EBITDA avant synergies.",
+   "d": 2
+  },
+  {
+   "q": "Quel intérêt stratégique pour Mutandis ?",
+   "o": [
+    "Consolider le marché marocain de l'hygiène du foyer en ajoutant des marques à son portefeuille",
+    "Entrer dans l'automobile",
+    "Se désendetter",
+    "Ouvrir une usine en Asie"
+   ],
+   "e": "Le groupe détient déjà Magix, Maxis et Vitaïa ; les deux exploitent des sites à Berrechid et Jorf Lasfar.",
+   "d": 2
+  },
+  {
+   "q": "Quelle étape réglementaire a précédé la signature définitive ?",
+   "o": [
+    "L'autorisation du Conseil de la concurrence le 5 novembre",
+    "Un référendum",
+    "L'accord du FMI",
+    "Un vote de l'État"
+   ],
+   "e": "Les autorités de la concurrence examinent les concentrations qui peuvent réduire la concurrence.",
+   "d": 3
+  }
+ ],
+ "la-zambie-signe-l-accord-d-achat-d-electricite-de-la-central-20261208": [
+  {
+   "q": "Que prévoit le contrat signé entre ZESCO et Orascom Mumbwa Power Company ?",
+   "o": [
+    "L'achat de l'électricité d'une centrale solaire de 250 MW",
+    "La construction d'un barrage",
+    "L'import de gaz",
+    "La privatisation de ZESCO"
+   ],
+   "e": "Un contrat d'achat d'électricité (PPA) garantit un débouché à la production ; le tarif et le financement ne sont pas publics.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi la Zambie veut-elle réduire sa dépendance à l'hydroélectricité ?",
+   "o": [
+    "La production hydraulique baisse en période de sécheresse",
+    "Elle manque de rivières",
+    "L'hydroélectricité est interdite",
+    "Elle coûte trop cher à exporter"
+   ],
+   "e": "Le solaire est indépendant des pluies et diversifie le bouquet énergétique.",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce qu'un contrat d'achat d'électricité (PPA) ?",
+   "o": [
+    "Un contrat où l'acheteur s'engage à acheter l'énergie produite à un prix et sur une durée convenus",
+    "Une subvention de l'État",
+    "Un prêt bancaire",
+    "Un permis de construire"
+   ],
+   "e": "Il sécurise les revenus du producteur, condition essentielle pour que les banques financent le projet.",
+   "d": 2
+  }
+ ],
+ "l-afc-investit-306-m-dans-gridworks-developpeur-de-reseaux-e-20261208": [
+  {
+   "q": "Quel montant l'AFC et sa filiale investissent-elles dans Gridworks ?",
+   "o": [
+    "306 millions de dollars",
+    "30 millions de dollars",
+    "1,2 milliard de dollars",
+    "75 millions de dollars"
+   ],
+   "e": "Elles deviennent actionnaires majoritaires ; la BII garde une part minoritaire importante.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi les réseaux électriques sont-ils un enjeu pour l'Afrique ?",
+   "o": [
+    "Sans lignes, produire plus d'électricité ne suffit pas à alimenter industries et foyers",
+    "Ils sont trop nombreux",
+    "Ils sont tous privatisés",
+    "Ils servent à l'export uniquement"
+   ],
+   "e": "Gridworks développe des lignes de transport et de distribution : le réseau est un goulot d'étranglement.",
+   "d": 2
+  }
+ ],
+ "afc-prend-le-controle-de-gridworks-developpeur-de-reseaux-elec-20261208": [
+  {
+   "q": "Que signifie le passage de la BII à l'AFC comme actionnaire principal de Gridworks ?",
+   "o": [
+    "Un relais d'un fonds de développement britannique vers un investisseur panafricain",
+    "Une nationalisation",
+    "Une faillite",
+    "Un retrait du secteur électrique"
+   ],
+   "e": "La BII avait fondé Gridworks en 2019 ; l'AFC, banque panafricaine, devient actionnaire majoritaire conjoint.",
+   "d": 3
+  },
+  {
+   "q": "Qu'est-ce qu'un poste électrique ?",
+   "o": [
+    "Une installation qui transforme et répartit l'électricité entre lignes de tension différente",
+    "Un centre de facturation",
+    "Une centrale de secours",
+    "Un bureau de poste"
+   ],
+   "e": "Gridworks a bouclé le financement du poste d'Amari en Ouganda (50 M$).",
+   "d": 2
+  }
+ ],
+ "firstrand-liste-la-premiere-obligation-de-transition-d-afrique-20261208": [
+  {
+   "q": "Qu'a de particulier l'obligation de FirstRand cotée à la Bourse de Johannesbourg ?",
+   "o": [
+    "C'est la première obligation de transition d'Afrique",
+    "C'est la première obligation en cryptomonnaie",
+    "C'est la plus grosse émission de l'histoire",
+    "Elle est émise par l'État"
+   ],
+   "e": "Elle est la première cotation du segment « transition » de la JSE, structurée par Rand Merchant Bank.",
+   "d": 1
+  },
+  {
+   "q": "En quoi une obligation de transition diffère-t-elle d'une obligation verte ?",
+   "o": [
+    "Elle finance la décarbonation de secteurs très émetteurs comme mines ou pétrochimie, pas seulement des actifs déjà verts",
+    "Elle est garantie par l'État",
+    "Elle est réservée aux particuliers",
+    "Elle ne paie pas d'intérêts"
+   ],
+   "e": "C'est un marché récent aux critères discutés, car il inclut des actifs encore fossiles.",
+   "d": 2
+  },
+  {
+   "q": "Quel objectif climatique l'Afrique du Sud affiche-t-elle ?",
+   "o": [
+    "La neutralité carbone en 2050",
+    "Sortir du charbon en 2027",
+    "Interdire le pétrole en 2035",
+    "Doubler ses émissions"
+   ],
+   "e": "Ses actions d'atténuation 2026-2035 nécessiteraient environ 3 500 Md ZAR.",
+   "d": 2
+  }
+ ],
+ "atlas-capital-private-equity-maroc-atteint-un-premier-closing-20261208": [
+  {
+   "q": "Quelle est la cible du fonds marocain 114Fund I ?",
+   "o": [
+    "Les PME et entreprises moyennes marocaines, en croissance ou en transmission",
+    "Les grands groupes cotés",
+    "Les startups en amorçage",
+    "Les entreprises étrangères"
+   ],
+   "e": "Premier closing de 677 M MAD (66,6 M$) pour un objectif de 1,2 Md MAD ; closing final au T1 2028.",
+   "d": 1
+  },
+  {
+   "q": "Que veut dire « capital de transmission » ?",
+   "o": [
+    "Aider le propriétaire d'une entreprise familiale à passer le relais, souvent en vendant une partie de ses parts",
+    "Transférer des actions entre États",
+    "Lever des fonds pour une usine",
+    "Financer des licences"
+   ],
+   "e": "Le fonds rachète ou entre au capital d'entreprises dont le dirigeant veut partir.",
+   "d": 2
+  }
+ ],
+ "west-china-cement-finalise-le-rachat-d-afrisam-afrique-du-sud-20261204": [
+  {
+   "q": "Quelle entreprise chinoise rachète le sud-africain AfriSam ?",
+   "o": [
+    "West China Cement",
+    "China Railway",
+    "Sinopec",
+    "Huawei"
+   ],
+   "e": "Le groupe, basé à Xi'an et coté à Hong Kong, prend 100 % pour 2,5 Md ZAR, capital frais inclus.",
+   "d": 1
+  },
+  {
+   "q": "Quelle inquiétude les concurrents comme PPC expriment-ils ?",
+   "o": [
+    "Que WCC redirige vers l'Afrique du Sud du ciment produit au Mozambique",
+    "Que le ciment sud-africain soit exporté",
+    "Que WCC ferme les usines",
+    "Que les prix montent trop vite"
+   ],
+   "e": "Un nouvel acteur peut inonder le marché de ciment produit dans un pays voisin, ce qui pèse sur les prix locaux.",
+   "d": 3
+  },
+  {
+   "q": "Qu'est-ce que « capital frais » dans le prix de l'opération ?",
+   "o": [
+    "De l'argent apporté à l'entreprise pour financer son développement, et non payé aux vendeurs",
+    "Un dividende",
+    "Une subvention de l'État",
+    "Une dette"
+   ],
+   "e": "Le montant de 2,5 Md ZAR inclut un investissement de WCC dans AfriSam elle-même.",
+   "d": 3
+  }
+ ],
+ "nvidia-retarde-son-rapport-trimestriel-et-signale-des-faibless-20261204": [
+  {
+   "q": "Qu'a fait Nvidia le 4 décembre 2026 vis-à-vis de la SEC ?",
+   "o": [
+    "Elle a déposé un NT 10-Q pour retarder son rapport trimestriel",
+    "Elle a publié un bénéfice record",
+    "Elle a demandé son retrait de la Bourse",
+    "Elle a racheté la SEC"
+   ],
+   "e": "Un NT 10-Q informe le régulateur qu'une société cotée ne déposera pas son rapport à temps ; ici avec promesse de dépôt sous cinq jours.",
+   "d": 1
+  },
+  {
+   "q": "Quel signal inquiète les investisseurs dans cette annonce ?",
+   "o": [
+    "Des faiblesses importantes de contrôle interne de l'information financière",
+    "Une baisse des ventes de puces",
+    "Un départ de Jensen Huang",
+    "Une hausse des impôts"
+   ],
+   "e": "Le comité d'audit indique qu'on ne devait plus s'appuyer sur les évaluations antérieures du contrôle interne ni sur l'opinion de PwC.",
+   "d": 2
+  },
+  {
+   "q": "Quel a été l'effet immédiat sur l'action Nvidia ?",
+   "o": [
+    "Une baisse d'environ 8 %, soit près de 280 milliards de dollars de capitalisation",
+    "Une hausse de 8 %",
+    "Aucun effet",
+    "Une suspension de cotation"
+   ],
+   "e": "Un retard comptable relance les doutes sur la gouvernance, après l'enquête sur Jensen Huang et Megaspeed.",
+   "d": 2
+  }
+ ],
+ "atlas-capital-private-equity-leve-677-m-mad-pour-un-premier-20261204": [
+  {
+   "q": "Combien le fonds 114Fund I vise-t-il à lever au total ?",
+   "o": [
+    "1,2 milliard de dirhams",
+    "677 millions de dirhams",
+    "12 milliards de dirhams",
+    "120 millions de dirhams"
+   ],
+   "e": "677 M MAD ont déjà été réunis ; tickets de 80 à 240 M MAD par société.",
+   "d": 2
+  },
+  {
+   "q": "Quel défi le marché marocain du capital-investissement rencontre-t-il, selon le FMI cité ?",
+   "o": [
+    "La plupart des entreprises s'autofinancent",
+    "Elles n'existent pas",
+    "Elles sont toutes cotées",
+    "Elles sont publiques"
+   ],
+   "e": "Un fonds modeste cible le tissu de PME moins couvert ; le calendrier de collecte jusqu'en 2028 est long.",
+   "d": 3
+  }
+ ],
+ "vodafone-obtient-350-m-de-la-bei-pour-ses-reseaux-en-afrique-d-20261203": [
+  {
+   "q": "Que finance le paquet de 433 M€ de la BEI et de l'Union européenne pour Vodafone ?",
+   "o": [
+    "La modernisation des réseaux mobiles et fixes dans cinq pays africains",
+    "Des satellites",
+    "Un data center aux Émirats",
+    "Des téléphones subventionnés"
+   ],
+   "e": "Environ 5 500 sites mobiles (Égypte, Éthiopie, Afrique du Sud) et 463 000 foyers en fibre (Mozambique, Tanzanie).",
+   "d": 1
+  },
+  {
+   "q": "Qu'est-ce que Global Gateway ?",
+   "o": [
+    "La stratégie de l'Union européenne pour financer des infrastructures dans des pays partenaires",
+    "Un opérateur télécoms",
+    "Un fonds de l'ONU",
+    "Un accord de libre-échange"
+   ],
+   "e": "Le paquet est décrit comme le plus gros investissement télécoms soutenu par l'UE en Afrique.",
+   "d": 2
+  },
+  {
+   "q": "Quelle part du paquet est une subvention ?",
+   "o": [
+    "83 millions d'euros de la Commission européenne",
+    "350 millions d'euros",
+    "Aucune",
+    "Tout le paquet"
+   ],
+   "e": "Le reste est un prêt de 350 M€ de la BEI : un groupe privé finance sa croissance avec de l'argent public européen.",
+   "d": 3
+  }
+ ],
+ "thor-explorations-lance-la-mine-d-or-de-douta-senegal-cout-de-20261203": [
+  {
+   "q": "Quel est le coût du projet aurifère de Douta au Sénégal ?",
+   "o": [
+    "300 millions de dollars, contre 253 millions prévus avant",
+    "30 millions de dollars",
+    "3 milliards de dollars",
+    "253 millions de dollars, inchangé"
+   ],
+   "e": "Le coût a été relevé ; premier or visé au troisième trimestre 2028.",
+   "d": 2
+  },
+  {
+   "q": "Qui finance la construction par un financement différé de 179 M$ ?",
+   "o": [
+    "Norinco International, qui est aussi le constructeur",
+    "Africa Finance Corporation",
+    "La Banque mondiale",
+    "L'État sénégalais"
+   ],
+   "e": "Le constructeur finance et est payé plus tard : un financement différé.",
+   "d": 2
+  },
+  {
+   "q": "Quelle part de la mine l'État sénégalais détiendra-t-il ?",
+   "o": [
+    "17 %",
+    "5 %",
+    "40 %",
+    "51 %"
+   ],
+   "e": "10 % sans contrepartie, plus 7 % achetés pour 13 M$ ; Thor garde 83 %.",
+   "d": 2
+  }
+ ],
+ "rawbank-rdc-boucle-une-facilite-de-100-m-de-financement-du-com-20261203": [
+  {
+   "q": "Que signifie le doublement de la facilité de Rawbank, de 50 à 100 M$ ?",
+   "o": [
+    "La demande des prêteurs a largement dépassé l'objectif, avec plus de 400 M$ d'engagements",
+    "La banque a eu un besoin urgent",
+    "Le montant a été réduit ensuite",
+    "L'État a imposé un doublement"
+   ],
+   "e": "Près de 20 banques internationales ont manifesté leur intérêt malgré une note B3 de Moody's.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'une facilité syndiquée de financement du commerce ?",
+   "o": [
+    "Un prêt accordé par plusieurs banques, dirigé par un chef de file, pour financer les échanges",
+    "Une subvention",
+    "Un prêt immobilier",
+    "Une assurance"
+   ],
+   "e": "Rawbank est la première banque commerciale de la RDC, avec environ 8 Md$ d'actifs.",
+   "d": 2
+  },
+  {
+   "q": "Quelle est la durée initiale de cette facilité ?",
+   "o": [
+    "Un an, avec option de prolongation",
+    "Dix ans",
+    "Un mois",
+    "Trente ans"
+   ],
+   "e": "Le financement du commerce est par nature à court terme.",
+   "d": 3
+  }
+ ]
+}

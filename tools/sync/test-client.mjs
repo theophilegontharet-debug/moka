@@ -47,6 +47,11 @@ await t("B lit et retire un favori ; A le reçoit", async () => {
   B.st.lus["art-2"] = 20; B.st.saved["art-secret-1"] = [30, 0]; await sur(B, () => S.sync());
   await sur(A, () => S.sync()); assert.equal(A.st.lus["art-2"], 20); assert.deepEqual(A.st.saved["art-secret-1"], [30, 0]);
 });
+await t("fusion : la mémoire du quiz garde la réponse la plus récente de chaque question", async () => {
+  const f = U.fusion({ lus: {}, ecoutes: {}, montres: {}, saved: {}, quiz: { q1: [5, 2, 3, 1], q2: [9, 0, 1, 1] } }, { lus: {}, ecoutes: {}, montres: {}, saved: {}, quiz: { q1: [8, 3, 4, 1], q3: [2, 1, 1, 0] } });
+  assert.deepEqual(f.quiz, { q1: [8, 3, 4, 1], q2: [9, 0, 1, 1], q3: [2, 1, 1, 0] });
+  assert.deepEqual(U.fusion({ lus: { a: 1 } }, undefined).quiz, {});   // anciens appareils sans quiz
+});
 await t("écriture simultanée : conflit résolu par fusion, rien de perdu", async () => {
   A.st.ecoutes["art-A"] = 40; B.st.ecoutes["art-B"] = 41;
   // A est sur le point d'envoyer ; entre-temps B envoie : A reçoit un conflit (409), refusionne et réessaie

@@ -39,14 +39,16 @@
   }
 
   /* ---- fusion : union, la date la plus récente l'emporte (les « sauvegardés » gardent leurs retraits : [date, 1|0]) ---- */
-  const vide = () => ({ lus: {}, ecoutes: {}, montres: {}, saved: {} });
+  const vide = () => ({ lus: {}, ecoutes: {}, montres: {}, saved: {}, quiz: {} });
   function fusion(a, b) {
     const r = vide();
     for (const k of ["lus", "ecoutes", "montres"]) { for (const src of [a && a[k], b && b[k]]) for (const [id, t] of Object.entries(src || {})) if (!(r[k][id] >= t)) r[k][id] = +t || 0; }
     for (const src of [a && a.saved, b && b.saved]) for (const [id, v] of Object.entries(src || {})) { const t = +v[0] || 0; if (!r.saved[id] || t > r.saved[id][0] || (t === r.saved[id][0] && v[1] > r.saved[id][1])) r.saved[id] = [t, v[1] ? 1 : 0]; }
+    // mémoire du quiz : id de question → [date, boîte, nb de fois vue, nb d'erreurs] ; la réponse la plus récente l'emporte
+    for (const src of [a && a.quiz, b && b.quiz]) for (const [id, v] of Object.entries(src || {})) { if (!Array.isArray(v)) continue; const t = +v[0] || 0; if (!r.quiz[id] || t > r.quiz[id][0]) r.quiz[id] = [t, +v[1] || 0, +v[2] || 0, +v[3] || 0]; }
     return r;
   }
-  const canon = (s) => JSON.stringify([s.lus, s.ecoutes, s.montres, s.saved].map((o) => Object.keys(o).sort().map((k) => [k, o[k]])));
+  const canon = (s) => JSON.stringify([s.lus, s.ecoutes, s.montres, s.saved, s.quiz || {}].map((o) => Object.keys(o).sort().map((k) => [k, o[k]])));
 
   /* ---- client ---- */
   const LS = { cle: "moka.sync.cle", rev: "moka.sync.rev", nom: "moka.sync.nom", enreg: "moka.sync.enreg", dernier: "moka.sync.dernier" };

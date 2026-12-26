@@ -1,0 +1,37 @@
+{
+ "spe-capital-boucle-son-troisieme-fonds-de-private-equity-afric-20261201": [
+  {
+   "q": "Quel est le montant cible et le plafond de SPE PEF III ?",
+   "o": [
+    "Un objectif de 350 millions de dollars et un plafond de 400 millions",
+    "Un objectif de 35 millions et un plafond de 40 millions",
+    "Un objectif de 3,5 milliards",
+    "Aucun objectif fixé"
+   ],
+   "e": "Le premier closing était de 171,3 M$ ; la taille finale n'est pas communiquée, donc on ignore si l'objectif est atteint.",
+   "d": 2
+  },
+  {
+   "q": "Que veut dire « plafond de 400 M$ » pour un fonds ?",
+   "o": [
+    "Le montant maximal d'engagements que le fonds peut accepter, fixé dans ses documents",
+    "Le montant minimum d'un ticket",
+    "Le montant déjà investi",
+    "Les frais annuels"
+   ],
+   "e": "Il évite que le fonds dépasse la taille que son équipe peut gérer.",
+   "d": 2
+  },
+  {
+   "q": "Quelle stratégie SPE Capital poursuit-il pour la suite ?",
+   "o": [
+    "Cinq à six nouvelles sociétés sous 18 à 24 mois, pour plus de 400 M$ investis au total",
+    "Cesser d'investir",
+    "Passer au capital-risque d'amorçage",
+    "Vendre ses participations immédiatement"
+   ],
+   "e": "Sociétés déjà en portefeuille : Orchidia, Delta Specialties, Tamweely (Égypte), Groupe Tilila Santé (Maroc), OMOA (Côte d'Ivoire).",
+   "d": 3
+  }
+ ]
+}

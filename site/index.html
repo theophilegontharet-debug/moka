@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=a0c9ffaf4b" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=aceeee94b3" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -527,10 +527,10 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 <script src="sync.js"></script>
 <script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
-window.MOKA_STANDALONE = true;
+window.MOKA_STANDALONE = true; window.MOKA_V = "aceeee94b3";
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=a0c9ffaf4b").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=aceeee94b3").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -816,48 +816,67 @@ function viewLus(){
     h+=`</div><div class="q-actions"><a class="btn primary" href="#quiz">Me tester sur ces lectures</a></div>`; }
   $app.innerHTML=h+footer();
 }
-/* ---------- Quiz : questions tirées des articles déjà lus ---------- */
-const QUIZ_N=10;
+/* ---------- Quiz : banque de questions rédigées (data/quiz.json), uniquement sur les articles déjà lus ---------- */
+const QUIZ_N=8, QUIZ_PAS=[0,1,3,7,21,60];   // boîtes de mémorisation : intervalle (jours) avant de reposer une question réussie
 function qMel(t){ const r=t.slice(); for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]]; } return r; }
-function qSig(v){ return String(v).replace(/\d+([.,]\d+)?/g,"#"); }
-function qLundi(d){ const x=new Date(d+"T12:00:00"); const k=(x.getDay()+6)%7; x.setDate(x.getDate()-k); return x.toISOString().slice(0,10); }
-function qSemLabel(m){ const a=new Date(m+"T12:00:00"), b=new Date(a); b.setDate(b.getDate()+6); const f=(d,y)=>d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"}); return f(a)+" – "+f(b); }
-function quizBuild(){
-  const lus=S.articles.filter(a=>luDe(a.id)&&a.pdate), tous=S.articles.filter(a=>a.pdate); if(lus.length<3) return null;
-  const sorted=a=>a, out=[];
-  const opts=(bonne,faux,n=4)=>{ const f=[...new Set(faux.filter(x=>x&&x!==bonne))]; const m=qMel(f).slice(0,n-1); if(m.length<2) return null; return qMel([bonne,...m]); };
-  const gen={
-    chiffre(a){ const fs=(a.figures||[]).filter(f=>/\d/.test(f.v)&&f.v.length<=14&&f.l&&f.l.length<=60); if(!fs.length) return null; const f=fs[Math.floor(Math.random()*fs.length)];
-      const sig=qSig(f.v); const faux=[...fs.map(x=>x.v), ...tous.flatMap(x=>(x.figures||[]).map(y=>y.v)).filter(v=>qSig(v)===sig)];
-      const o=opts(f.v,faux); if(!o) return null; return {t:"Chiffre", q:`Dans « ${a.title} », quelle valeur est associée à « ${f.l} » ?`, o, b:f.v, e:f.n||"", a}; },
-    titre(a){ const faux=qMel(tous.filter(x=>x.id!==a.id&&x.category===a.category)).slice(0,6).map(x=>x.title); const o=opts(a.title,faux); if(!o||!a.dek) return null; return {t:"Titre", q:`Quel article correspond à ce résumé ? « ${a.dek} »`, o, b:a.title, e:"", a}; },
-    semaine(a){ const m=qLundi(a.pdate), b=qSemLabel(m); const d=[-14,-7,7,14].map(k=>{ const x=new Date(m+"T12:00:00"); x.setDate(x.getDate()+k); return x.toISOString().slice(0,10); }).filter(x=>x<=new Date().toISOString().slice(0,10)).map(qSemLabel); const o=opts(b,d); if(!o) return null; return {t:"Date", q:`Quelle semaine a été publié « ${a.title} » ?`, o, b, e:"", a}; },
-    rubrique(a){ const b=CAT[a.category]?.name; if(!b) return null; const o=opts(b,CATS.map(c=>c.name)); if(!o) return null; return {t:"Rubrique", q:`Dans quelle rubrique Moka classe-t-on « ${a.title} » ?`, o, b, e:"", a}; },
-    acteur(a){ const en=(a.entities||[]).filter(x=>x&&x.length<=28); if(!en.length) return null; const b=en[Math.floor(Math.random()*en.length)]; const autres=tous.filter(x=>x.id!==a.id).flatMap(x=>x.entities||[]).filter(x=>x&&x.length<=28&&!(a.entities||[]).includes(x)); const o=opts(b,qMel(autres).slice(0,8)); if(!o) return null; return {t:"Acteur", q:`Laquelle de ces entités est citée dans « ${a.title} » ?`, o, b, e:"", a}; }
-  };
-  const types=["chiffre","chiffre","acteur","titre","semaine","rubrique"]; const pool=qMel(lus); let i=0, essais=0;
-  while(out.length<QUIZ_N && essais<400){ essais++; const a=pool[i++%pool.length]; const t=types[Math.floor(Math.random()*types.length)];
-    if(out.some(q=>q.a.id===a.id && q.t.toLowerCase()===t) ) continue;
-    const q=gen[t](a); if(q && !out.some(z=>z.q===q.q)) out.push(q); }
-  return out.length>=3 ? out : null;
+const QP={ // progression par question : id → [date, boîte, nb de fois vue, nb d'erreurs] (locale, synchronisée entre appareils)
+  _m:null,
+  tout(){ if(!this._m){ try{ this._m=JSON.parse(localStorage.getItem("moka.quiz.p")||"{}"); }catch(e){ this._m={}; } } return this._m; },
+  sauver(){ try{ localStorage.setItem("moka.quiz.p",JSON.stringify(this._m||{})); }catch(e){} },
+  noter(id,ok){ const m=this.tout(), v=m[id]||[0,0,0,0]; m[id]=[Date.now(), ok?Math.min(v[1]+1,QUIZ_PAS.length-1):0, v[2]+1, v[3]+(ok?0:1)]; this.sauver(); try{ SYNCHRO.planifier(); }catch(e){} },
+  fusionner(d){ const m=this.tout(); let ch=false; for(const [id,v] of Object.entries(d||{})){ if(!m[id]||v[0]>m[id][0]){ m[id]=v; ch=true; } } if(ch) this.sauver(); }
+};
+async function quizCharger(){
+  if(S.qbank) return S.qbank;
+  try{ const r=await fetch("data/quiz.json"+(window.MOKA_V?"?v="+window.MOKA_V:"")); if(!r.ok) throw 0; S.qbank=await r.json(); }catch(e){ return null; }
+  return S.qbank;
 }
-function viewQuiz(){
+/* Choix des questions : nouvelles et ratées d'abord, puis celles dont l'intervalle est écoulé ; une question maîtrisée revient de plus en plus rarement.
+   Une seule question par article et au plus 3 par rubrique quand c'est possible ; l'aléa varie les sessions. */
+function quizBuild(bank){
+  const now=Date.now(), P=QP.tout(), lus=S.articles.filter(a=>luDe(a.id)&&bank[a.id]), cand=[];
+  for(const a of lus) for(const q of bank[a.id]){ const v=P[q.i]; let sc, etat;
+    if(!v){ sc=1.0; etat="nouvelle"; }
+    else if(v[1]===0){ if(now-v[0]<36e5) continue; sc=1.4; etat="ratee"; }
+    else { const iv=QUIZ_PAS[v[1]]*864e5, r=(now-v[0])/iv; if(r<1) continue; sc=0.5+Math.min(r,3)*0.1; etat="revision"; }
+    cand.push({q,a,sc:sc+Math.random()*0.45+(q.d===2?0.04:0),etat}); }
+  const choisir=(liste,n,out)=>{ const parCat={}, vus=new Set(out.map(x=>x.a.id));
+    for(const x of out) parCat[x.a.category]=(parCat[x.a.category]||0)+1;
+    for(const x of liste.sort((u,v)=>v.sc-u.sc)){ if(out.length>=n) break; if(vus.has(x.a.id)||(parCat[x.a.category]||0)>=3) continue; out.push(x); vus.add(x.a.id); parCat[x.a.category]=(parCat[x.a.category]||0)+1; }
+    for(const x of liste){ if(out.length>=n) break; if(vus.has(x.a.id)||out.includes(x)) continue; out.push(x); vus.add(x.a.id); } return out; };
+  let out=choisir(cand.slice(),QUIZ_N,[]);
+  if(out.length<QUIZ_N){ // plus assez de questions « dues » : on complète avec les moins maîtrisées, les plus anciennes d'abord
+    const deja=new Set(out.map(x=>x.q.i)), reste=[];
+    for(const a of lus) for(const q of bank[a.id]){ if(deja.has(q.i)) continue; const v=P[q.i]||[0,0,0,0]; reste.push({q,a,sc:5-v[1]-v[0]/1e14+Math.random()*0.3,etat:"revision"}); }
+    out=choisir(reste,QUIZ_N,out); if(out.length<QUIZ_N){ const un=new Set(out.map(x=>x.q.i)); for(const x of qMel(reste)){ if(out.length>=QUIZ_N) break; if(!un.has(x.q.i)&&!out.some(z=>z.a.id===x.a.id&&z.q.q===x.q.q)){ out.push(x); un.add(x.q.i); } } } }
+  if(out.length<3) return null;
+  return qMel(out).map(x=>{ const o=qMel(x.q.o); return {id:x.q.i, t:CAT[x.a.category]?.name||"Actualité", q:x.q.q, o, b:x.q.o[0], e:x.q.e, a:x.a, etat:x.etat}; });
+}
+function quizStats(bank){ const P=QP.tout(); let tot=0,ma=0,rev=0,nou=0; const now=Date.now();
+  for(const a of S.articles) if(luDe(a.id)&&bank[a.id]) for(const q of bank[a.id]){ tot++; const v=P[q.i]; if(!v) nou++; else if(v[1]>=3) ma++; else if(v[1]===0||now-v[0]>=QUIZ_PAS[v[1]]*864e5) rev++; }
+  return {tot,ma,rev,nou}; }
+async function viewQuiz(){
   setNav("quiz"); if(!S.loaded) return;
   const nbLus=S.articles.filter(a=>luDe(a.id)).length;
   const Q=S.quiz;
-  const entete=`<section class="hello"><div class="d">Se tester</div><h1>Quiz actualité</h1><p>Des questions tirées uniquement des articles que vous avez déjà lus.</p></section>`;
+  const entete=`<section class="hello"><div class="d">Se tester</div><h1>Quiz actualité</h1><p>Quelques questions de culture économique et financière, tirées uniquement des articles que vous avez déjà lus.</p></section>`;
   if(!Q){
     if(nbLus<3){ $app.innerHTML=entete+`<div class="empty"><h2>Lisez d'abord quelques articles</h2>Il faut au moins 3 articles lus pour lancer un quiz (vous en avez ${nbLus}). Chaque article ouvert compte automatiquement.<div class="q-actions"><a class="btn primary" href="#">Aller aux actualités</a></div></div>`+footer(); return; }
-    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><h2>${Math.min(QUIZ_N,Math.max(3,nbLus*2))} questions environ sur vos ${nbLus} articles lus</h2><p style="color:var(--muted);margin:0 0 var(--s4)">Chiffres, entreprises, rubriques, dates : choisissez la bonne réponse, la correction s'affiche tout de suite.</p><div class="q-actions" style="margin-top:0"><button class="btn primary" id="qGo" type="button">Commencer</button><a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
-    $app.querySelector("#qGo").onclick=()=>{ const qs=quizBuild(); if(!qs){ $app.querySelector(".q-card").insertAdjacentHTML("beforeend",`<p class="q-fb">Pas assez de matière pour créer des questions fiables. Lisez quelques articles de plus.</p>`); return; } S.quiz={qs,i:0,score:0,rep:[],choisi:null}; viewQuiz(); };
+    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><p style="color:var(--muted);margin:0">Chargement des questions…</p></div></div>`+footer();
+    const bank=await quizCharger(); if(location.hash!=="#quiz"||S.quiz) return;
+    if(!bank){ $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><p class="q-fb">Les questions ne sont pas disponibles pour le moment (connexion ?). Réessayez dans un instant.</p></div></div>`+footer(); return; }
+    const st=quizStats(bank), n=Math.min(QUIZ_N,st.tot);
+    const detail=[st.rev?`${st.rev} à revoir`:"",st.nou?`${st.nou} nouvelle${st.nou>1?"s":""}`:"",st.ma?`${st.ma} bien retenue${st.ma>1?"s":""}`:""].filter(Boolean).join(" · ");
+    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><h2>${n>=3?n+" questions, choisies pour vous":"Pas encore assez de questions"}</h2><p style="color:var(--muted);margin:0 0 var(--s4)">${n>=3?"Montants, acteurs, stratégies, mécanismes : on repose en priorité ce que vous avez manqué, et on espace ce que vous maîtrisez.":"Les articles lus n'ont pas encore de questions. Lisez-en quelques autres."}${detail?`<br><small>${detail} sur ${st.tot} questions disponibles.</small>`:""}</p><div class="q-actions" style="margin-top:0">${n>=3?`<button class="btn primary" id="qGo" type="button">Commencer</button>`:""}<a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
+    const go=$app.querySelector("#qGo"); if(go) go.onclick=()=>{ const qs=quizBuild(bank); if(!qs){ $app.querySelector(".q-card").insertAdjacentHTML("beforeend",`<p class="q-fb">Pas assez de questions pour le moment. Lisez quelques articles de plus.</p>`); return; } S.quiz={qs,i:0,score:0,rep:[],choisi:null}; viewQuiz(); };
     return; }
   if(Q.i>=Q.qs.length){
     const rate=Q.qs.map((q,k)=>({q,ok:Q.rep[k]===q.b})), n=rate.filter(r=>r.ok).length, rates=rate.filter(r=>!r.ok);
-    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><div class="q-score">${n}<small style="font-size:24px;color:var(--muted)"> / ${Q.qs.length}</small></div><h2>${n===Q.qs.length?"Sans faute":n>=Q.qs.length*0.7?"Bien suivi":n>=Q.qs.length*0.4?"Pas mal, à consolider":"À relire"}</h2>${rates.length?`<p style="color:var(--muted);margin:0">À revoir :</p><ul class="q-miss">${rates.map(r=>`<li><a href="#a-${esc(r.q.a.id)}">${esc(r.q.a.title)}</a> — réponse : ${esc(r.q.b)}</li>`).join("")}</ul>`:""}<div class="q-actions"><button class="btn primary" id="qAgain" type="button">Rejouer</button><a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
+    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><div class="q-score">${n}<small style="font-size:24px;color:var(--muted)"> / ${Q.qs.length}</small></div><h2>${n===Q.qs.length?"Sans faute":n>=Q.qs.length*0.7?"Bien suivi":n>=Q.qs.length*0.4?"Pas mal, à consolider":"À relire"}</h2>${rates.length?`<p style="color:var(--muted);margin:0">À retenir — ces questions reviendront :</p><ul class="q-miss">${rates.map(r=>`<li><b>${esc(r.q.b)}</b> · ${esc(r.q.q)} <a class="linkbtn" href="#a-${esc(r.q.a.id)}">Relire</a></li>`).join("")}</ul>`:""}<div class="q-actions"><button class="btn primary" id="qAgain" type="button">Une autre série</button><a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
     $app.querySelector("#qAgain").onclick=()=>{ S.quiz=null; viewQuiz(); }; return; }
   const q=Q.qs[Q.i], rep=Q.choisi;
   $app.innerHTML=entete+`<div class="quiz"><div class="q-top"><span>Question ${Q.i+1} / ${Q.qs.length}</span><span class="q-bar"><i style="width:${Math.round(Q.i/Q.qs.length*100)}%"></i></span><span>${esc(q.t)}</span></div><div class="q-card"><h2>${esc(q.q)}</h2><div class="q-opts" role="group" aria-label="Réponses">${q.o.map((o,k)=>`<button type="button" class="q-opt${rep!=null?(o===q.b?" ok":o===rep?" ko":""):""}" data-k="${k}" ${rep!=null?"disabled":""}>${esc(o)}</button>`).join("")}</div>${rep!=null?`<div class="q-fb" role="status"><b>${rep===q.b?"Bonne réponse.":"Raté — c’était : "+esc(q.b)}</b>${q.e?esc(q.e)+" · ":""}<a class="linkbtn" href="#a-${esc(q.a.id)}">Relire l'article</a></div><div class="q-actions"><button class="btn primary" id="qNext" type="button">${Q.i+1<Q.qs.length?"Question suivante":"Voir mon score"}</button></div>`:""}</div></div>`+footer();
-  $app.querySelectorAll(".q-opt").forEach(b=>b.onclick=()=>{ if(Q.choisi!=null) return; Q.choisi=q.o[+b.dataset.k]; Q.rep[Q.i]=Q.choisi; viewQuiz(); const n=$app.querySelector("#qNext"); if(n) n.focus(); });
+  $app.querySelectorAll(".q-opt").forEach(b=>b.onclick=()=>{ if(Q.choisi!=null) return; Q.choisi=q.o[+b.dataset.k]; Q.rep[Q.i]=Q.choisi; QP.noter(q.id,Q.choisi===q.b); viewQuiz(); const n=$app.querySelector("#qNext"); if(n) n.focus(); });
   const nx=$app.querySelector("#qNext"); if(nx) nx.onclick=()=>{ Q.i++; Q.choisi=null; viewQuiz(); window.scrollTo(0,0); };
 }
 function viewSaved(){
@@ -1132,13 +1151,14 @@ const SYNCHRO = {
     try{ const r=await fetch("/api/sync",{cache:"no-store"}); const j=await r.json(); this.info=(r.ok && j.moka==="sync")?{dispo:true,stockage:!!j.stockage}:{dispo:false}; }catch(e){ this.info={dispo:false}; }
     return this.info; },
   async lireLocal(){
-    const o={lus:{},ecoutes:{},montres:{},saved:{}};
+    const o={lus:{},ecoutes:{},montres:{},saved:{},quiz:{}};
     for(const st of ["lus","ecoutes","montres"]){ try{ const d=await RAPPELS.db(); await new Promise((ok,ko)=>{ const q=d.transaction(st).objectStore(st).openCursor(); q.onsuccess=()=>{ const c=q.result; if(c){ o[st][c.key]=+c.value||0; c.continue(); } else ok(); }; q.onerror=()=>ko(q.error); }); }catch(e){} }
     let m={}; try{ m=JSON.parse(localStorage.getItem("moka.saved.t")||"{}"); }catch(e){}
     for(const id of S.saved) o.saved[id]=(m[id]&&m[id][1]===1)?[+m[id][0]||1,1]:[m[id]?Date.now():1,1];
     for(const [id,v] of Object.entries(m)) if(!S.saved.has(id) && v[1]===0) o.saved[id]=[+v[0]||1,0];
-    return o; },
+    o.quiz=Object.assign({},QP.tout()); return o; },
   async ecrireLocal(e){
+    QP.fusionner(e.quiz);
     try{ const d=await RAPPELS.db(); for(const st of ["lus","ecoutes","montres"]){ const ids=Object.keys(e[st]||{}); if(!ids.length) continue;
       await new Promise((ok,ko)=>{ const t=d.transaction(st,"readwrite"), os=t.objectStore(st); for(const id of ids) os.put(e[st][id],id); t.oncomplete=ok; t.onerror=()=>ko(t.error); }); } }catch(err){}
     const avant=[...S.saved].sort().join("|"); let luNouveau=false;

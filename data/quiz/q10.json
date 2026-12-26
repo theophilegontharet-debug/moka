@@ -1,0 +1,507 @@
+{
+ "midterms-ia": [
+  {
+   "q": "Quel résultat les élections de mi-mandat américaines ont-elles produit ?",
+   "o": [
+    "Les démocrates ont repris la Chambre et le Sénat",
+    "Les républicains ont gardé les deux chambres",
+    "Un partage des deux chambres",
+    "Un report du vote"
+   ],
+   "e": "Un siège de sénateur a basculé au Texas, une première depuis 1988.",
+   "d": 1
+  },
+  {
+   "q": "Quels deux effets concrets un investisseur doit-il surveiller après ce scrutin ?",
+   "o": [
+    "Le soutien local aux startups de défense et le rythme de construction des data centers",
+    "Le prix du café et du cacao",
+    "Les taux d'intérêt européens",
+    "Le cours de l'or"
+   ],
+   "e": "Le Texas abrite plusieurs usines de startups de défense ; l'opposition aux data centers menace une bonne partie des valorisations de l'IA.",
+   "d": 2
+  }
+ ],
+ "les-plus-gros-depensiers-d-ia-ont-cale-au-troisieme-trimestr-20261105": [
+  {
+   "q": "Que montre la stagnation du 1 % d'entreprises qui dépensent le plus en IA au troisième trimestre ?",
+   "o": [
+    "Si les plus gros clients freinent, les revenus des éditeurs de modèles d'IA peuvent en pâtir",
+    "Que l'IA est abandonnée",
+    "Que les prix ont baissé",
+    "Que les petites entreprises dépensent moins"
+   ],
+   "e": "La croissance en dollars d'Anthropic a aussi calé, alors que l'adoption continue de progresser chez les autres entreprises.",
+   "d": 2
+  }
+ ],
+ "les-mesures-locales-contre-les-data-centers-gagnent-presque--20261105": [
+  {
+   "q": "Que gagnent presque partout les mesures locales votées aux États-Unis sur les data centers ?",
+   "o": [
+    "Elles s'opposent aux data centers et l'emportent presque toutes, sauf au Dakota du Nord",
+    "Elles les subventionnent",
+    "Elles imposent leur localisation",
+    "Elles échouent presque toutes"
+   ],
+   "e": "L'auteur y voit une contrainte politique : l'IA pourrait rester rare plus longtemps que prévu.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi l'électricité et l'opposition locale pèsent-elles sur les valorisations des acteurs de l'IA ?",
+   "o": [
+    "Elles freinent les capacités de calcul dont dépend leur croissance",
+    "Elles augmentent leurs revenus",
+    "Elles baissent les taux",
+    "Elles augmentent la demande de puces"
+   ],
+   "e": "La capacité américaine pour l'IA passerait de 38 GW à un plafond de 81 GW en 2027.",
+   "d": 3
+  }
+ ],
+ "les-gros-cheques-de-l-ia-se-font-plus-rares-openai-n-a-leve--20261105": [
+  {
+   "q": "De combien les levées mondiales de capital-risque dans l'IA ont-elles reculé au troisième trimestre, selon PitchBook ?",
+   "o": [
+    "De 43,4 %, à 94,3 milliards de dollars",
+    "De 4 %",
+    "De 90 %",
+    "Elles ont augmenté de 43 %"
+   ],
+   "e": "Le premier trimestre avait marqué un pic à 248 Md$ ; 2026 reste malgré tout une année record.",
+   "d": 1
+  },
+  {
+   "q": "Combien OpenAI aurait-elle levé, sur quel objectif ?",
+   "o": [
+    "11 milliards de dollars sur 30 visés",
+    "30 milliards sur 100",
+    "1 milliard sur 10",
+    "100 milliards sur 100"
+   ],
+   "e": "Avec une valorisation plus faible, d'après le Wall Street Journal.",
+   "d": 2
+  },
+  {
+   "q": "Quelles entreprises ont le plus souffert du recul des levées IA ?",
+   "o": [
+    "Les grands laboratoires de modèles, dont le financement est passé de 201,8 à 27,6 milliards de dollars",
+    "Les startups d'IA appliquée",
+    "Les fabricants de puces",
+    "Les opérateurs télécoms"
+   ],
+   "e": "Quand les plus gros chèques deviennent difficiles à lever, c'est tout le financement de l'IA qui peut changer de ton.",
+   "d": 3
+  }
+ ],
+ "exits-afrique-octobre": [
+  {
+   "q": "Quelle fintech égyptienne est entrée en Bourse en octobre 2026 ?",
+   "o": [
+    "MNT-Halan, à l'Egyptian Exchange",
+    "Fawry",
+    "Paymob",
+    "Valu"
+   ],
+   "e": "Capitalisation d'environ 1,4 Md$ ; l'offre a été sursouscrite.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi les sorties (exits) comptent-elles pour l'écosystème africain ?",
+   "o": [
+    "Elles permettent aux investisseurs de récupérer leur mise et de réinvestir",
+    "Elles créent des emplois",
+    "Elles baissent les prix",
+    "Elles remplacent les levées"
+   ],
+   "e": "Les sorties sont le maillon faible : 38 recensées depuis janvier, contre 42 sur la même période en 2025.",
+   "d": 2
+  },
+  {
+   "q": "Que montre l'arrêt de la cotation d'OPay à New York ?",
+   "o": [
+    "La fenêtre américaine reste fragile, l'opération ayant été stoppée à la dernière minute",
+    "Que les IPO africaines sont toutes réussies",
+    "Qu'OPay a été rachetée",
+    "Que New York est fermée aux fintechs"
+   ],
+   "e": "The Big Deal parle d'une histoire « en développement », sans donner les raisons.",
+   "d": 3
+  }
+ ],
+ "apple-reduit-le-budget-ia-de-ses-employes-20261105": [
+  {
+   "q": "Que fait Apple vis-à-vis de l'usage de l'IA par ses employés ?",
+   "o": [
+    "Elle abaisse discrètement leur plafond de dépenses quotidiennes en modèles d'IA",
+    "Elle l'augmente",
+    "Elle l'interdit",
+    "Elle le rend gratuit"
+   ],
+   "e": "Certains ingénieurs passent de 300 à 200 dollars par jour ; de nouvelles baisses sont à l'étude.",
+   "d": 1
+  },
+  {
+   "q": "Que révèle cette décision ?",
+   "o": [
+    "Même chez un géant, l'usage de l'IA en entreprise se heurte à une logique de coûts",
+    "Un abandon de l'IA",
+    "Un retard technique",
+    "Une pénurie de modèles"
+   ],
+   "e": "Selon des employés, peu de salariés utilisaient leur plafond complet.",
+   "d": 2
+  }
+ ],
+ "airbnb-muscle-un-petit-modele-d-ia-pour-egaler-les-geants-10-20261105": [
+  {
+   "q": "Comment Airbnb a-t-elle détecté les violations de sa politique de prix à moindre coût ?",
+   "o": [
+    "En affinant un petit modèle d'IA de 2 milliards de paramètres effectifs plutôt qu'en appelant un grand modèle",
+    "En embauchant des modérateurs",
+    "En supprimant la politique",
+    "En utilisant un moteur de règles"
+   ],
+   "e": "Le score F1 est passé de 0,563 à 0,902, au niveau des meilleures API de pointe, avec une latence de 35 ms contre environ 900 ms.",
+   "d": 2
+  },
+  {
+   "q": "Quelle leçon économique en tire-t-on ?",
+   "o": [
+    "Pour une tâche précise et répétitive, un petit modèle bien entraîné peut remplacer un grand modèle payé à l'usage, pour une fraction du prix",
+    "Les grands modèles sont toujours moins chers",
+    "L'IA n'est pas rentable",
+    "Il faut supprimer les petits modèles"
+   ],
+   "e": "À plusieurs milliers de requêtes par minute, les modèles de pointe coûtent deux ordres de grandeur de plus.",
+   "d": 3
+  }
+ ],
+ "afrique-octobre-2026": [
+  {
+   "q": "Quels pays ont décroché les deux plus gros tours de startups africaines en octobre ?",
+   "o": [
+    "Le Maroc et la Tanzanie, avec 40 M$ chacun",
+    "Le Nigeria et le Kenya",
+    "L'Égypte et l'Afrique du Sud",
+    "Le Ghana et le Rwanda"
+   ],
+   "e": "ABA Life (santé, Maroc) et East Africa Foods (agritech, Tanzanie).",
+   "d": 1
+  },
+  {
+   "q": "Comment ont évolué les financements des startups africaines en octobre ?",
+   "o": [
+    "Ils ont reculé à 183 M$, 24 % de moins qu'en septembre et 58 % sous octobre 2025",
+    "Ils ont doublé",
+    "Ils sont restés stables",
+    "Ils ont atteint un record"
+   ],
+   "e": "Octobre 2025 avait été dopé par Spiro (100 M$) et Moniepoint (90 M$).",
+   "d": 1
+  },
+  {
+   "q": "Qui sont les « Big Four » du financement des startups africaines ?",
+   "o": [
+    "Le Nigeria, le Kenya, l'Égypte et l'Afrique du Sud",
+    "Le Maroc, la Tunisie, l'Algérie et la Libye",
+    "Le Ghana, le Sénégal, la Côte d'Ivoire et le Cameroun",
+    "L'Éthiopie, l'Ouganda, la Tanzanie et le Rwanda"
+   ],
+   "e": "Ils concentrent historiquement l'essentiel des montants : 46 % seulement en octobre, un plus bas depuis novembre 2022.",
+   "d": 2
+  },
+  {
+   "q": "Quel type d'opérations complète les deux gros tours du mois ?",
+   "o": [
+    "Des opérations de dette, comme une obligation de 17 M$ pour ValU en Égypte",
+    "Des introductions en Bourse",
+    "Des rachats de licornes",
+    "Des subventions publiques"
+   ],
+   "e": "Aussi 13 M$ pour Afreenergy Solar au Sénégal.",
+   "d": 3
+  }
+ ],
+ "afrique-bilan-2026": [
+  {
+   "q": "Que montrent les chiffres cumulés de la tech africaine sur dix mois de 2026 ?",
+   "o": [
+    "Environ 2,4 milliards de dollars levés, 12 % de moins qu'en 2025, la baisse venant entièrement de la dette",
+    "Un record historique",
+    "Un effondrement de l'equity",
+    "Une hausse de la dette"
+   ],
+   "e": "L'equity progresse de 5 % à 1,6 Md$, la dette chute d'un tiers à 740 M$.",
+   "d": 1
+  },
+  {
+   "q": "Quelle différence y a-t-il entre equity et dette pour une startup ?",
+   "o": [
+    "L'equity fait entrer des investisseurs au capital, la dette doit être remboursée et finance souvent des actifs concrets",
+    "Aucune",
+    "La dette est offerte",
+    "L'equity doit être remboursée"
+   ],
+   "e": "La dette finance souvent des flottes de véhicules ou des installations d'énergie.",
+   "d": 1
+  },
+  {
+   "q": "Quel signal d'alerte l'article met-il en avant ?",
+   "o": [
+    "Le nombre de startups financées s'effondre (343 contre 438), plus bas niveau depuis 2021",
+    "Une hausse des licornes",
+    "Une chute des valorisations",
+    "Une hausse des impôts"
+   ],
+   "e": "Un marché qui se concentre : plus d'argent sur moins de dossiers, et un pipeline futur plus mince.",
+   "d": 2
+  }
+ ],
+ "openai-rachete-pierre-computer-pour-integrer-un-stockage-git-a-codex-20261104": [
+  {
+   "q": "Que rachète OpenAI avec Pierre Computer ?",
+   "o": [
+    "Une startup dont le service Code Storage stocke du code et son historique avec Git, déjà utilisé dans Codex",
+    "Un réseau social",
+    "Un fabricant de puces",
+    "Un fournisseur de cloud"
+   ],
+   "e": "Le prix n'est pas public ; la finalisation reste soumise aux conditions habituelles.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi la gestion des versions devient-elle stratégique avec les agents de codage ?",
+   "o": [
+    "Quand des agents d'IA écrivent du code en parallèle, suivre et fusionner les versions devient un enjeu en soi",
+    "Parce que Git devient payant",
+    "Parce que le code disparaît",
+    "Parce que les agents refusent de coder"
+   ],
+   "e": "OpenAI cherche à maîtriser cette couche plutôt que de dépendre d'autres, ce qui pose la question d'une concurrence avec GitHub.",
+   "d": 3
+  }
+ ],
+ "raffinerie-dangote-introduction-en-bourse-cloturee-et-production-record-20261103": [
+  {
+   "q": "Quelle est la taille de l'introduction en Bourse de la raffinerie Dangote ?",
+   "o": [
+    "Environ 1,6 milliard de dollars",
+    "Environ 160 millions de dollars",
+    "Environ 16 milliards de dollars",
+    "Environ 6 milliards de dollars"
+   ],
+   "e": "4,1 milliards d'actions à 525 nairas ; des sources de Reuters évoquent environ 4,8 Md$ de demandes, non confirmées par la société.",
+   "d": 1
+  },
+  {
+   "q": "Qu'a atteint la raffinerie Dangote en octobre côté approvisionnement ?",
+   "o": [
+    "Un record de 735 000 barils de brut par jour, pour une capacité nominale de 650 000",
+    "Un arrêt de production",
+    "Une baisse de 50 %",
+    "Une exportation exclusive"
+   ],
+   "e": "Elle affiche aussi un bénéfice net non audité de 4,73 Md$ sur neuf mois.",
+   "d": 2
+  },
+  {
+   "q": "Pourquoi cette introduction est-elle importante ?",
+   "o": [
+    "C'est présenté comme la plus grosse introduction en Bourse d'Afrique et donne un prix de marché à un actif industriel clé du Nigeria",
+    "C'est la première introduction du Nigeria",
+    "Elle est réservée à l'État",
+    "Elle n'a aucune demande"
+   ],
+   "e": "Des ordres seraient venus de 120 pays, dont les 54 pays africains.",
+   "d": 2
+  }
+ ],
+ "marvell-rachete-lumentum-pour-115-milliards-de-dollars-20261102": [
+  {
+   "q": "À combien s'élève le montant de l'acquisition de Lumentum par Marvell ?",
+   "o": [
+    "115 milliards de dollars, tout en actions",
+    "11,5 milliards de dollars en numéraire",
+    "1,15 milliard de dollars",
+    "350 milliards de dollars"
+   ],
+   "e": "C'est présenté comme la plus grosse opération de 2026 ; les actionnaires de Marvell détiendront environ 67 % du groupe.",
+   "d": 1
+  },
+  {
+   "q": "Quelle est l'activité principale de Lumentum ?",
+   "o": [
+    "Les lasers, émetteurs-récepteurs et commutateurs optiques",
+    "Les puces de calcul",
+    "Les logiciels cloud",
+    "Les écrans"
+   ],
+   "e": "Marvell apporte les puces de traitement et de commutation.",
+   "d": 1
+  },
+  {
+   "q": "Dans quel secteur Marvell exerce-t-il principalement ?",
+   "o": [
+    "Les puces pour centres de données",
+    "L'automobile",
+    "La téléphonie grand public",
+    "L'énergie"
+   ],
+   "e": "L'opération associe puces et optique pour les centres de données d'IA.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi les technologies optiques deviennent-elles stratégiques pour l'infrastructure d'IA ?",
+   "o": [
+    "Le cuivre atteint ses limites de distance et d'énergie à très haut débit, alors que la lumière transporte plus de données plus loin",
+    "Parce que le cuivre est interdit",
+    "Parce que l'optique est moins chère à fabriquer",
+    "Parce que l'IA n'a pas besoin de réseau"
+   ],
+   "e": "Posséder lasers et puces au même endroit peut redistribuer les cartes entre Marvell, Broadcom et Nvidia.",
+   "d": 2
+  }
+ ],
+ "bii-prete-7-millions-de-dollars-a-okra-solar-pour-ses-reseaux-solaires-au-nigeria-20261028": [
+  {
+   "q": "Que finance le prêt de 7 M$ de BII à Okra Solar ?",
+   "o": [
+    "L'achat anticipé de matériel pour raccorder des villages nigérians via des réseaux solaires maillés",
+    "Des centrales à gaz",
+    "Un parc éolien",
+    "Des forages pétroliers"
+   ],
+   "e": "Environ 150 000 connexions, jusqu'à 750 000 personnes ; le matériel arriverait en moins d'un tiers du temps.",
+   "d": 2
+  },
+  {
+   "q": "Qu'est-ce qu'un réseau solaire maillé (mesh-grid) ?",
+   "o": [
+    "Des foyers voisins, chacun avec panneaux, batterie et boîtier communicant, partagent l'électricité entre eux",
+    "Une grande centrale de village",
+    "Un câble sous-marin",
+    "Un compteur prépayé"
+   ],
+   "e": "C'est une alternative à une grosse centrale locale.",
+   "d": 2
+  },
+  {
+   "q": "Quel frein le financement de stock cherche-t-il à lever ?",
+   "o": [
+    "Le temps et l'argent nécessaires pour faire venir le matériel, plus que la demande",
+    "Le manque de clients",
+    "La réglementation",
+    "Les prix de l'électricité"
+   ],
+   "e": "Financer le stock peut accélérer des projets déjà prêts.",
+   "d": 3
+  }
+ ],
+ "dpi-venture-capital-cloture-le-fonds-nclude-a-plus-de-112-m-20261027": [
+  {
+   "q": "Quelle est la taille finale du fonds Nclude après clôture ?",
+   "o": [
+    "Plus de 112 millions de dollars",
+    "Plus de 11,2 millions de dollars",
+    "Plus de 1,12 milliard de dollars",
+    "Environ 30 millions de dollars"
+   ],
+   "e": "Environ 7 M$ de plus que les 105 M$ déjà réunis, selon EnterpriseAM : l'apport de capitaux nouveaux est modeste.",
+   "d": 1
+  },
+  {
+   "q": "Qui est DPI ?",
+   "o": [
+    "Un gérant de private equity londonien centré sur l'Afrique, dont DPI Venture Capital est la plateforme de capital-risque lancée en 2025",
+    "Une banque de développement",
+    "Un fonds souverain",
+    "Une agence de notation"
+   ],
+   "e": "DPI a repris le conseil du fonds en 2025 lors d'une restructuration.",
+   "d": 2
+  },
+  {
+   "q": "Que cible Nclude ?",
+   "o": [
+    "Les startups technologiques en Afrique et au Moyen-Orient : fintech, IA et inclusion financière",
+    "L'immobilier",
+    "Les matières premières",
+    "Les mines"
+   ],
+   "e": "Selon TechCabal, 93 % du capital provient d'Afrique.",
+   "d": 2
+  }
+ ],
+ "tanmiya-capital-boucle-son-deuxieme-fonds-a-130-m-avec-37-5-20261026": [
+  {
+   "q": "Quelle est la taille finale du fonds Tanmiya Capital Fund II ?",
+   "o": [
+    "130 millions de dollars, au-dessus de l'objectif de 120 M$",
+    "13 millions de dollars",
+    "1,3 milliard de dollars",
+    "120 millions de dollars exactement"
+   ],
+   "e": "La BEI y engage 37,5 M$ ; l'IFC, la BERD, l'EAEF et MSMEDA y participent aussi.",
+   "d": 1
+  },
+  {
+   "q": "Quelles entreprises le fonds cible-t-il ?",
+   "o": [
+    "Des PME égyptiennes établies dans la santé, la formation, la fintech, les biens de consommation, la logistique et les transports",
+    "Des startups d'amorçage",
+    "De grands groupes cotés",
+    "Des mines"
+   ],
+   "e": "Les 130 M$ sont des engagements, non du capital déjà investi.",
+   "d": 2
+  },
+  {
+   "q": "Que fait EIB Global ?",
+   "o": [
+    "C'est la branche de la BEI pour les investissements hors Union européenne, souvent via des fonds locaux",
+    "Une agence de notation",
+    "Une bourse",
+    "Un fonds de pension"
+   ],
+   "e": "Sa présence et celle de l'IFC soutiennent la crédibilité du fonds dans un contexte de collecte difficile.",
+   "d": 2
+  }
+ ],
+ "airtel-money-premiers-resultats-apres-londres-et-action-sous-le-prix-d-introduction-20261026": [
+  {
+   "q": "Quels résultats Airtel Money a-t-elle publiés pour ses six premiers mois après l'introduction ?",
+   "o": [
+    "830 M$ de revenus (+25 %) et 228 M$ de bénéfice après impôt",
+    "Une perte de 100 M$",
+    "30 M$ de revenus",
+    "5 Md$ de revenus"
+   ],
+   "e": "Elle compte 56,7 millions de clients dans 13 pays et annonce un dividende intermédiaire.",
+   "d": 1
+  },
+  {
+   "q": "Pourquoi l'action cotait-elle sous le prix d'introduction malgré de bons résultats ?",
+   "o": [
+    "Le marché n'a pas encore validé la valorisation : le titre cotait 8,7 % sous le prix d'offre",
+    "Parce que les résultats étaient mauvais",
+    "Parce que l'entreprise a été suspendue",
+    "Parce que le dividende a été supprimé"
+   ],
+   "e": "Prix d'offre 1,96 £, cours 1,79 £ le 23 octobre.",
+   "d": 2
+  },
+  {
+   "q": "Qui a encaissé le produit de l'offre ?",
+   "o": [
+    "Les actionnaires vendeurs, Airtel Africa n'ayant vendu aucune action",
+    "Airtel Money pour investir",
+    "Le régulateur",
+    "Les clients"
+   ],
+   "e": "270 millions d'actions existantes, soit 10 % du capital ; Airtel Africa garde 77,85 %.",
+   "d": 2
+  }
+ ]
+}
