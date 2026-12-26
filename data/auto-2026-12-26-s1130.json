@@ -1,0 +1,1797 @@
+[
+ {
+  "id": "afreximbank-signe-1-45-md-de-dette-pour-la-premiere-grande-usi-20261130",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 70,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-30",
+  "event_date": "2026-11-30",
+  "event_label": "30 novembre 2026",
+  "title": "Afreximbank signe 1,45 Md$ de dette pour la première grande usine d'urée d'Angola",
+  "dek": "L'usine de Soyo produira 1,4 Mt d'urée par an à partir de gaz angolais ; le financement total atteint 2,6 Md$ avec les fonds propres.",
+  "brief": "Afreximbank a signé un accord de 1,45 Md$ avec AMUFERT, filiale du groupe OPAIA, pour la première usine d'engrais de grande taille d'Angola.",
+  "body": [
+   {
+    "h": null,
+    "p": "Afreximbank a signé un accord de financement par la dette de 1,45 milliard de dollars avec AMUFERT pour la première usine d'engrais de grande échelle d'Angola, à Soyo. L'usine doit produire 1,4 million de tonnes d'urée granulée par an, à partir de gaz angolais fourni par Sonagás sous contrat de 35 ans."
+   },
+   {
+    "h": null,
+    "p": "L'engagement brut de souscription d'Afreximbank est de 1,3 Md$ ; avec 1,19 Md$ déjà investis en fonds propres, le financement total s'élève à 2,6 Md$. La maison mère OPAIA avait signé en novembre 2024 un contrat d'ingénierie et construction de 1,4 Md$. Le projet doit créer plus de 4 700 emplois (3 000 en construction, 1 700 en exploitation). La construction prendrait 48 mois, avec une fin autour de 2030, alors que des descriptions antérieures annonçaient un début en 2027."
+   }
+  ],
+  "figures": [
+   {
+    "v": "1,45 Md$",
+    "l": "dette signée",
+    "n": "engagement brut Afreximbank 1,3 Md$"
+   },
+   {
+    "v": "1,4 Mt/an",
+    "l": "urée granulée visée",
+    "n": "gaz angolais, contrat de 35 ans"
+   },
+   {
+    "v": "≈ 2030",
+    "l": "fin des travaux prévue",
+    "n": "48 mois de construction"
+   }
+  ],
+  "moka_context": "Un contrat EPC confie à un même groupe l'ingénierie, l'achat des équipements et la construction d'une usine.",
+  "why": "Produire localement des engrais à partir du gaz peut réduire la dépendance aux importations, mais le calendrier a glissé et les conditions complètes ne sont pas publiques.",
+  "unknowns": [
+   "Les termes complets du prêt, les autres prêteurs et l'origine des fonds propres ne sont pas détaillés.",
+   "Le calendrier a déjà évolué (début 2027 annoncé auparavant)."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Afreximbank leads $1.45B debt deal for Angola's first urea plant",
+    "date": "2026-11-30",
+    "web": "https://dealroom.co/news/177234-afreximbank-leads-1-45b-debt-deal-for-angola-s-first-urea-plant/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Angola",
+   "Engrais",
+   "Afreximbank",
+   "Gaz"
+  ],
+  "entities": [
+   "Afreximbank",
+   "AMUFERT",
+   "OPAIA Group",
+   "Sonagás"
+  ],
+  "cover": {
+   "big": "1,45 Md$",
+   "small": "Angola · urée"
+  },
+  "explain": [
+   {
+    "q": "À quoi sert l'urée ?",
+    "a": "C'est l'engrais azoté le plus utilisé au monde. Il se fabrique surtout à partir de gaz naturel."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Afreximbank signe 1,45 Md$ avec AMUFERT pour une usine d'urée à Soyo.",
+     "1,4 Mt par an à partir de gaz angolais (contrat de 35 ans).",
+     "Fin des travaux autour de 2030 ; plus de 4 700 emplois attendus."
+    ],
+    "why": "Un grand projet d'engrais financé par une banque africaine, à long calendrier.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Afreximbank a signé un accord de financement par la dette de 1,45 milliard de dollars avec AMUFERT pour la première usine d'engrais de grande échelle d'Angola, à Soyo. L'usine doit produire 1,4 million de tonnes d'urée granulée par an, à partir de gaz angolais fourni par Sonagás sous contrat de 35 ans.",
+       "L'engagement brut de souscription d'Afreximbank est de 1,3 Md$ ; avec 1,19 Md$ déjà investis en fonds propres, le financement total s'élève à 2,6 Md$. La maison mère OPAIA avait signé en novembre 2024 un contrat d'ingénierie et construction de 1,4 Md$. Le projet doit créer plus de 4 700 emplois (3 000 en construction, 1 700 en exploitation). La construction prendrait 48 mois, avec une fin autour de 2030, alors que des descriptions antérieures annonçaient un début en 2027."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les termes complets du prêt, les autres prêteurs et l'origine des fonds propres ne sont pas détaillés.",
+     "Le calendrier a déjà évolué (début 2027 annoncé auparavant)."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Afreximbank leads $1.45B debt deal for Angola's first urea plant",
+      "url": "https://dealroom.co/news/177234-afreximbank-leads-1-45b-debt-deal-for-angola-s-first-urea-plant/",
+      "date": "2026-11-30"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "coca-cola-finalise-la-vente-de-75-de-ccba-a-coca-cola-hbc-pour-20261130",
+  "category": "capital",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-30",
+  "event_date": "2026-11-30",
+  "event_label": "30 novembre 2026",
+  "title": "Coca-Cola finalise la vente de 75 % de CCBA à Coca-Cola HBC pour environ 2,6 Md$",
+  "dek": "Le plus gros embouteilleur africain du groupe passe sous contrôle du suisse HBC ; Coca-Cola garde 25 % avec une option de rachat à six ans.",
+  "brief": "Coca-Cola Beverages Africa opère dans 14 pays africains ; l'opération avait été annoncée en octobre 2025.",
+  "body": [
+   {
+    "h": null,
+    "p": "The Coca-Cola Company a finalisé la vente de 75 % de Coca-Cola Beverages Africa (CCBA) à Coca-Cola HBC, groupe basé en Suisse, pour environ 2,6 milliards de dollars. L'accord avait été annoncé en octobre 2025. Coca-Cola conserve 25 %, et HBC dispose d'une option pour acheter le reste dans les six ans."
+   },
+   {
+    "h": null,
+    "p": "CCBA opère dans 14 pays africains. En 2025, son chiffre d'affaires a progressé de 1,6 % et son résultat d'exploitation (EBIT) a reculé de 3 %. Les investissements dans l'embouteillage sont passés de 52 % du chiffre d'affaires net de Coca-Cola en 2015 à 13 % en 2024 ; en 2025, le groupe avait aussi cédé 40 % de son embouteilleur indien."
+   }
+  ],
+  "figures": [
+   {
+    "v": "≈ 2,6 Md$",
+    "l": "prix payé par HBC",
+    "n": "75 % de CCBA"
+   },
+   {
+    "v": "14",
+    "l": "pays d'opération de CCBA",
+    "n": "Afrique"
+   },
+   {
+    "v": "+1,6 %",
+    "l": "chiffre d'affaires 2025",
+    "n": "EBIT −3 %"
+   }
+  ],
+  "moka_context": "Une option d'achat donne à HBC le droit, sans obligation, d'acheter plus tard les 25 % restants.",
+  "why": "Coca-Cola poursuit son recentrage vers le sirop et la marque, en laissant l'embouteillage, plus lourd en capital, à des partenaires.",
+  "unknowns": [
+   "La date précise de clôture, le prix de l'option et les approbations réglementaires ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Coca-Cola closes $2.6B sale of majority stake in its largest Africa bottler",
+    "date": "2026-11-30",
+    "web": "https://dealroom.co/news/177227-coca-cola-closes-2-6b-sale-of-majority-stake-in-its-largest-africa-bottl/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Coca-Cola",
+   "Afrique",
+   "Embouteillage",
+   "M&A"
+  ],
+  "entities": [
+   "Coca-Cola Company",
+   "Coca-Cola HBC",
+   "Coca-Cola Beverages Africa"
+  ],
+  "cover": {
+   "big": "2,6 Md$",
+   "small": "Coca-Cola · CCBA"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi Coca-Cola vend-elle ses embouteilleurs ?",
+    "a": "L'embouteillage exige des usines et des camions. Le groupe préfère garder la marque et les concentrés, moins lourds en capital."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Coca-Cola vend 75 % de CCBA à HBC pour environ 2,6 Md$.",
+     "Coca-Cola garde 25 % ; HBC a une option sur le reste sous six ans.",
+     "CCBA opère dans 14 pays africains."
+    ],
+    "why": "Un recentrage de Coca-Cola, avec un nouvel acteur dominant en Afrique.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "The Coca-Cola Company a finalisé la vente de 75 % de Coca-Cola Beverages Africa (CCBA) à Coca-Cola HBC, groupe basé en Suisse, pour environ 2,6 milliards de dollars. L'accord avait été annoncé en octobre 2025. Coca-Cola conserve 25 %, et HBC dispose d'une option pour acheter le reste dans les six ans.",
+       "CCBA opère dans 14 pays africains. En 2025, son chiffre d'affaires a progressé de 1,6 % et son résultat d'exploitation (EBIT) a reculé de 3 %. Les investissements dans l'embouteillage sont passés de 52 % du chiffre d'affaires net de Coca-Cola en 2015 à 13 % en 2024 ; en 2025, le groupe avait aussi cédé 40 % de son embouteilleur indien."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La date précise de clôture, le prix de l'option et les approbations réglementaires ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Coca-Cola closes $2.6B sale of majority stake in its largest Africa bottler",
+      "url": "https://dealroom.co/news/177227-coca-cola-closes-2-6b-sale-of-majority-stake-in-its-largest-africa-bottl/",
+      "date": "2026-11-30"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "coris-bank-international-cote-d-ivoire-boucle-son-ipo-a-la-brv-20261130",
+  "category": "capital",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-30",
+  "event_date": "2026-11-30",
+  "event_label": "30 novembre 2026",
+  "title": "Coris Bank International Côte d'Ivoire boucle son IPO à la BRVM (104 M$) en quelques heures",
+  "dek": "L'offre porte sur 20 % du capital, des actions existantes : la banque ne lève pas de capital nouveau.",
+  "brief": "Coris Bank CI a vendu 8,16 millions d'actions à 7 720 XOF, pour 62,7 Md XOF, soit une valorisation d'environ 315 Md XOF (528 M$).",
+  "body": [
+   {
+    "h": null,
+    "p": "Coris Bank International Côte d'Ivoire a clôturé le 30 novembre 2026, en quelques heures, une introduction en Bourse de 62,7 milliards de francs CFA (environ 104 M$) à la BRVM. Coris Holding vend 20 % du capital en actions existantes : la banque ne reçoit aucun capital nouveau."
+   },
+   {
+    "h": null,
+    "p": "Le prix est de 7 720 XOF par action (8 160 000 titres), ce qui valorise la banque à environ 315 Md XOF (528 M$). Le résultat net 2025 est de 24,5 Md XOF (+45,4 %), la banque se classe neuvième du secteur ivoirien. C'est la deuxième entité Coris cotée à la BRVM, après le Burkina Faso (2016). Mediterrania Capital soutient Coris Holding depuis 2025. Prochain dossier : Coris Bank Bénin, offre ouverte le 7 décembre pour 19,19 Md XOF."
+   }
+  ],
+  "figures": [
+   {
+    "v": "62,7 Md XOF",
+    "l": "offre vendue",
+    "n": "≈ 104 M$, 20 % du capital"
+   },
+   {
+    "v": "≈ 315 Md XOF",
+    "l": "valorisation implicite",
+    "n": "≈ 528 M$"
+   },
+   {
+    "v": "24,5 Md XOF",
+    "l": "résultat net 2025",
+    "n": "+45,4 %"
+   }
+  ],
+  "moka_context": "Une OPV (offre publique de vente) cède des actions existantes ; l'argent va aux actionnaires vendeurs, pas à l'entreprise.",
+  "why": "Une clôture en quelques heures n'indique pas à elle seule le niveau de sursouscription. Les introductions bancaires se succèdent à la BRVM.",
+  "unknowns": [
+   "Le niveau de sursouscription et le nombre de souscripteurs ne sont pas communiqués.",
+   "L'heure exacte de clôture n'est pas précisée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Coris Bank CI closes $104M BRVM share sale in hours",
+    "date": "2026-11-30",
+    "web": "https://dealroom.co/news/177125-coris-bank-ci-closes-104m-brvm-share-sale-in-hours/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "BRVM",
+   "Côte d'Ivoire",
+   "IPO",
+   "Banque"
+  ],
+  "entities": [
+   "Coris Bank International",
+   "Coris Holding",
+   "BRVM",
+   "Mediterrania Capital Partners",
+   "Bridge Bank Group"
+  ],
+  "cover": {
+   "big": "104 M$",
+   "small": "Coris Bank CI"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la BRVM ?",
+    "a": "La Bourse régionale des valeurs mobilières, commune aux huit pays de l'UEMOA, basée à Abidjan."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Coris Bank CI lève 62,7 Md XOF (≈ 104 M$) à la BRVM.",
+     "20 % du capital vendu en quelques heures.",
+     "Valorisation implicite d'environ 315 Md XOF."
+    ],
+    "why": "Un marché régional d'introductions bancaires très actif.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Coris Bank International Côte d'Ivoire a clôturé le 30 novembre 2026, en quelques heures, une introduction en Bourse de 62,7 milliards de francs CFA (environ 104 M$) à la BRVM. Coris Holding vend 20 % du capital en actions existantes : la banque ne reçoit aucun capital nouveau.",
+       "Le prix est de 7 720 XOF par action (8 160 000 titres), ce qui valorise la banque à environ 315 Md XOF (528 M$). Le résultat net 2025 est de 24,5 Md XOF (+45,4 %), la banque se classe neuvième du secteur ivoirien. C'est la deuxième entité Coris cotée à la BRVM, après le Burkina Faso (2016). Mediterrania Capital soutient Coris Holding depuis 2025. Prochain dossier : Coris Bank Bénin, offre ouverte le 7 décembre pour 19,19 Md XOF."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le niveau de sursouscription et le nombre de souscripteurs ne sont pas communiqués.",
+     "L'heure exacte de clôture n'est pas précisée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Coris Bank CI closes $104M BRVM share sale in hours",
+      "url": "https://dealroom.co/news/177125-coris-bank-ci-closes-104m-brvm-share-sale-in-hours/",
+      "date": "2026-11-30"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "spe-capital-boucle-son-troisieme-fonds-de-private-equity-afric-20261201",
+  "category": "capital",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-01",
+  "event_date": "2026-12-01",
+  "event_label": "1er décembre 2026",
+  "title": "SPE Capital boucle son troisième fonds de private equity africain, avec 15 investisseurs",
+  "dek": "Plus de 200 M$ déjà investis dans cinq sociétés en Égypte, au Maroc et en Côte d'Ivoire ; taille finale non communiquée.",
+  "brief": "SPE PEF III visait 350 M$, avec un plafond de 400 M$ ; son premier closing était de 171,3 M$.",
+  "body": [
+   {
+    "h": null,
+    "p": "SPE Capital a atteint la clôture finale de son troisième fonds de private equity, SPE PEF III, avec des engagements de 15 investisseurs. Sa taille finale n'est pas communiquée ; l'objectif était de 350 M$, avec un plafond de 400 M$, et le premier closing de 171,3 M$."
+   },
+   {
+    "h": null,
+    "p": "Plus de 200 M$ ont été investis depuis le premier closing dans cinq sociétés : Orchidia Pharmaceutical Industries, Delta Specialties et Tamweely Financial Services (Égypte), Groupe Tilila Santé (Maroc) et OMOA Group (Côte d'Ivoire). Cinq à six autres sociétés sont prévues sous 18 à 24 mois, pour un total dépassant 400 M$. SPE Capital, fondé en 2016, avait levé 258 M$ pour son fonds précédent en 2021."
+   }
+  ],
+  "figures": [
+   {
+    "v": "350 M$",
+    "l": "objectif du fonds",
+    "n": "plafond 400 M$"
+   },
+   {
+    "v": "171,3 M$",
+    "l": "premier closing",
+    "n": ""
+   },
+   {
+    "v": "> 200 M$",
+    "l": "déjà investis",
+    "n": "cinq sociétés"
+   }
+  ],
+  "moka_context": "Le « closing final » est le moment où le fonds cesse d'accepter de nouveaux investisseurs.",
+  "why": "Un gestionnaire concentré sur l'Afrique du Nord et la Côte d'Ivoire boucle un fonds plus gros que le précédent, sans révéler le montant final.",
+  "unknowns": [
+   "La taille finale du fonds n'est pas publiée.",
+   "L'identité des 15 investisseurs n'est pas communiquée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : SPE Capital closes third Africa PE fund after $200M deployed",
+    "date": "2026-12-01",
+    "web": "https://dealroom.co/news/177287-spe-capital-closes-third-africa-pe-fund-after-200m-deployed/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Private equity",
+   "Égypte",
+   "Maroc",
+   "Côte d'Ivoire"
+  ],
+  "entities": [
+   "SPE Capital",
+   "Orchidia",
+   "Groupe Tilila Santé",
+   "Delta Specialties",
+   "Tamweely",
+   "OMOA Group"
+  ],
+  "cover": {
+   "big": "> 200 M$",
+   "small": "SPE PEF III"
+  },
+  "explain": [
+   {
+    "q": "Que veut dire « plafond de 400 M$ » ?",
+    "a": "C'est le montant maximal d'engagements que le fonds peut accepter, fixé dans ses documents."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "SPE Capital boucle SPE PEF III avec 15 investisseurs.",
+     "Plus de 200 M$ investis dans cinq sociétés.",
+     "Taille finale non communiquée."
+    ],
+    "why": "Un fonds nord-africain qui déploie vite, mais n'affiche pas son montant final.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "SPE Capital a atteint la clôture finale de son troisième fonds de private equity, SPE PEF III, avec des engagements de 15 investisseurs. Sa taille finale n'est pas communiquée ; l'objectif était de 350 M$, avec un plafond de 400 M$, et le premier closing de 171,3 M$.",
+       "Plus de 200 M$ ont été investis depuis le premier closing dans cinq sociétés : Orchidia Pharmaceutical Industries, Delta Specialties et Tamweely Financial Services (Égypte), Groupe Tilila Santé (Maroc) et OMOA Group (Côte d'Ivoire). Cinq à six autres sociétés sont prévues sous 18 à 24 mois, pour un total dépassant 400 M$. SPE Capital, fondé en 2016, avait levé 258 M$ pour son fonds précédent en 2021."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La taille finale du fonds n'est pas publiée.",
+     "L'identité des 15 investisseurs n'est pas communiquée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : SPE Capital closes third Africa PE fund after $200M deployed",
+      "url": "https://dealroom.co/news/177287-spe-capital-closes-third-africa-pe-fund-after-200m-deployed/",
+      "date": "2026-12-01"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-engage-jusqu-a-75-m-dans-le-fonds-panafricain-adp-iv-d-20261130",
+  "category": "capital",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-30",
+  "event_date": "2026-11-30",
+  "event_label": "30 novembre 2026",
+  "title": "La BERD engage jusqu'à 75 M$ dans le fonds panafricain ADP IV de DPI, qui vise 1 Md$",
+  "dek": "Premier engagement panafricain en private equity de la BERD, et premier dans un véhicule conseillé par Development Partners International.",
+  "brief": "African Development Partners IV cible la Côte d'Ivoire, l'Égypte, le Kenya, le Maroc et le Nigeria ; IFC, DEG et Proparco ont déjà engagé 167 M$.",
+  "body": [
+   {
+    "h": null,
+    "p": "La BERD investit jusqu'à 75 millions de dollars dans African Development Partners IV (ADP IV), fonds panafricain de private equity conseillé par Development Partners International (DPI). Le fonds vise 1 Md$ d'engagements ; c'est la première souscription panafricaine en private equity de la BERD et sa première dans un véhicule de DPI."
+   },
+   {
+    "h": null,
+    "p": "ADP IV cible la Côte d'Ivoire, l'Égypte, le Kenya, le Maroc et le Nigeria, dans cinq secteurs, et a déjà réalisé deux investissements (commerce de détail, santé). IFC, DEG et Proparco ont engagé 167 M$. La BERD, active en Afrique subsaharienne depuis 2025, y a investi près de 730 M€ dans 16 projets, dont 78 % dans le privé."
+   }
+  ],
+  "figures": [
+   {
+    "v": "75 M$",
+    "l": "engagement maximal de la BERD",
+    "n": "« jusqu'à »"
+   },
+   {
+    "v": "1 Md$",
+    "l": "objectif du fonds",
+    "n": ""
+   },
+   {
+    "v": "167 M$",
+    "l": "déjà engagés",
+    "n": "IFC, DEG, Proparco"
+   }
+  ],
+  "moka_context": "Un fonds « conseillé » par DPI est géré par une entité juridique distincte qui s'appuie sur les recommandations de DPI.",
+  "why": "L'entrée de la BERD, historiquement tournée vers l'Europe de l'Est, montre l'extension de son périmètre. Le montant réellement versé n'est pas indiqué.",
+  "unknowns": [
+   "Le montant versé, la participation, les conditions du fonds et son calendrier ne sont pas publiés.",
+   "Le montant de la baisse des engagements africains au T3 2026 mentionnée par la source n'est pas sourcé."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD backs DPI's $1B pan-African equity fund with up to $75M",
+    "date": "2026-11-30",
+    "web": "https://dealroom.co/news/177040-ebrd-backs-dpi-s-1b-pan-african-equity-fund-with-up-to-75m/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Private equity",
+   "BERD",
+   "Panafricain"
+  ],
+  "entities": [
+   "BERD",
+   "DPI",
+   "ADP IV",
+   "IFC",
+   "DEG",
+   "Proparco",
+   "KELIX bio"
+  ],
+  "cover": {
+   "big": "75 M$",
+   "small": "BERD · ADP IV"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi la BERD investit-elle en Afrique subsaharienne ?",
+    "a": "Son mandat a été étendu à l'Afrique subsaharienne en 2025 ; elle finance désormais des projets dans plusieurs pays de la région."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD engage jusqu'à 75 M$ dans ADP IV (cible 1 Md$).",
+     "Première souscription panafricaine en private equity de la BERD.",
+     "IFC, DEG et Proparco : 167 M$ déjà engagés."
+    ],
+    "why": "Un grand fonds panafricain, soutenu par trois institutions de financement du développement.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La BERD investit jusqu'à 75 millions de dollars dans African Development Partners IV (ADP IV), fonds panafricain de private equity conseillé par Development Partners International (DPI). Le fonds vise 1 Md$ d'engagements ; c'est la première souscription panafricaine en private equity de la BERD et sa première dans un véhicule de DPI.",
+       "ADP IV cible la Côte d'Ivoire, l'Égypte, le Kenya, le Maroc et le Nigeria, dans cinq secteurs, et a déjà réalisé deux investissements (commerce de détail, santé). IFC, DEG et Proparco ont engagé 167 M$. La BERD, active en Afrique subsaharienne depuis 2025, y a investi près de 730 M€ dans 16 projets, dont 78 % dans le privé."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le montant versé, la participation, les conditions du fonds et son calendrier ne sont pas publiés.",
+     "Le montant de la baisse des engagements africains au T3 2026 mentionnée par la source n'est pas sourcé."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD backs DPI's $1B pan-African equity fund with up to $75M",
+      "url": "https://dealroom.co/news/177040-ebrd-backs-dpi-s-1b-pan-african-equity-fund-with-up-to-75m/",
+      "date": "2026-11-30"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bad-approuve-13-6-m-pour-les-pme-mauritaniennes-via-la-bci-20261201",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 54,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-01",
+  "event_date": "2026-12-01",
+  "event_label": "1er décembre 2026",
+  "title": "La BAD approuve 13,6 M$ pour les PME mauritaniennes via la BCI",
+  "dek": "Au moins 30 % réservés aux entreprises répondant aux critères du 2X Challenge ; priorité hors de Nouakchott.",
+  "brief": "Une ligne de crédit de la Banque africaine de développement à la Banque pour le Commerce et l'Industrie (BCI), quatrième collaboration entre les deux institutions.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Banque africaine de développement a approuvé 13,6 M$ pour la Banque pour le Commerce et l'Industrie (BCI) de Mauritanie, afin de financer des PME dans la pêche, le transport, l'agriculture, la transformation alimentaire et la santé. Au moins 30 % (3,6 M€, soit 4,1 M$) iront à des entreprises remplissant les critères du 2X Challenge (femmes). La priorité est donnée aux PME hors de Nouakchott."
+   },
+   {
+    "h": null,
+    "p": "Un appui technique est associé via le programme d'action affirmative pour les femmes en Afrique. C'est la quatrième collaboration BAD-BCI ; une facilité de financement du commerce de 2021 avait touché 36 PME pour 57 opérations de 33 M€."
+   }
+  ],
+  "figures": [
+   {
+    "v": "13,6 M$",
+    "l": "ligne de crédit approuvée",
+    "n": "BAD · BCI"
+   },
+   {
+    "v": "≥ 30 %",
+    "l": "réservé aux critères 2X",
+    "n": "≈ 4,1 M$"
+   },
+   {
+    "v": "36 PME",
+    "l": "touchées par la facilité de 2021",
+    "n": "33 M€"
+   }
+  ],
+  "moka_context": "Une ligne de crédit permet à une banque locale de prêter à ses clients avec un financement long de la BAD.",
+  "why": "Un montant modeste, mais utile dans un pays où le crédit aux PME est rare. L'effet dépendra du nombre de PME touchées, non précisé.",
+  "unknowns": [
+   "Taux, durée, calendrier et nombre de PME visées ne sont pas communiqués.",
+   "La contribution propre de la BCI n'est pas indiquée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : AfDB approves $13.6M credit line for Mauritanian SMEs via BCI",
+    "date": "2026-12-01",
+    "web": "https://dealroom.co/news/177576-afdb-approves-13-6m-credit-line-for-mauritanian-smes-via-bci/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Mauritanie",
+   "PME",
+   "BAD"
+  ],
+  "entities": [
+   "BAD",
+   "BCI Mauritanie",
+   "Malinne Blomberg"
+  ],
+  "cover": {
+   "big": "13,6 M$",
+   "small": "BAD · BCI"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le 2X Challenge ?",
+    "a": "Une initiative de financement du développement qui définit des critères pour les entreprises dirigées ou détenues par des femmes, ou qui leur offrent des emplois."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BAD approuve 13,6 M$ pour les PME mauritaniennes via la BCI.",
+     "Au moins 30 % pour les critères 2X.",
+     "Priorité aux PME hors de Nouakchott."
+    ],
+    "why": "Une ligne modeste mais ciblée sur les PME et les femmes.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Banque africaine de développement a approuvé 13,6 M$ pour la Banque pour le Commerce et l'Industrie (BCI) de Mauritanie, afin de financer des PME dans la pêche, le transport, l'agriculture, la transformation alimentaire et la santé. Au moins 30 % (3,6 M€, soit 4,1 M$) iront à des entreprises remplissant les critères du 2X Challenge (femmes). La priorité est donnée aux PME hors de Nouakchott.",
+       "Un appui technique est associé via le programme d'action affirmative pour les femmes en Afrique. C'est la quatrième collaboration BAD-BCI ; une facilité de financement du commerce de 2021 avait touché 36 PME pour 57 opérations de 33 M€."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, durée, calendrier et nombre de PME visées ne sont pas communiqués.",
+     "La contribution propre de la BCI n'est pas indiquée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : AfDB approves $13.6M credit line for Mauritanian SMEs via BCI",
+      "url": "https://dealroom.co/news/177576-afdb-approves-13-6m-credit-line-for-mauritanian-smes-via-bci/",
+      "date": "2026-12-01"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-accorde-100-m-a-kcb-bank-kenya-pour-le-financement-du-20261202",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-02",
+  "event_date": "2026-12-02",
+  "event_label": "2 décembre 2026",
+  "title": "La BERD accorde 100 M$ à KCB Bank Kenya pour le financement du commerce",
+  "dek": "Sa participation totale dans KCB passe à 200 M$, à l'occasion de l'ouverture de son premier bureau à Nairobi.",
+  "brief": "La facilité s'inscrit dans le programme de facilitation du commerce de la BERD : garanties aux banques confirmantes et financement avant et après expédition.",
+  "body": [
+   {
+    "h": null,
+    "p": "KCB Bank Kenya et la BERD ont signé à Nairobi une facilité de financement du commerce de 100 millions de dollars, annoncée le 1er décembre 2026, dans le cadre du programme de facilitation du commerce. La BERD garantit les banques confirmantes internationales pour des instruments émis par KCB (lettres de crédit) et fournit un financement en espèces avant et après expédition."
+   },
+   {
+    "h": null,
+    "p": "L'engagement total de la BERD envers KCB passe à 200 M$. KCB déclare plus de 422 milliards de shillings de volume de financement du commerce existant. Un autre prêt de 100 M$ pour les micro, petites et moyennes entreprises avait été annoncé en juillet 2026. La signature coïncide avec l'ouverture du premier bureau de la BERD à Nairobi."
+   }
+  ],
+  "figures": [
+   {
+    "v": "100 M$",
+    "l": "facilité de commerce",
+    "n": "programme de facilitation du commerce"
+   },
+   {
+    "v": "200 M$",
+    "l": "engagement total de la BERD à KCB",
+    "n": "doublé"
+   },
+   {
+    "v": "> 422 Md KES",
+    "l": "volume de financement du commerce de KCB",
+    "n": ""
+   }
+  ],
+  "moka_context": "Une « banque confirmante » ajoute sa propre garantie à une lettre de crédit d'une banque d'un pays plus risqué.",
+  "why": "La BERD s'implante physiquement au Kenya et double son exposition à KCB. Le détail financier (prix, durée) n'est pas public.",
+  "unknowns": [
+   "Prix, durée, frais de garantie et banques confirmantes ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD hands KCB a $100M trade line, doubling its Kenya exposure",
+    "date": "2026-12-02",
+    "web": "https://dealroom.co/news/178025-ebrd-hands-kcb-a-100m-trade-line-doubling-its-kenya-exposure/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Kenya",
+   "BERD",
+   "Financement du commerce"
+  ],
+  "entities": [
+   "BERD",
+   "KCB Bank Kenya",
+   "Matteo Patrone"
+  ],
+  "cover": {
+   "big": "100 M$",
+   "small": "BERD · KCB"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une lettre de crédit ?",
+    "a": "Une garantie de paiement émise par une banque pour qu'un exportateur soit payé même si l'importateur est inconnu."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD accorde 100 M$ à KCB pour le financement du commerce.",
+     "Son engagement total passe à 200 M$.",
+     "Ouverture du premier bureau de la BERD à Nairobi."
+    ],
+    "why": "La BERD double son exposition à une grande banque kényane.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "KCB Bank Kenya et la BERD ont signé à Nairobi une facilité de financement du commerce de 100 millions de dollars, annoncée le 1er décembre 2026, dans le cadre du programme de facilitation du commerce. La BERD garantit les banques confirmantes internationales pour des instruments émis par KCB (lettres de crédit) et fournit un financement en espèces avant et après expédition.",
+       "L'engagement total de la BERD envers KCB passe à 200 M$. KCB déclare plus de 422 milliards de shillings de volume de financement du commerce existant. Un autre prêt de 100 M$ pour les micro, petites et moyennes entreprises avait été annoncé en juillet 2026. La signature coïncide avec l'ouverture du premier bureau de la BERD à Nairobi."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Prix, durée, frais de garantie et banques confirmantes ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD hands KCB a $100M trade line, doubling its Kenya exposure",
+      "url": "https://dealroom.co/news/178025-ebrd-hands-kcb-a-100m-trade-line-doubling-its-kenya-exposure/",
+      "date": "2026-12-02"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "vodafone-obtient-350-m-de-la-bei-pour-ses-reseaux-en-afrique-d-20261203",
+  "category": "tech",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-03",
+  "event_date": "2026-12-03",
+  "event_label": "3 décembre 2026",
+  "title": "Vodafone obtient 350 M€ de la BEI pour ses réseaux en Afrique, dans un paquet de 433 M€",
+  "dek": "Environ 5 500 sites mobiles en Égypte, en Éthiopie et en Afrique du Sud, et 463 000 foyers raccordés à la fibre au Mozambique et en Tanzanie.",
+  "brief": "Le paquet comprend une subvention de 83 M€ de la Commission européenne ; il est décrit comme le plus gros investissement télécoms soutenu par l'UE en Afrique (Global Gateway).",
+  "body": [
+   {
+    "h": null,
+    "p": "Vodafone a obtenu un prêt de 350 millions d'euros de la Banque européenne d'investissement, dans un paquet de 433 M€ qui inclut une subvention de 83 M€ de la Commission européenne. Il doit moderniser les réseaux mobiles et fixes dans cinq pays africains."
+   },
+   {
+    "h": null,
+    "p": "Via Vodacom, environ 5 500 sites mobiles seront construits ou modernisés en Égypte, en Éthiopie et en Afrique du Sud, et 463 000 foyers raccordés à la fibre au Mozambique et en Tanzanie. Plus de 65 millions de clients seraient concernés et plus de 4 millions de personnes auraient accès à Internet. Les équipementiers sont Ericsson et Nokia."
+   }
+  ],
+  "figures": [
+   {
+    "v": "350 M€",
+    "l": "prêt de la BEI",
+    "n": "paquet de 433 M€"
+   },
+   {
+    "v": "≈ 5 500",
+    "l": "sites mobiles concernés",
+    "n": "Égypte, Éthiopie, Afrique du Sud"
+   },
+   {
+    "v": "463 000",
+    "l": "foyers en fibre",
+    "n": "Mozambique et Tanzanie"
+   }
+  ],
+  "moka_context": "Une « subvention » est un don, par opposition à un prêt qui doit être remboursé.",
+  "why": "Un groupe privé finance sa croissance africaine avec de l'argent public européen, dans le cadre de la stratégie Global Gateway. Les calendriers ne sont pas publiés.",
+  "unknowns": [
+   "Taux, échéance, répartition prêt/subvention par pays et calendrier ne sont pas indiqués.",
+   "Les contrats des fournisseurs ne sont pas chiffrés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Vodafone lands €350M EIB loan for Africa digital push",
+    "date": "2026-12-03",
+    "web": "https://dealroom.co/news/178509-vodafone-lands-350m-eib-loan-for-africa-digital-push/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Télécoms",
+   "BEI",
+   "Global Gateway",
+   "Vodacom"
+  ],
+  "entities": [
+   "Vodafone",
+   "Vodacom",
+   "BEI",
+   "Commission européenne",
+   "Ericsson",
+   "Nokia",
+   "Joakim Reiter"
+  ],
+  "cover": {
+   "big": "350 M€",
+   "small": "Vodafone · BEI"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que Global Gateway ?",
+    "a": "La stratégie de l'Union européenne pour financer des infrastructures (numériques, énergie, transport) dans des pays partenaires."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Vodafone : prêt de 350 M€ de la BEI dans un paquet de 433 M€.",
+     "5 500 sites mobiles et 463 000 foyers fibre prévus.",
+     "Plus de 65 M de clients concernés."
+    ],
+    "why": "Un gros financement européen pour les réseaux télécoms africains.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Vodafone a obtenu un prêt de 350 millions d'euros de la Banque européenne d'investissement, dans un paquet de 433 M€ qui inclut une subvention de 83 M€ de la Commission européenne. Il doit moderniser les réseaux mobiles et fixes dans cinq pays africains.",
+       "Via Vodacom, environ 5 500 sites mobiles seront construits ou modernisés en Égypte, en Éthiopie et en Afrique du Sud, et 463 000 foyers raccordés à la fibre au Mozambique et en Tanzanie. Plus de 65 millions de clients seraient concernés et plus de 4 millions de personnes auraient accès à Internet. Les équipementiers sont Ericsson et Nokia."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, échéance, répartition prêt/subvention par pays et calendrier ne sont pas indiqués.",
+     "Les contrats des fournisseurs ne sont pas chiffrés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Vodafone lands €350M EIB loan for Africa digital push",
+      "url": "https://dealroom.co/news/178509-vodafone-lands-350m-eib-loan-for-africa-digital-push/",
+      "date": "2026-12-03"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-approuve-jusqu-a-135-m-pour-une-usine-de-carburant-d-a-20261203",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-03",
+  "event_date": "2026-12-03",
+  "event_label": "3 décembre 2026",
+  "title": "La BERD approuve jusqu'à 135 M$ pour une usine de carburant d'aviation durable au Maroc",
+  "dek": "Projet de Green Sky Capital à Nador West Med : 200 000 t par an, démarrage prévu en 2028, contrat d'achat avec Shell pour environ 150 000 t.",
+  "brief": "Le coût total est d'environ 239 M$ ; le prêt se compose de 85 M$ engagés et 50 M$ non engagés.",
+  "body": [
+   {
+    "h": null,
+    "p": "La BERD a approuvé le 2 décembre un prêt senior garanti pouvant atteindre 135 millions de dollars pour Green Sky Capital, destiné à construire une usine de carburant d'aviation durable (SAF) dans la zone de Nador West Med, au nord-est du Maroc. La capacité serait de 200 000 tonnes par an pour un coût total d'environ 239 M$."
+   },
+   {
+    "h": null,
+    "p": "Le prêt comprend une tranche engagée de 85 M$ et une tranche non engagée de 50 M$. Jusqu'à 20 M$ sont attendus du Fonds vert pour le climat ; une garantie de première perte de l'UE est prévue ; la technologie vient d'Axens. Un contrat de long terme avec Shell porte sur environ 150 000 tonnes. Le démarrage est prévu en 2028."
+   }
+  ],
+  "figures": [
+   {
+    "v": "135 M$",
+    "l": "prêt maximal de la BERD",
+    "n": "85 M$ engagés + 50 M$ non engagés"
+   },
+   {
+    "v": "200 000 t/an",
+    "l": "capacité prévue",
+    "n": "SAF"
+   },
+   {
+    "v": "≈ 239 M$",
+    "l": "coût total du projet",
+    "n": "démarrage prévu 2028"
+   }
+  ],
+  "moka_context": "Une « tranche non engagée » est un montant que le prêteur pourra libérer plus tard, sous conditions.",
+  "why": "Le SAF est un enjeu de décarbonation de l'aviation : le Maroc se positionne sur la production, avec un acheteur identifié. La tranche de 50 M$ n'est pas engagée.",
+  "unknowns": [
+   "Le taux, la durée, les fonds propres et le prix du contrat Shell ne sont pas indiqués.",
+   "La confirmation du Fonds vert pour le climat reste à vérifier."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD backs $135M loan for Morocco's sustainable jet fuel plant",
+    "date": "2026-12-03",
+    "web": "https://dealroom.co/news/178404-ebrd-backs-135m-loan-for-morocco-s-sustainable-jet-fuel-plant/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "SAF",
+   "Aviation",
+   "BERD"
+  ],
+  "entities": [
+   "BERD",
+   "Green Sky Capital",
+   "Shell",
+   "Axens",
+   "Fonds vert pour le climat",
+   "Al Mana Holding",
+   "Vision Invest"
+  ],
+  "cover": {
+   "big": "135 M$",
+   "small": "Maroc · SAF"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le SAF ?",
+    "a": "Le carburant d'aviation durable est fabriqué à partir de déchets, d'huiles ou d'autres sources renouvelables pour réduire les émissions de CO2 des avions."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD approuve jusqu'à 135 M$ pour une usine de SAF au Maroc.",
+     "Capacité de 200 000 t par an, démarrage prévu en 2028.",
+     "Contrat de long terme avec Shell pour environ 150 000 t."
+    ],
+    "why": "Un projet marocain de carburant durable avec un acheteur identifié.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La BERD a approuvé le 2 décembre un prêt senior garanti pouvant atteindre 135 millions de dollars pour Green Sky Capital, destiné à construire une usine de carburant d'aviation durable (SAF) dans la zone de Nador West Med, au nord-est du Maroc. La capacité serait de 200 000 tonnes par an pour un coût total d'environ 239 M$.",
+       "Le prêt comprend une tranche engagée de 85 M$ et une tranche non engagée de 50 M$. Jusqu'à 20 M$ sont attendus du Fonds vert pour le climat ; une garantie de première perte de l'UE est prévue ; la technologie vient d'Axens. Un contrat de long terme avec Shell porte sur environ 150 000 tonnes. Le démarrage est prévu en 2028."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux, la durée, les fonds propres et le prix du contrat Shell ne sont pas indiqués.",
+     "La confirmation du Fonds vert pour le climat reste à vérifier."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD backs $135M loan for Morocco's sustainable jet fuel plant",
+      "url": "https://dealroom.co/news/178404-ebrd-backs-135m-loan-for-morocco-s-sustainable-jet-fuel-plant/",
+      "date": "2026-12-03"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "thor-explorations-lance-la-mine-d-or-de-douta-senegal-cout-de-20261203",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-03",
+  "event_date": "2026-12-03",
+  "event_label": "3 décembre 2026",
+  "title": "Thor Explorations lance la mine d'or de Douta (Sénégal) : coût de 300 M$, premier or visé en 2028",
+  "dek": "Le financement différé de 179 M$ vient de Norinco International ; l'État sénégalais détiendra 17 % de la mine.",
+  "brief": "La décision finale d'investissement est prise et la convention minière signée ; le coût total est relevé de 253 à 300 M$.",
+  "body": [
+   {
+    "h": null,
+    "p": "Thor Explorations a pris la décision finale d'investissement et signé la convention minière pour le projet aurifère de Douta, au Sénégal. Le coût total est estimé à 300 M$, contre 253 M$ auparavant. Norinco International apporte 179 M$ de financement différé et un contrat d'ingénierie et construction de 223 M$ (environ 178 M$ à prix fixe), dont 56 M$ d'avance versés."
+   },
+   {
+    "h": null,
+    "p": "Thor garde 83 % ; l'État sénégalais détient 10 % sans contrepartie et achètera 7 % supplémentaires pour 13 M$ (17 % au total). La convention garantit dix ans de stabilité fiscale et douanière après l'octroi du permis d'exploitation. Une facilité de crédit renouvelable de 100 M$ avec Africa Finance Corporation attend l'approbation de son comité de crédit. Le premier or est visé au troisième trimestre 2028."
+   }
+  ],
+  "figures": [
+   {
+    "v": "300 M$",
+    "l": "coût total estimé",
+    "n": "contre 253 M$"
+   },
+   {
+    "v": "179 M$",
+    "l": "financement différé de Norinco",
+    "n": "contrat EPC de 223 M$"
+   },
+   {
+    "v": "T3 2028",
+    "l": "premier or visé",
+    "n": ""
+   }
+  ],
+  "moka_context": "Une décision finale d'investissement (FID) est le feu vert à la construction d'un projet une fois ses financements en place.",
+  "why": "Un projet minier financé par un entrepreneur chinois : le coût a augmenté et le calendrier reste lointain. Une facilité de 100 M$ de l'AFC n'est pas encore approuvée.",
+  "unknowns": [
+   "Le taux et les modalités de remboursement du financement de Norinco ne sont pas indiqués.",
+   "La date de signature de la convention et du permis d'exploitation n'est pas précisée.",
+   "Les volumes et coûts de production ne sont pas publiés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Thor greenlights $300M Senegal gold mine with $179M Norinco financing",
+    "date": "2026-12-03",
+    "web": "https://dealroom.co/news/178631-thor-greenlights-300m-senegal-gold-mine-with-179m-norinco-financing/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Sénégal",
+   "Or",
+   "Mine",
+   "Norinco"
+  ],
+  "entities": [
+   "Thor Explorations",
+   "Norinco International",
+   "Africa Finance Corporation",
+   "État du Sénégal"
+  ],
+  "cover": {
+   "big": "300 M$",
+   "small": "Thor · Douta"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un financement différé ?",
+    "a": "Le constructeur finance le projet et est payé plus tard, selon un calendrier, plutôt que de recevoir tout l'argent à la livraison."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Thor lance la mine d'or de Douta au Sénégal (300 M$).",
+     "Norinco finance 179 M$ en différé.",
+     "Premier or visé au T3 2028."
+    ],
+    "why": "Un projet minier lancé avec un coût en hausse et un financement chinois différé.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Thor Explorations a pris la décision finale d'investissement et signé la convention minière pour le projet aurifère de Douta, au Sénégal. Le coût total est estimé à 300 M$, contre 253 M$ auparavant. Norinco International apporte 179 M$ de financement différé et un contrat d'ingénierie et construction de 223 M$ (environ 178 M$ à prix fixe), dont 56 M$ d'avance versés.",
+       "Thor garde 83 % ; l'État sénégalais détient 10 % sans contrepartie et achètera 7 % supplémentaires pour 13 M$ (17 % au total). La convention garantit dix ans de stabilité fiscale et douanière après l'octroi du permis d'exploitation. Une facilité de crédit renouvelable de 100 M$ avec Africa Finance Corporation attend l'approbation de son comité de crédit. Le premier or est visé au troisième trimestre 2028."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux et les modalités de remboursement du financement de Norinco ne sont pas indiqués.",
+     "La date de signature de la convention et du permis d'exploitation n'est pas précisée.",
+     "Les volumes et coûts de production ne sont pas publiés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Thor greenlights $300M Senegal gold mine with $179M Norinco financing",
+      "url": "https://dealroom.co/news/178631-thor-greenlights-300m-senegal-gold-mine-with-179m-norinco-financing/",
+      "date": "2026-12-03"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "rawbank-rdc-boucle-une-facilite-de-100-m-de-financement-du-com-20261203",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-03",
+  "event_date": "2026-12-03",
+  "event_label": "3 décembre 2026",
+  "title": "Rawbank (RDC) boucle une facilité de 100 M$ de financement du commerce, doublée par la demande",
+  "dek": "L'objectif initial de 50 M$ a été doublé ; les engagements de prêteurs ont dépassé 400 M$.",
+  "brief": "La facilité syndiquée, dirigée par ATF Finance, a été signée à Londres le 3 décembre ; Mauritius Commercial Bank est agent.",
+  "body": [
+   {
+    "h": null,
+    "p": "Rawbank, première banque commerciale de la République démocratique du Congo, a clôturé une facilité syndiquée de financement du commerce de 100 millions de dollars, dirigée par ATF Finance et signée à Londres le 3 décembre 2026. La facilité, d'abord prévue à 50 M$, a été doublée devant un « intérêt exceptionnel du marché ». Sa durée initiale est d'un an, avec option de prolongation."
+   },
+   {
+    "h": null,
+    "p": "Près de 20 banques internationales ont manifesté leur intérêt, avec des engagements supérieurs à 400 M$ venant d'Amérique du Nord, d'Europe, de Suisse, d'Afrique et d'Asie. Rawbank affiche 8 Md$ d'actifs, plus de 500 000 clients, plus de 100 agences dans 19 provinces et une note B3 de Moody's. En 2025, elle avait mobilisé un paquet de 265 M$ soutenu par l'IFC pour les PME."
+   }
+  ],
+  "figures": [
+   {
+    "v": "100 M$",
+    "l": "facilité de commerce",
+    "n": "initialement 50 M$"
+   },
+   {
+    "v": "> 400 M$",
+    "l": "engagements reçus",
+    "n": "≈ 20 banques"
+   },
+   {
+    "v": "8 Md$",
+    "l": "actifs de Rawbank",
+    "n": "note B3 (Moody's)"
+   }
+  ],
+  "moka_context": "Quand la demande dépasse l'offre, on peut « doubler » le montant : ici de 50 à 100 M$.",
+  "why": "Une banque congolaise attire des prêteurs internationaux malgré une note B3, ce qui indique une demande pour le risque RDC bien encadré.",
+  "unknowns": [
+   "Les marges, la liste des prêteurs et la répartition de la demande ne sont pas publiées.",
+   "La durée de la prolongation éventuelle et les garanties ne sont pas précisées."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Rawbank lands $100M trade finance facility as demand tops $400M",
+    "date": "2026-12-03",
+    "web": "https://dealroom.co/news/178647-rawbank-lands-100m-trade-finance-facility-as-demand-tops-400m/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "RDC",
+   "Financement du commerce",
+   "Syndication"
+  ],
+  "entities": [
+   "Rawbank",
+   "ATF Finance",
+   "Mauritius Commercial Bank",
+   "IFC"
+  ],
+  "cover": {
+   "big": "100 M$",
+   "small": "Rawbank"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une facilité syndiquée ?",
+    "a": "Un prêt accordé conjointement par plusieurs banques, organisé par un chef de file qui répartit le montant entre elles."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Rawbank clôture 100 M$ de financement du commerce.",
+     "Initialement 50 M$, doublé ; plus de 400 M$ proposés.",
+     "Signature à Londres le 3 décembre."
+    ],
+    "why": "Un signal d'appétit des banques internationales pour la RDC.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Rawbank, première banque commerciale de la République démocratique du Congo, a clôturé une facilité syndiquée de financement du commerce de 100 millions de dollars, dirigée par ATF Finance et signée à Londres le 3 décembre 2026. La facilité, d'abord prévue à 50 M$, a été doublée devant un « intérêt exceptionnel du marché ». Sa durée initiale est d'un an, avec option de prolongation.",
+       "Près de 20 banques internationales ont manifesté leur intérêt, avec des engagements supérieurs à 400 M$ venant d'Amérique du Nord, d'Europe, de Suisse, d'Afrique et d'Asie. Rawbank affiche 8 Md$ d'actifs, plus de 500 000 clients, plus de 100 agences dans 19 provinces et une note B3 de Moody's. En 2025, elle avait mobilisé un paquet de 265 M$ soutenu par l'IFC pour les PME."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les marges, la liste des prêteurs et la répartition de la demande ne sont pas publiées.",
+     "La durée de la prolongation éventuelle et les garanties ne sont pas précisées."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Rawbank lands $100M trade finance facility as demand tops $400M",
+      "url": "https://dealroom.co/news/178647-rawbank-lands-100m-trade-finance-facility-as-demand-tops-400m/",
+      "date": "2026-12-03"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "west-china-cement-finalise-le-rachat-d-afrisam-afrique-du-sud-20261204",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-04",
+  "event_date": "2026-12-04",
+  "event_label": "4 décembre 2026",
+  "title": "West China Cement finalise le rachat d'AfriSam (Afrique du Sud) pour 2,5 Md ZAR",
+  "dek": "Le prix inclut un apport de capital frais ; la marque AfriSam est conservée et les autorités ont posé des conditions.",
+  "brief": "Le groupe coté à Hong Kong prend le contrôle total des activités ciment, granulats et béton prêt à l'emploi.",
+  "body": [
+   {
+    "h": null,
+    "p": "West China Cement (WCC), basé à Xi'an et coté à Hong Kong, a finalisé le rachat d'AfriSam, producteur sud-africain de matériaux de construction, pour 2,5 milliards de rands, un montant qui inclut un investissement en capital frais. WCC contrôle désormais totalement les activités ciment, granulats et béton prêt à l'emploi d'AfriSam, qui garde sa marque. Le directeur général est Eric Diack."
+   },
+   {
+    "h": null,
+    "p": "Les régulateurs ont approuvé l'opération sous conditions non précisées. Le concurrent PPC et des groupes sectoriels avaient prévenu que WCC pourrait rediriger de la capacité du Mozambique vers l'Afrique du Sud."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2,5 Md ZAR",
+    "l": "valeur de l'opération",
+    "n": "dont capital frais"
+   },
+   {
+    "v": "100 %",
+    "l": "contrôle de WCC",
+    "n": ""
+   },
+   {
+    "v": "90 ans+",
+    "l": "histoire d'AfriSam",
+    "n": "selon la source"
+   }
+  ],
+  "moka_context": "Des « conditions » d'autorisation sont des engagements imposés par les autorités de concurrence (emploi, investissement, etc.).",
+  "why": "Un investisseur chinois renforce sa position dans le ciment sud-africain. Les conditions des régulateurs ne sont pas publiques.",
+  "unknowns": [
+   "La part prix/capital frais, les conditions de l'autorisation et la date de clôture ne sont pas indiquées."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : West China Cement completes R2.5B takeover of South Africa's AfriSam",
+    "date": "2026-12-04",
+    "web": "https://dealroom.co/news/178855-west-china-cement-completes-r2-5b-takeover-of-south-africa-s-afrisam/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Ciment",
+   "Afrique du Sud",
+   "M&A",
+   "Chine"
+  ],
+  "entities": [
+   "West China Cement",
+   "AfriSam",
+   "PPC",
+   "Eric Diack"
+  ],
+  "cover": {
+   "big": "2,5 Md ZAR",
+   "small": "AfriSam"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi les concurrents s'inquiètent-ils ?",
+    "a": "Un nouvel acteur peut inonder le marché de ciment produit dans un pays voisin, ce qui pèse sur les prix locaux."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "WCC finalise le rachat d'AfriSam pour 2,5 Md ZAR.",
+     "Le prix inclut du capital frais.",
+     "PPC craint des flux de ciment depuis le Mozambique."
+    ],
+    "why": "Un rachat chinois conditionné par les régulateurs dans le ciment sud-africain.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "West China Cement (WCC), basé à Xi'an et coté à Hong Kong, a finalisé le rachat d'AfriSam, producteur sud-africain de matériaux de construction, pour 2,5 milliards de rands, un montant qui inclut un investissement en capital frais. WCC contrôle désormais totalement les activités ciment, granulats et béton prêt à l'emploi d'AfriSam, qui garde sa marque. Le directeur général est Eric Diack.",
+       "Les régulateurs ont approuvé l'opération sous conditions non précisées. Le concurrent PPC et des groupes sectoriels avaient prévenu que WCC pourrait rediriger de la capacité du Mozambique vers l'Afrique du Sud."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La part prix/capital frais, les conditions de l'autorisation et la date de clôture ne sont pas indiquées."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : West China Cement completes R2.5B takeover of South Africa's AfriSam",
+      "url": "https://dealroom.co/news/178855-west-china-cement-completes-r2-5b-takeover-of-south-africa-s-afrisam/",
+      "date": "2026-12-04"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-boi-du-nigeria-ouvre-une-obligation-de-200-m-a-7-507-65-anc-20261203",
+  "category": "capital",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-03",
+  "event_date": "2026-12-03",
+  "event_label": "3 décembre 2026",
+  "title": "La BOI du Nigeria ouvre une obligation de 200 M$ à 7,50–7,65 %, ancrée par l'AFC et l'IFC",
+  "dek": "Souscription du 1er au 9 décembre ; deuxième série d'un programme de 1 Md$. Le bénéfice avant impôt du premier semestre a baissé de 55 %.",
+  "brief": "La Bank of Industry émet une obligation à cinq ans libellée en dollars via BOI Financing SPV, échéance 2031.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Bank of Industry (BOI) du Nigeria a ouvert une obligation de 200 millions de dollars, série 2 à cinq ans (échéance 2031), émise via BOI Financing SPV Plc. Le taux indicatif est de 7,50 à 7,65 % par an, fixé par constitution du livre d'ordres. L'Africa Finance Corporation (coordinateur global) et l'IFC sont investisseurs d'ancrage ; Chapel Hill Denham est chef de file. La souscription court du 1er au 9 décembre 2026, minimum 10 000 $, coupons semestriels."
+   },
+   {
+    "h": null,
+    "p": "C'est la deuxième série d'un programme de 1 Md$ ; la première, une obligation de 250 Md NGN en août, avait été sursouscrite et représentait environ 207 M$. Au premier semestre 2026, le bénéfice avant impôt de la BOI a reculé de 55 % à 29,12 Md NGN ; son ratio d'adéquation des fonds propres 2025 était de 39,99 %. Un prêt séparé de l'IFC de 50 M$ sur sept ans finance les PME."
+   }
+  ],
+  "figures": [
+   {
+    "v": "200 M$",
+    "l": "obligation à 5 ans",
+    "n": "échéance 2031"
+   },
+   {
+    "v": "7,50–7,65 %",
+    "l": "taux indicatif",
+    "n": "avant le livre d'ordres"
+   },
+   {
+    "v": "−55 %",
+    "l": "bénéfice avant impôt S1 2026",
+    "n": "29,12 Md NGN"
+   }
+  ],
+  "moka_context": "Un investisseur d'ancrage s'engage tôt sur un montant important et rassure le marché.",
+  "why": "Une banque publique de développement emprunte en dollars à plus de 7,5 % : le coût élevé reflète le risque pays. Le niveau final de demande n'est pas connu.",
+  "unknowns": [
+   "Le coupon final, la demande totale et l'allocation ne sont pas connus.",
+   "On ne sait pas si la souscription est close."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Nigeria's BOI opens $200M dollar bond at up to 7.65%",
+    "date": "2026-12-03",
+    "web": "https://dealroom.co/news/178319-nigeria-s-boi-opens-200m-dollar-bond-at-up-to-7-65/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "Eurobonds",
+   "BOI",
+   "Dette"
+  ],
+  "entities": [
+   "Bank of Industry",
+   "Africa Finance Corporation",
+   "IFC",
+   "Chapel Hill Denham"
+  ],
+  "cover": {
+   "big": "7,65 %",
+   "small": "BOI · 200 M$"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le « livre d'ordres » ?",
+    "a": "La liste des demandes des investisseurs, qui permet de fixer le prix final de l'obligation selon la demande."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BOI ouvre une obligation de 200 M$ (7,50–7,65 %).",
+     "Ancrage AFC et IFC ; souscription du 1er au 9 décembre.",
+     "Bénéfice semestriel avant impôt en baisse de 55 %."
+    ],
+    "why": "Un emprunt en dollars coûteux pour une banque publique nigériane.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Bank of Industry (BOI) du Nigeria a ouvert une obligation de 200 millions de dollars, série 2 à cinq ans (échéance 2031), émise via BOI Financing SPV Plc. Le taux indicatif est de 7,50 à 7,65 % par an, fixé par constitution du livre d'ordres. L'Africa Finance Corporation (coordinateur global) et l'IFC sont investisseurs d'ancrage ; Chapel Hill Denham est chef de file. La souscription court du 1er au 9 décembre 2026, minimum 10 000 $, coupons semestriels.",
+       "C'est la deuxième série d'un programme de 1 Md$ ; la première, une obligation de 250 Md NGN en août, avait été sursouscrite et représentait environ 207 M$. Au premier semestre 2026, le bénéfice avant impôt de la BOI a reculé de 55 % à 29,12 Md NGN ; son ratio d'adéquation des fonds propres 2025 était de 39,99 %. Un prêt séparé de l'IFC de 50 M$ sur sept ans finance les PME."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le coupon final, la demande totale et l'allocation ne sont pas connus.",
+     "On ne sait pas si la souscription est close."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Nigeria's BOI opens $200M dollar bond at up to 7.65%",
+      "url": "https://dealroom.co/news/178319-nigeria-s-boi-opens-200m-dollar-bond-at-up-to-7-65/",
+      "date": "2026-12-03"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "nvidia-retarde-son-rapport-trimestriel-et-signale-des-faibless-20261204",
+  "category": "tech",
+  "kind": "actu",
+  "score": 70,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-04",
+  "event_date": "2026-12-04",
+  "event_label": "4 décembre 2026",
+  "title": "Nvidia retarde son rapport trimestriel et signale des faiblesses importantes de contrôle interne",
+  "dek": "L'action chute d'environ 8 % le 4 décembre, soit près de 280 Md$ de capitalisation en moins.",
+  "brief": "Le groupe a déposé un NT 10-Q auprès de la SEC pour la période close le 25 octobre ; un comité d'audit retire ses précédentes évaluations.",
+  "body": [
+   {
+    "h": null,
+    "p": "Nvidia a déposé le 4 décembre 2026 un formulaire NT 10-Q auprès de la SEC, retardant son rapport pour la période close le 25 octobre ; il prévoit de déposer sous cinq jours. Le groupe dit avoir identifié des faiblesses importantes de contrôle interne de l'information financière, et reconnaît que la direction « n'a pas donné le bon ton »."
+   },
+   {
+    "h": null,
+    "p": "Le conseil avait ouvert le 8 novembre une enquête indépendante sur la relation de Jensen Huang avec un ancien dirigeant de Megaspeed International. L'enquête porte aussi sur des manquements aux règles sur les relations par Huang et l'ancien responsable des ventes Ajay Puri, et sur d'éventuelles violations des contrôles à l'exportation. Le 3 décembre, Nvidia et son comité d'audit ont indiqué qu'on ne devait plus s'appuyer sur les évaluations antérieures du contrôle interne ni sur l'opinion de PwC. L'action a perdu environ 8 % le 4 décembre."
+   }
+  ],
+  "figures": [
+   {
+    "v": "≈ 8 %",
+    "l": "baisse de l'action le 4 déc.",
+    "n": "≈ 280 Md$ de valeur"
+   },
+   {
+    "v": "5 jours",
+    "l": "délai de dépôt supplémentaire",
+    "n": "NT 10-Q"
+   },
+   {
+    "v": "8 nov.",
+    "l": "ouverture de l'enquête indépendante",
+    "n": "conseil"
+   }
+  ],
+  "moka_context": "Une « faiblesse importante » du contrôle interne est un défaut qui pourrait empêcher de prévenir ou détecter une erreur significative dans les comptes.",
+  "why": "Après le retour de Jensen Huang le 23 novembre, ce retard comptable relance les doutes sur la gouvernance. Les conclusions de l'enquête ne sont pas publiées.",
+  "unknowns": [
+   "Les conclusions de l'enquête et l'existence d'une infraction ne sont pas connues.",
+   "La liste complète des faiblesses et la portée des questions d'exportation ne sont pas détaillées."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Nvidia delays its quarterly filing and flags material weaknesses in internal controls",
+    "date": "2026-12-04",
+    "web": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nvidia",
+   "Gouvernance",
+   "SEC",
+   "Comptabilité"
+  ],
+  "entities": [
+   "Nvidia",
+   "Jensen Huang",
+   "Ajay Puri",
+   "Megaspeed International",
+   "PwC",
+   "SEC"
+  ],
+  "cover": {
+   "big": "−8 %",
+   "small": "Nvidia · NT 10-Q"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un NT 10-Q ?",
+    "a": "Un formulaire par lequel une société cotée américaine informe la SEC qu'elle ne pourra pas déposer son rapport trimestriel à temps, et demande un délai."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Nvidia retarde son rapport trimestriel (NT 10-Q).",
+     "Faiblesses importantes de contrôle interne signalées.",
+     "Action en baisse d'environ 8 % le 4 décembre."
+    ],
+    "why": "Un retard comptable qui relance les questions de gouvernance chez Nvidia.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Nvidia a déposé le 4 décembre 2026 un formulaire NT 10-Q auprès de la SEC, retardant son rapport pour la période close le 25 octobre ; il prévoit de déposer sous cinq jours. Le groupe dit avoir identifié des faiblesses importantes de contrôle interne de l'information financière, et reconnaît que la direction « n'a pas donné le bon ton ».",
+       "Le conseil avait ouvert le 8 novembre une enquête indépendante sur la relation de Jensen Huang avec un ancien dirigeant de Megaspeed International. L'enquête porte aussi sur des manquements aux règles sur les relations par Huang et l'ancien responsable des ventes Ajay Puri, et sur d'éventuelles violations des contrôles à l'exportation. Le 3 décembre, Nvidia et son comité d'audit ont indiqué qu'on ne devait plus s'appuyer sur les évaluations antérieures du contrôle interne ni sur l'opinion de PwC. L'action a perdu environ 8 % le 4 décembre."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les conclusions de l'enquête et l'existence d'une infraction ne sont pas connues.",
+     "La liste complète des faiblesses et la portée des questions d'exportation ne sont pas détaillées."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Nvidia delays its quarterly filing and flags material weaknesses in internal controls",
+      "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+      "date": "2026-12-04"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ }
+]

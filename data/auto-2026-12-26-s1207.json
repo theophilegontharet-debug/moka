@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "ifc-et-norfund-apportent-83-2-m-de-dette-a-des-mini-reseaux-so-20261211",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-11",
+  "event_date": "2026-12-11",
+  "event_label": "11 décembre 2026",
+  "title": "IFC et Norfund apportent 83,2 M$ de dette à des mini-réseaux solaires nigérians",
+  "dek": "Deux développeurs retenus en avril, GVE et Darway Coast, visent 315 sites hybrides solaires pour environ 500 000 foyers et entreprises.",
+  "brief": "Le financement s'inscrit dans le programme DARES du Nigeria, soutenu par la Banque mondiale, pour un investissement total d'environ 271 M$.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'IFC et Norfund ont structuré un paquet de dette conjoint de 83,2 M$ pour Green Village Electricity (GVE) et Darway Coast, retenus en avril. Cinq entreprises (GVE, Darway Coast, Prado Power, PriVida Power, StarTimes Energy) prévoient 315 sites de mini-réseaux solaires hybrides pour environ 500 000 foyers et entreprises, soit près de 3 millions de personnes."
+   },
+   {
+    "h": null,
+    "p": "Le dispositif fait partie du programme DARES du Nigeria, soutenu par la Banque mondiale ; il inclut 35,3 M$ de financement concessionnel et environ 271 M$ d'investissements au total. GVE est née en 2009 d'une proposition de trois étudiants de l'université technologique de Owerri ; elle a levé 4,2 M$ (2016-2019), 9,4 M$ (2020-2025) et finalise un tour de 17 M$ en 2026."
+   }
+  ],
+  "figures": [
+   {
+    "v": "83,2 M$",
+    "l": "dette IFC et Norfund",
+    "n": "GVE et Darway Coast"
+   },
+   {
+    "v": "315",
+    "l": "sites de mini-réseaux solaires prévus",
+    "n": "≈ 3 M de personnes"
+   },
+   {
+    "v": "≈ 271 M$",
+    "l": "investissement total",
+    "n": "programme DARES"
+   }
+  ],
+  "moka_context": "Un financement « concessionnel » est offert à des conditions plus douces que celles du marché.",
+  "why": "Les mini-réseaux sont une voie vers l'électrification rapide au Nigeria, mais rien n'indique encore que les sites soient construits.",
+  "unknowns": [
+   "La répartition de la dette par entreprise, les taux et la date de signature ne sont pas publiés.",
+   "On ne sait pas si des sites sont déjà construits."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : IFC and Norfund back Nigerian solar minigrids with $83.2M debt deal",
+    "date": "2026-12-11",
+    "web": "https://dealroom.co/news/181251-ifc-and-norfund-back-nigerian-solar-minigrids-with-83-2m-debt-deal/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "Mini-réseaux",
+   "Solaire",
+   "IFC"
+  ],
+  "entities": [
+   "IFC",
+   "Norfund",
+   "Green Village Electricity",
+   "Darway Coast",
+   "Prado Power",
+   "PriVida Power",
+   "StarTimes Energy",
+   "DARES"
+  ],
+  "cover": {
+   "big": "83,2 M$",
+   "small": "Nigeria · mini-réseaux"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un mini-réseau ?",
+    "a": "Une petite installation de production (ici solaire et batteries) qui alimente en électricité une communauté locale non reliée au réseau national."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "IFC et Norfund : 83,2 M$ de dette pour des mini-réseaux solaires au Nigeria.",
+     "315 sites visés, pour environ 3 M de personnes.",
+     "Programme DARES soutenu par la Banque mondiale."
+    ],
+    "why": "Un coup de pouce financier à l'électrification décentralisée du Nigeria.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "L'IFC et Norfund ont structuré un paquet de dette conjoint de 83,2 M$ pour Green Village Electricity (GVE) et Darway Coast, retenus en avril. Cinq entreprises (GVE, Darway Coast, Prado Power, PriVida Power, StarTimes Energy) prévoient 315 sites de mini-réseaux solaires hybrides pour environ 500 000 foyers et entreprises, soit près de 3 millions de personnes.",
+       "Le dispositif fait partie du programme DARES du Nigeria, soutenu par la Banque mondiale ; il inclut 35,3 M$ de financement concessionnel et environ 271 M$ d'investissements au total. GVE est née en 2009 d'une proposition de trois étudiants de l'université technologique de Owerri ; elle a levé 4,2 M$ (2016-2019), 9,4 M$ (2020-2025) et finalise un tour de 17 M$ en 2026."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La répartition de la dette par entreprise, les taux et la date de signature ne sont pas publiés.",
+     "On ne sait pas si des sites sont déjà construits."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : IFC and Norfund back Nigerian solar minigrids with $83.2M debt deal",
+      "url": "https://dealroom.co/news/181251-ifc-and-norfund-back-nigerian-solar-minigrids-with-83-2m-debt-deal/",
+      "date": "2026-12-11"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "absa-fusionne-ses-deux-banques-tanzaniennes-nbc-reprend-absa-b-20261211",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-11",
+  "event_date": "2026-12-11",
+  "event_label": "11 décembre 2026",
+  "title": "Absa fusionne ses deux banques tanzaniennes : NBC reprend Absa Bank Tanzania",
+  "dek": "L'opération, soumise à l'accord du régulateur, est attendue au second semestre 2027 ; la banque combinée resterait derrière CRDB et NMB.",
+  "brief": "National Bank of Commerce acquiert sa sœur Absa Bank Tanzania : personnel, prêts, dépôts, agences et distributeurs seront transférés.",
+  "body": [
+   {
+    "h": null,
+    "p": "La National Bank of Commerce (NBC) va acquérir Absa Bank Tanzania, sa banque sœur au sein du groupe Absa, ce qui fusionne les deux établissements en Tanzanie. Le personnel, les prêts, les dépôts, les agences et les distributeurs seront transférés. La valeur de l'opération n'est pas indiquée."
+   },
+   {
+    "h": null,
+    "p": "Elle nécessite l'accord du régulateur tanzanien et devrait être achevée au second semestre 2027. Charles Russon, responsable Afrique d'Absa, estime que faire fonctionner deux banques sur un même marché n'a jamais été idéal. Absa a relevé sa participation dans Absa Bank Kenya de 68,5 % à 71,99 % et racheté l'activité de gestion de patrimoine et de détail de Standard Chartered en Ouganda ; le Nigeria et l'Angola sont à l'étude. La banque combinée resterait derrière CRDB et NMB."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2S 2027",
+    "l": "clôture attendue",
+    "n": "sous réserve du régulateur"
+   },
+   {
+    "v": "71,99 %",
+    "l": "part d'Absa dans Absa Bank Kenya",
+    "n": "contre 68,5 %"
+   },
+   {
+    "v": "2",
+    "l": "banques fusionnées en Tanzanie",
+    "n": "NBC + Absa Bank Tanzania"
+   }
+  ],
+  "moka_context": "Une fusion intragroupe n'ajoute pas de clients nouveaux : elle réorganise des activités déjà détenues.",
+  "why": "Absa simplifie ses structures en Afrique de l'Est. La fusion ne change pas le classement : CRDB et NMB restent devant.",
+  "unknowns": [
+   "La valeur de l'opération n'est pas indiquée.",
+   "L'accord du régulateur n'est pas encore obtenu."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Absa to merge its two Tanzanian banks in East Africa scale push",
+    "date": "2026-12-11",
+    "web": "https://dealroom.co/news/181095-absa-to-merge-its-two-tanzanian-banks-in-east-africa-scale-push/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Tanzanie",
+   "Banque",
+   "Fusion",
+   "Absa"
+  ],
+  "entities": [
+   "Absa",
+   "National Bank of Commerce",
+   "Absa Bank Tanzania",
+   "CRDB",
+   "NMB",
+   "Kenny Fihla",
+   "Charles Russon"
+  ],
+  "cover": {
+   "big": "2 → 1",
+   "small": "Absa · Tanzanie"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi fusionner deux banques du même groupe ?",
+    "a": "Pour réduire les coûts (conformité, systèmes, réseau) et gagner en taille et en capital sur un marché."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "NBC reprend Absa Bank Tanzania : fusion des deux banques Absa.",
+     "Clôture attendue au second semestre 2027, après accord du régulateur.",
+     "La banque combinée resterait derrière CRDB et NMB."
+    ],
+    "why": "Une réorganisation de groupe en Tanzanie, sans changement de classement.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La National Bank of Commerce (NBC) va acquérir Absa Bank Tanzania, sa banque sœur au sein du groupe Absa, ce qui fusionne les deux établissements en Tanzanie. Le personnel, les prêts, les dépôts, les agences et les distributeurs seront transférés. La valeur de l'opération n'est pas indiquée.",
+       "Elle nécessite l'accord du régulateur tanzanien et devrait être achevée au second semestre 2027. Charles Russon, responsable Afrique d'Absa, estime que faire fonctionner deux banques sur un même marché n'a jamais été idéal. Absa a relevé sa participation dans Absa Bank Kenya de 68,5 % à 71,99 % et racheté l'activité de gestion de patrimoine et de détail de Standard Chartered en Ouganda ; le Nigeria et l'Angola sont à l'étude. La banque combinée resterait derrière CRDB et NMB."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La valeur de l'opération n'est pas indiquée.",
+     "L'accord du régulateur n'est pas encore obtenu."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Absa to merge its two Tanzanian banks in East Africa scale push",
+      "url": "https://dealroom.co/news/181095-absa-to-merge-its-two-tanzanian-banks-in-east-africa-scale-push/",
+      "date": "2026-12-11"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "l-ifc-apporte-jusqu-a-14-m-a-jumo-pour-le-pret-mobile-au-ghana-20261209",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-12-09",
+  "event_label": "9 décembre 2026",
+  "title": "L'IFC apporte jusqu'à 14 M$ à JUMO pour le prêt mobile au Ghana et en Ouganda",
+  "dek": "La dette finance des véhicules de titrisation : 10 M$ au Ghana (prêt senior et mezzanine) et 4 M$ mezzanine en Ouganda.",
+  "brief": "JUMO, fintech de prêt fondée en 2015 et immatriculée à Maurice, travaille avec des opérateurs mobiles, des banques et des émetteurs de monnaie électronique.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'IFC fournit jusqu'à 14 millions de dollars de dette à JUMO, une fintech de prêt. Au Ghana, jusqu'à 10 M$ (un prêt senior de 5 M$ et un prêt mezzanine de 5 M$) ; en Ouganda, un prêt mezzanine de 4 M$. Les fonds soutiennent des véhicules de titrisation qui financent les prêts mobiles de JUMO."
+   },
+   {
+    "h": null,
+    "p": "La période initiale est de 12 mois, renouvelable jusqu'à trois ans. JUMO attend jusqu'à 200 M$ de prêts et 6,5 millions de prêts (projection, non décaissé). En juin 2024, JUMO avait réalisé une titrisation de monnaie électronique avec Standard Bank en Ouganda."
+   }
+  ],
+  "figures": [
+   {
+    "v": "≤ 14 M$",
+    "l": "dette IFC",
+    "n": "Ghana 10 M$, Ouganda 4 M$"
+   },
+   {
+    "v": "200 M$",
+    "l": "volume de prêts attendu",
+    "n": "projection"
+   },
+   {
+    "v": "6,5 M",
+    "l": "prêts visés",
+    "n": ""
+   }
+  ],
+  "moka_context": "Une titrisation regroupe des prêts dans un véhicule qui émet de la dette à investisseurs, ce qui libère de la capacité pour prêter davantage.",
+  "why": "L'IFC finance une plateforme de microcrédit mobile via des structures de titrisation : l'effet dépendra du volume réellement prêté.",
+  "unknowns": [
+   "Les dates de décaissement, les taux et les tirages réels ne sont pas publiés.",
+   "La valorisation de JUMO et le nom des véhicules ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : JUMO lands up to $14M from IFC to expand mobile lending in Africa",
+    "date": "2026-12-09",
+    "web": "https://dealroom.co/news/180548-jumo-lands-up-to-14m-from-ifc-to-expand-mobile-lending-in-africa/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Fintech",
+   "Prêt mobile",
+   "Ghana",
+   "Ouganda"
+  ],
+  "entities": [
+   "JUMO",
+   "IFC",
+   "Standard Bank"
+  ],
+  "cover": {
+   "big": "14 M$",
+   "small": "JUMO · IFC"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un prêt mezzanine ?",
+    "a": "Un financement intermédiaire entre la dette senior et les fonds propres : plus risqué, il rapporte plus, et est remboursé après la dette senior."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "L'IFC apporte jusqu'à 14 M$ à JUMO (Ghana, Ouganda).",
+     "Dette via des véhicules de titrisation.",
+     "Jusqu'à 200 M$ de prêts attendus (projection)."
+    ],
+    "why": "Un financement de la microfinance mobile par le marché de la dette.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "L'IFC fournit jusqu'à 14 millions de dollars de dette à JUMO, une fintech de prêt. Au Ghana, jusqu'à 10 M$ (un prêt senior de 5 M$ et un prêt mezzanine de 5 M$) ; en Ouganda, un prêt mezzanine de 4 M$. Les fonds soutiennent des véhicules de titrisation qui financent les prêts mobiles de JUMO.",
+       "La période initiale est de 12 mois, renouvelable jusqu'à trois ans. JUMO attend jusqu'à 200 M$ de prêts et 6,5 millions de prêts (projection, non décaissé). En juin 2024, JUMO avait réalisé une titrisation de monnaie électronique avec Standard Bank en Ouganda."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les dates de décaissement, les taux et les tirages réels ne sont pas publiés.",
+     "La valorisation de JUMO et le nom des véhicules ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : JUMO lands up to $14M from IFC to expand mobile lending in Africa",
+      "url": "https://dealroom.co/news/180548-jumo-lands-up-to-14m-from-ifc-to-expand-mobile-lending-in-africa/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "fcmb-signe-40-m-avec-l-ifc-pour-doubler-ses-prets-aux-petites-20261209",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-12-09",
+  "event_label": "9 décembre 2026",
+  "title": "FCMB signe 40 M$ avec l'IFC pour doubler ses prêts aux petites entreprises au Nigeria",
+  "dek": "Objectif : 500 M$ de prêts aux micro et petites entreprises d'ici 2029, dont 154 M$ pour l'agriculture.",
+  "brief": "La banque indique que les PME pèsent 84 % de l'emploi nigérian mais que moins de 5 % d'entre elles accèdent au crédit formel.",
+  "body": [
+   {
+    "h": null,
+    "p": "FCMB a signé un accord de financement de 40 M$ avec l'IFC pour développer ses prêts aux micro, petites et moyennes entreprises du Nigeria, dont les agriculteurs et agro-entreprises. La banque veut doubler ces prêts et atteindre 500 M$ d'ici 2029, dont 154 M$ pour l'agriculture."
+   },
+   {
+    "h": null,
+    "p": "FCMB affirme que les MSME représentent 84 % de l'emploi nigérian mais que moins de 5 % obtiennent un crédit formel. L'IFC attend plus de 90 000 emplois soutenus sur cinq ans. Le financement mélange des ressources du guichet « secteur privé » de l'IDA. FCMB et l'IFC travaillent ensemble depuis 2007, dont une facilité de 50 M$ en 2020. En novembre, l'IFC avait aussi signé un prêt de 50 M$ avec la Bank of Industry."
+   }
+  ],
+  "figures": [
+   {
+    "v": "40 M$",
+    "l": "financement de l'IFC",
+    "n": "blended finance IDA"
+   },
+   {
+    "v": "500 M$",
+    "l": "cible de prêts MSME en 2029",
+    "n": "dont 154 M$ agriculture"
+   },
+   {
+    "v": "90 000",
+    "l": "emplois soutenus attendus",
+    "n": "sur cinq ans"
+   }
+  ],
+  "moka_context": "Le « guichet du secteur privé » de l'IDA (Banque mondiale) partage le risque avec des institutions qui financent des entreprises.",
+  "why": "Le besoin de crédit des petites entreprises nigérianes est très supérieur à l'offre. Les chiffres de 84 % et de 5 % viennent de la banque, non vérifiés ici.",
+  "unknowns": [
+   "Les limites d'emprunt, taux et échéances ne sont pas indiqués.",
+   "Les chiffres d'emploi sont ceux de FCMB et de l'IFC."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : FCMB lands $40M IFC facility to double small business lending in Nigeria",
+    "date": "2026-12-09",
+    "web": "https://dealroom.co/news/180242-fcmb-lands-40m-ifc-facility-to-double-small-business-lending-in-nigeria/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "PME",
+   "IFC",
+   "Banque"
+  ],
+  "entities": [
+   "FCMB",
+   "IFC",
+   "IDA",
+   "Yemisi Edun",
+   "Aliou Maiga",
+   "Bank of Industry"
+  ],
+  "cover": {
+   "big": "40 M$",
+   "small": "FCMB · IFC"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la « blended finance » ?",
+    "a": "Un financement qui combine de l'argent public ou concessionnel et de l'argent privé pour réduire le risque des investisseurs."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "FCMB signe 40 M$ avec l'IFC pour les PME nigérianes.",
+     "Objectif : 500 M$ de prêts MSME d'ici 2029.",
+     "Plus de 90 000 emplois soutenus attendus."
+    ],
+    "why": "Un levier pour le crédit aux PME nigérianes, aux chiffres d'impact déclarés.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "FCMB a signé un accord de financement de 40 M$ avec l'IFC pour développer ses prêts aux micro, petites et moyennes entreprises du Nigeria, dont les agriculteurs et agro-entreprises. La banque veut doubler ces prêts et atteindre 500 M$ d'ici 2029, dont 154 M$ pour l'agriculture.",
+       "FCMB affirme que les MSME représentent 84 % de l'emploi nigérian mais que moins de 5 % obtiennent un crédit formel. L'IFC attend plus de 90 000 emplois soutenus sur cinq ans. Le financement mélange des ressources du guichet « secteur privé » de l'IDA. FCMB et l'IFC travaillent ensemble depuis 2007, dont une facilité de 50 M$ en 2020. En novembre, l'IFC avait aussi signé un prêt de 50 M$ avec la Bank of Industry."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les limites d'emprunt, taux et échéances ne sont pas indiqués.",
+     "Les chiffres d'emploi sont ceux de FCMB et de l'IFC."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : FCMB lands $40M IFC facility to double small business lending in Nigeria",
+      "url": "https://dealroom.co/news/180242-fcmb-lands-40m-ifc-facility-to-double-small-business-lending-in-nigeria/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "quickmart-chaine-de-supermarches-kenyane-s-introduit-a-la-bour-20261209",
+  "category": "capital",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-11-12",
+  "event_label": "12 novembre 2026",
+  "title": "Quickmart, chaîne de supermarchés kényane, s'introduit à la Bourse de Nairobi pour 15 Md KES",
+  "dek": "Le public détient 50 % ; le produit va à l'actionnaire vendeur Sokoni Retail Kenya, pas à l'entreprise.",
+  "brief": "Cotée depuis le 12 novembre 2026, l'entreprise valorisée 30 Md KES a reçu 6 068 demandes pour 18,4 Md KES, soit plus de 20 % au-dessus de l'objectif.",
+  "body": [
+   {
+    "h": null,
+    "p": "Quickmart s'est cotée à la Bourse de Nairobi le 12 novembre 2026. Le public reçoit 50 % pour 15 milliards de shillings (environ 115 M$) : 2 milliards d'actions existantes à 7,50 KES, ce qui valorise l'entreprise à 30 Md KES. Le produit revient à l'actionnaire vendeur, Sokoni Retail Kenya, non à Quickmart."
+   },
+   {
+    "h": null,
+    "p": "La demande a atteint 6 068 demandes pour 18,4 Md KES, plus de 20 % au-dessus de l'objectif. Adenia Partners, qui avait monté la fusion Quickmart-Tumaini en 2019, garde une participation. Les investisseurs de référence sont l'IFC, 337 Frontier, RWC Asset Management et le programme britannique Mobilist (1,94 Md KES, environ 13 %)."
+   },
+   {
+    "h": null,
+    "p": "La chaîne compte 72 magasins dans 16 des 47 comtés, environ cinq millions de transactions par mois et un EBITDA ajusté 2026 prévu de 6,6 Md KES. Avec Naivas et Carrefour, elle représenterait environ 60 % de la grande distribution formelle."
+   }
+  ],
+  "figures": [
+   {
+    "v": "15 Md KES",
+    "l": "offre au public",
+    "n": "≈ 115 M$, 50 % du capital"
+   },
+   {
+    "v": "18,4 Md KES",
+    "l": "demande reçue",
+    "n": "6 068 demandes"
+   },
+   {
+    "v": "72",
+    "l": "magasins",
+    "n": "16 comtés sur 47"
+   }
+  ],
+  "moka_context": "L'EBITDA est un indicateur de résultat avant intérêts, impôts et amortissements.",
+  "why": "Une introduction sans capital frais pour l'entreprise : elle donne de la liquidité aux actionnaires vendeurs. La sursouscription est modeste.",
+  "unknowns": [
+   "Le chiffre d'affaires, le bénéfice et la dette ne sont pas publiés.",
+   "Le cours du premier jour et le code boursier ne sont pas indiqués.",
+   "La participation restante d'Adenia n'est pas précisée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Quickmart's $115M IPO hands public investors half of Kenyan chain",
+    "date": "2026-12-09",
+    "web": "https://dealroom.co/news/180236-quickmart-s-115m-ipo-hands-public-investors-half-of-kenyan-chain/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Kenya",
+   "IPO",
+   "Distribution",
+   "Nairobi"
+  ],
+  "entities": [
+   "Quickmart",
+   "Sokoni Retail Kenya",
+   "Adenia Partners",
+   "IFC",
+   "337 Frontier",
+   "RWC",
+   "Mobilist",
+   "Naivas",
+   "Carrefour"
+  ],
+  "cover": {
+   "big": "15 Md KES",
+   "small": "Quickmart"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un « investisseur de référence » ?",
+    "a": "Un investisseur important qui s'engage à acheter une grande part d'une introduction en Bourse avant l'ouverture au public."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Quickmart cotée à Nairobi, 15 Md KES pour 50 % du capital.",
+     "Produit pour l'actionnaire vendeur, pas pour l'entreprise.",
+     "72 magasins, EBITDA 2026 prévu de 6,6 Md KES."
+    ],
+    "why": "Une introduction de distribution kényane portée par la vente d'actions existantes.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Quickmart s'est cotée à la Bourse de Nairobi le 12 novembre 2026. Le public reçoit 50 % pour 15 milliards de shillings (environ 115 M$) : 2 milliards d'actions existantes à 7,50 KES, ce qui valorise l'entreprise à 30 Md KES. Le produit revient à l'actionnaire vendeur, Sokoni Retail Kenya, non à Quickmart.",
+       "La demande a atteint 6 068 demandes pour 18,4 Md KES, plus de 20 % au-dessus de l'objectif. Adenia Partners, qui avait monté la fusion Quickmart-Tumaini en 2019, garde une participation. Les investisseurs de référence sont l'IFC, 337 Frontier, RWC Asset Management et le programme britannique Mobilist (1,94 Md KES, environ 13 %).",
+       "La chaîne compte 72 magasins dans 16 des 47 comtés, environ cinq millions de transactions par mois et un EBITDA ajusté 2026 prévu de 6,6 Md KES. Avec Naivas et Carrefour, elle représenterait environ 60 % de la grande distribution formelle."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le chiffre d'affaires, le bénéfice et la dette ne sont pas publiés.",
+     "Le cours du premier jour et le code boursier ne sont pas indiqués.",
+     "La participation restante d'Adenia n'est pas précisée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Quickmart's $115M IPO hands public investors half of Kenyan chain",
+      "url": "https://dealroom.co/news/180236-quickmart-s-115m-ipo-hands-public-investors-half-of-kenyan-chain/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "atlas-capital-private-equity-maroc-atteint-un-premier-closing-20261208",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "Atlas Capital Private Equity (Maroc) atteint un premier closing de 66,6 M$ pour son fonds inaugural",
+  "dek": "114Fund I vise 1,2 Md MAD d'ici un closing final prévu au premier trimestre 2028.",
+  "brief": "Le fonds généraliste cible les PME et entreprises moyennes marocaines, en capital-croissance et en transmission.",
+  "body": [
+   {
+    "h": null,
+    "p": "Atlas Capital Private Equity, branche de capital-investissement de la banque d'investissement marocaine Atlas Capital, a atteint en novembre 2026 un premier closing de 677 millions de dirhams (66,6 M$) pour son premier fonds, 114Fund I. L'objectif est de 1,2 Md MAD (118,1 M$), avec un closing final prévu au premier trimestre 2028."
+   },
+   {
+    "h": null,
+    "p": "Le fonds, généraliste, cible les PME et entreprises moyennes marocaines, en capital-croissance et en transmission, par des prises de participation minoritaires ou majoritaires, avec des tickets de 80 à 240 M MAD (7,9 à 23,6 M$). Khaoula Ramdi est associée gérante. La source cite une remarque du FMI selon laquelle la plupart des entreprises marocaines s'autofinancent."
+   }
+  ],
+  "figures": [
+   {
+    "v": "677 M MAD",
+    "l": "premier closing",
+    "n": "≈ 66,6 M$"
+   },
+   {
+    "v": "1,2 Md MAD",
+    "l": "objectif final",
+    "n": "closing prévu au T1 2028"
+   },
+   {
+    "v": "80–240 M MAD",
+    "l": "ticket par société",
+    "n": "≈ 7,9–23,6 M$"
+   }
+  ],
+  "moka_context": "Un fonds « généraliste » investit dans plusieurs secteurs sans spécialisation.",
+  "why": "Un nouveau gestionnaire marocain vise les PME qui s'autofinancent. L'horizon du closing final, début 2028, est lointain.",
+  "unknowns": [
+   "L'identité et le nombre d'investisseurs, les frais et le nombre de sociétés visées ne sont pas communiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Morocco's Atlas Capital hits $66.6M first close for debut PE fund",
+    "date": "2026-12-08",
+    "web": "https://dealroom.co/news/180049-morocco-s-atlas-capital-hits-66-6m-first-close-for-debut-pe-fund/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "Private equity",
+   "Premier closing"
+  ],
+  "entities": [
+   "Atlas Capital",
+   "114Fund I",
+   "Khaoula Ramdi"
+  ],
+  "cover": {
+   "big": "66,6 M$",
+   "small": "Atlas Capital PE"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le capital de transmission ?",
+    "a": "Un financement qui aide le propriétaire d'une entreprise familiale à passer le relais, souvent par la vente d'une partie de ses parts."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Atlas Capital PE : premier closing de 677 M MAD (66,6 M$).",
+     "Objectif 1,2 Md MAD, closing final au T1 2028.",
+     "Cible : PME et entreprises moyennes marocaines."
+    ],
+    "why": "Un premier fonds de capital-investissement marocain à fort besoin de levée.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Atlas Capital Private Equity, branche de capital-investissement de la banque d'investissement marocaine Atlas Capital, a atteint en novembre 2026 un premier closing de 677 millions de dirhams (66,6 M$) pour son premier fonds, 114Fund I. L'objectif est de 1,2 Md MAD (118,1 M$), avec un closing final prévu au premier trimestre 2028.",
+       "Le fonds, généraliste, cible les PME et entreprises moyennes marocaines, en capital-croissance et en transmission, par des prises de participation minoritaires ou majoritaires, avec des tickets de 80 à 240 M MAD (7,9 à 23,6 M$). Khaoula Ramdi est associée gérante. La source cite une remarque du FMI selon laquelle la plupart des entreprises marocaines s'autofinancent."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "L'identité et le nombre d'investisseurs, les frais et le nombre de sociétés visées ne sont pas communiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Morocco's Atlas Capital hits $66.6M first close for debut PE fund",
+      "url": "https://dealroom.co/news/180049-morocco-s-atlas-capital-hits-66-6m-first-close-for-debut-pe-fund/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "afc-prend-le-controle-de-gridworks-developpeur-de-reseaux-elec-20261208",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "AFC prend le contrôle de Gridworks, développeur de réseaux électriques africains, avec 306 M$",
+  "dek": "L'Africa Finance Corporation et sa filiale deviennent actionnaires majoritaires conjoints ; la BII, fondatrice de Gridworks en 2019, garde une part minoritaire importante.",
+  "brief": "Jusqu'à 75 M$ proviennent du fonds climatique d'infrastructures d'AFC Capital Partners, un véhicule de 750 M$ ancré par le Fonds vert pour le climat.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'Africa Finance Corporation (AFC) et sa filiale AFC Capital Partners ont investi 306 M$ dans Gridworks, plateforme de réseaux électriques fondée en 2019 par British International Investment (BII). AFC et AFC Capital Partners deviennent actionnaires majoritaires conjoints ; la BII garde une participation minoritaire importante."
+   },
+   {
+    "h": null,
+    "p": "Jusqu'à 75 M$ viennent de l'Infrastructure Climate Resilient Fund, véhicule de 750 M$ ancré par le Fonds vert pour le climat. Gridworks a bouclé le financement du poste électrique d'Amari en Ouganda (50 M$) et avance des projets au Mozambique et au Burundi."
+   }
+  ],
+  "figures": [
+   {
+    "v": "306 M$",
+    "l": "investissement de l'AFC",
+    "n": "dont ≤ 75 M$ du fonds climat"
+   },
+   {
+    "v": "750 M$",
+    "l": "taille du fonds climat de l'AFC",
+    "n": "ancré par le Fonds vert"
+   },
+   {
+    "v": "2019",
+    "l": "fondation de Gridworks",
+    "n": "par la BII"
+   }
+  ],
+  "moka_context": "Un « actionnaire majoritaire conjoint » signifie que deux entités détiennent ensemble la majorité, sans qu'aucune ne la détienne seule.",
+  "why": "Les réseaux de transport sont un goulot d'étranglement de l'électrification africaine. L'AFC, banque panafricaine, remplace en partie la BII comme actionnaire principal.",
+  "unknowns": [
+   "Le pourcentage exact, la valorisation et la répartition des 306 M$ ne sont pas publiés.",
+   "Conditions, autorisations et calendrier de clôture ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : AFC takes majority stake in Africa grid developer Gridworks in $306M deal",
+    "date": "2026-12-08",
+    "web": "https://dealroom.co/news/179858-afc-takes-majority-stake-in-africa-grid-developer-gridworks-in-306m-deal/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Réseaux électriques",
+   "AFC",
+   "BII",
+   "Infrastructures"
+  ],
+  "entities": [
+   "Africa Finance Corporation",
+   "AFC Capital Partners",
+   "Gridworks",
+   "British International Investment",
+   "Leslie Maasdorp",
+   "Samaila Zubairu"
+  ],
+  "cover": {
+   "big": "306 M$",
+   "small": "AFC · Gridworks"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un poste électrique ?",
+    "a": "Une installation qui transforme et répartit l'électricité entre lignes à tension différente."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "L'AFC investit 306 M$ pour contrôler Gridworks avec sa filiale.",
+     "La BII garde un minoritaire important.",
+     "Projets en Ouganda, au Mozambique et au Burundi."
+    ],
+    "why": "Un acteur panafricain prend la main sur un développeur de réseaux.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "L'Africa Finance Corporation (AFC) et sa filiale AFC Capital Partners ont investi 306 M$ dans Gridworks, plateforme de réseaux électriques fondée en 2019 par British International Investment (BII). AFC et AFC Capital Partners deviennent actionnaires majoritaires conjoints ; la BII garde une participation minoritaire importante.",
+       "Jusqu'à 75 M$ viennent de l'Infrastructure Climate Resilient Fund, véhicule de 750 M$ ancré par le Fonds vert pour le climat. Gridworks a bouclé le financement du poste électrique d'Amari en Ouganda (50 M$) et avance des projets au Mozambique et au Burundi."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le pourcentage exact, la valorisation et la répartition des 306 M$ ne sont pas publiés.",
+     "Conditions, autorisations et calendrier de clôture ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : AFC takes majority stake in Africa grid developer Gridworks in $306M deal",
+      "url": "https://dealroom.co/news/179858-afc-takes-majority-stake-in-africa-grid-developer-gridworks-in-306m-deal/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "firstrand-liste-la-premiere-obligation-de-transition-d-afrique-20261208",
+  "category": "capital",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "FirstRand liste la première obligation de transition d'Afrique sur la JSE",
+  "dek": "Le segment « transition » de la Bourse de Johannesbourg accueille son premier titre ; Rand Merchant Bank a structuré l'opération.",
+  "brief": "FirstRand a émis 2,524 Md ZAR en trois tranches en novembre 2026 ; la source ne précise pas clairement si c'est la même obligation.",
+  "body": [
+   {
+    "h": null,
+    "p": "Rand Merchant Bank (RMB) a structuré la première obligation de transition de FirstRand, cotée sur le segment « transition » du marché des taux de la JSE, présentée comme la première d'Afrique et la première cotation de ce segment. FirstRand a émis 2,524 milliards de rands en trois tranches en novembre 2026 ; la source ne dit pas clairement si c'est la même obligation."
+   },
+   {
+    "h": null,
+    "p": "Les fonds iront à l'énergie, aux mines et à la pétrochimie, en Afrique du Sud et sur le continent, pour des actifs dont les bénéfices en gaz à effet de serre sont quantifiés. Le reporting est annuel, avec une assurance externe limitée jusqu'à l'allocation complète. L'Afrique du Sud vise la neutralité carbone en 2050 ; ses actions d'atténuation 2026-2035 exigeraient 3 500 Md ZAR."
+   }
+  ],
+  "figures": [
+   {
+    "v": "2,524 Md ZAR",
+    "l": "émis en novembre 2026",
+    "n": "trois tranches"
+   },
+   {
+    "v": "3 500 Md ZAR",
+    "l": "besoin d'atténuation 2026-2035",
+    "n": "estimation sud-africaine"
+   },
+   {
+    "v": "1re",
+    "l": "obligation de transition d'Afrique",
+    "n": "selon la source"
+   }
+  ],
+  "moka_context": "Le « reporting d'impact » mesure les bénéfices environnementaux obtenus avec l'argent levé.",
+  "why": "Une obligation de « transition » finance la décarbonation de secteurs lourds, y compris des actifs encore fossiles. C'est un marché récent, aux critères discutés.",
+  "unknowns": [
+   "La taille de cette cotation, son échéance, son taux et la date de cotation ne sont pas précisés.",
+   "Les actifs éligibles ne sont pas nommés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : FirstRand lists Africa's first transition bond on the JSE",
+    "date": "2026-12-08",
+    "web": "https://dealroom.co/news/179830-firstrand-lists-africa-s-first-transition-bond-on-the-jse/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Afrique du Sud",
+   "Obligations",
+   "Transition",
+   "JSE"
+  ],
+  "entities": [
+   "FirstRand",
+   "Rand Merchant Bank",
+   "JSE",
+   "British International Investment"
+  ],
+  "cover": {
+   "big": "1re",
+   "small": "Obligation de transition"
+  },
+  "explain": [
+   {
+    "q": "En quoi une obligation de transition diffère-t-elle d'une obligation verte ?",
+    "a": "Elle finance la décarbonation de secteurs très émetteurs (mines, pétrochimie) et pas seulement des actifs déjà verts."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "FirstRand liste la première obligation de transition d'Afrique à la JSE.",
+     "2,524 Md ZAR émis en novembre (trois tranches).",
+     "Fonds pour l'énergie, les mines et la pétrochimie."
+    ],
+    "why": "Un nouveau compartiment de la finance climatique africaine.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Rand Merchant Bank (RMB) a structuré la première obligation de transition de FirstRand, cotée sur le segment « transition » du marché des taux de la JSE, présentée comme la première d'Afrique et la première cotation de ce segment. FirstRand a émis 2,524 milliards de rands en trois tranches en novembre 2026 ; la source ne dit pas clairement si c'est la même obligation.",
+       "Les fonds iront à l'énergie, aux mines et à la pétrochimie, en Afrique du Sud et sur le continent, pour des actifs dont les bénéfices en gaz à effet de serre sont quantifiés. Le reporting est annuel, avec une assurance externe limitée jusqu'à l'allocation complète. L'Afrique du Sud vise la neutralité carbone en 2050 ; ses actions d'atténuation 2026-2035 exigeraient 3 500 Md ZAR."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La taille de cette cotation, son échéance, son taux et la date de cotation ne sont pas précisés.",
+     "Les actifs éligibles ne sont pas nommés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : FirstRand lists Africa's first transition bond on the JSE",
+      "url": "https://dealroom.co/news/179830-firstrand-lists-africa-s-first-transition-bond-on-the-jse/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "sonatel-prend-35-de-comium-gambia-et-vise-le-controle-total-20261208",
+  "category": "tech",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "Sonatel prend 35 % de Comium Gambia et vise le contrôle total",
+  "dek": "Annoncé le 7 décembre à Banjul, le rachat serait le sixième marché ouest-africain de Sonatel ; les régulateurs n'ont pas encore statué.",
+  "brief": "Sonatel, partenaire d'Orange en Afrique de l'Ouest, achète 35 % de Comium Gambia à Monty Mobile, qui gère l'opérateur depuis 2021.",
+  "body": [
+   {
+    "h": null,
+    "p": "Sonatel (Dakar), partenaire d'Orange en Afrique de l'Ouest, a acquis 35 % de Comium Gambia Ltd, selon une annonce faite le 7 décembre 2026 à Banjul. L'autre partie est Monty Mobile (Londres), qui gère Comium depuis 2021. Le prix et le calendrier d'une prise de contrôle totale ne sont pas indiqués."
+   },
+   {
+    "h": null,
+    "p": "Sonatel revendique plus de 40,3 millions de clients et 3,2 Md$ de chiffre d'affaires en 2025 (+8,3 %). Sur neuf mois en 2026, le chiffre d'affaires atteint 1 583 Md FCFA (environ 2,74 Md$, +10,5 %), avec 231,5 Md FCFA investis. La Gambie serait son sixième marché ouest-africain. Elle promet 300 Gbit/s de capacité internationale et un Orange Digital Center à Banjul pour former 5 000 jeunes par an."
+   }
+  ],
+  "figures": [
+   {
+    "v": "35 %",
+    "l": "part acquise dans Comium Gambia",
+    "n": ""
+   },
+   {
+    "v": "40,3 M+",
+    "l": "clients de Sonatel",
+    "n": ""
+   },
+   {
+    "v": "3,2 Md$",
+    "l": "chiffre d'affaires 2025",
+    "n": "+8,3 %"
+   }
+  ],
+  "moka_context": "Un « contrôle total » signifie 100 % du capital ; la source n'en donne pas la date.",
+  "why": "Sonatel étend son empreinte régionale. Le régulateur gambien n'a pas encore décidé, et le prix n'est pas public.",
+  "unknowns": [
+   "Le prix, le calendrier du contrôle total et les investissements réseau ne sont pas indiqués.",
+   "Aucune décision du régulateur gambien n'est annoncée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Sonatel buys 35% of Gambia's Comium, eyes full control",
+    "date": "2026-12-08",
+    "web": "https://dealroom.co/news/179819-sonatel-buys-35-of-gambia-s-comium-eyes-full-control/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Télécoms",
+   "Gambie",
+   "Sonatel",
+   "Orange"
+  ],
+  "entities": [
+   "Sonatel",
+   "Orange",
+   "Comium Gambia",
+   "Monty Mobile"
+  ],
+  "cover": {
+   "big": "35 %",
+   "small": "Sonatel · Comium"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi Sonatel s'étend-elle ?",
+    "a": "Les petits marchés voisins offrent des clients de plus à moindre coût et permettent de mutualiser réseau et services."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Sonatel achète 35 % de Comium Gambia.",
+     "Objectif : le contrôle total, sans calendrier public.",
+     "Pas de décision du régulateur à ce jour."
+    ],
+    "why": "Une expansion télécoms régionale qui attend le feu vert gambien.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Sonatel (Dakar), partenaire d'Orange en Afrique de l'Ouest, a acquis 35 % de Comium Gambia Ltd, selon une annonce faite le 7 décembre 2026 à Banjul. L'autre partie est Monty Mobile (Londres), qui gère Comium depuis 2021. Le prix et le calendrier d'une prise de contrôle totale ne sont pas indiqués.",
+       "Sonatel revendique plus de 40,3 millions de clients et 3,2 Md$ de chiffre d'affaires en 2025 (+8,3 %). Sur neuf mois en 2026, le chiffre d'affaires atteint 1 583 Md FCFA (environ 2,74 Md$, +10,5 %), avec 231,5 Md FCFA investis. La Gambie serait son sixième marché ouest-africain. Elle promet 300 Gbit/s de capacité internationale et un Orange Digital Center à Banjul pour former 5 000 jeunes par an."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix, le calendrier du contrôle total et les investissements réseau ne sont pas indiqués.",
+     "Aucune décision du régulateur gambien n'est annoncée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Sonatel buys 35% of Gambia's Comium, eyes full control",
+      "url": "https://dealroom.co/news/179819-sonatel-buys-35-of-gambia-s-comium-eyes-full-control/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-fed-releve-son-taux-a-44-25-et-prevoit-au-moins-deux-autres-20261209",
+  "category": "monde",
+  "kind": "actu",
+  "score": 72,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-09",
+  "event_date": "2026-12-09",
+  "event_label": "9 décembre 2026",
+  "title": "La Fed relève son taux à 4–4,25 % et prévoit au moins deux autres hausses en 2027",
+  "dek": "Deuxième hausse en trois mois, décidée à l'unanimité ; le président Trump réclame une baisse « géante ».",
+  "brief": "Les projections montrent une hausse d'au moins un demi-point supplémentaire d'ici fin 2027 ; l'inflation est jugée « élevée ».",
+  "body": [
+   {
+    "h": null,
+    "p": "La Réserve fédérale a relevé son taux directeur d'un quart de point, à 4–4,25 %, mercredi 9 décembre 2026. C'est la deuxième hausse en trois mois, approuvée à l'unanimité par le FOMC. Elle signale au moins deux hausses de plus en 2027 : ses projections montrent un taux en hausse d'au moins un demi-point d'ici fin 2027. Huit officiels sur dix-huit anticipent un troisième quart de point."
+   },
+   {
+    "h": null,
+    "p": "Les marchés (CME FedWatch) voient environ deux chances sur trois d'une nouvelle hausse en janvier. L'inflation est au-dessus de la cible de 2 % depuis plus de cinq ans et dépasse désormais la cible de plus d'un point. Donald Trump a réclamé une baisse « géante » et écrit directement au conseil des gouverneurs ; le président de la Fed, Kevin Warsh, dit ne pas avoir reçu le courriel mais s'entretenir régulièrement avec lui. Reuters a rapporté que les obligations liées à l'IA ont reculé depuis octobre."
+   }
+  ],
+  "figures": [
+   {
+    "v": "4–4,25 %",
+    "l": "taux directeur",
+    "n": "+0,25 pt, unanime"
+   },
+   {
+    "v": "≥ 2",
+    "l": "hausses supplémentaires attendues en 2027",
+    "n": "signal de la Fed"
+   },
+   {
+    "v": "≈ 2/3",
+    "l": "probabilité d'une hausse en janvier",
+    "n": "CME FedWatch"
+   }
+  ],
+  "moka_context": "Le « dot plot » montre où chaque membre du FOMC voit le taux dans les années à venir.",
+  "why": "Un resserrement monétaire américain pèse sur les pays africains endettés en dollars et sur le financement de l'IA. Le chiffre d'inflation exact n'est pas cité.",
+  "unknowns": [
+   "Le taux d'inflation exact et la date de la réunion de janvier ne sont pas indiqués.",
+   "La date et le contenu du courriel présidentiel ne sont pas connus."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Fed hikes to 4.25%, flags more 2027 rises, a headwind for AI debt",
+    "date": "2026-12-09",
+    "web": "https://dealroom.co/news/180531-fed-hikes-to-4-25-flags-more-2027-rises-a-headwind-for-ai-debt/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Fed",
+   "Taux",
+   "Inflation",
+   "Dollar"
+  ],
+  "entities": [
+   "Réserve fédérale",
+   "Kevin Warsh",
+   "Donald Trump",
+   "FOMC"
+  ],
+  "cover": {
+   "big": "4,25 %",
+   "small": "Fed"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi une hausse américaine touche-t-elle l'Afrique ?",
+    "a": "Des taux américains plus élevés renchérissent les emprunts en dollars et attirent les capitaux vers les États-Unis, ce qui peut affaiblir les monnaies africaines."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La Fed relève son taux à 4–4,25 % (unanime).",
+     "Au moins deux autres hausses signalées pour 2027.",
+     "Trump réclame une baisse « géante »."
+    ],
+    "why": "Un cycle de hausses qui se prolonge, avec des conséquences pour les pays emprunteurs en dollars.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Réserve fédérale a relevé son taux directeur d'un quart de point, à 4–4,25 %, mercredi 9 décembre 2026. C'est la deuxième hausse en trois mois, approuvée à l'unanimité par le FOMC. Elle signale au moins deux hausses de plus en 2027 : ses projections montrent un taux en hausse d'au moins un demi-point d'ici fin 2027. Huit officiels sur dix-huit anticipent un troisième quart de point.",
+       "Les marchés (CME FedWatch) voient environ deux chances sur trois d'une nouvelle hausse en janvier. L'inflation est au-dessus de la cible de 2 % depuis plus de cinq ans et dépasse désormais la cible de plus d'un point. Donald Trump a réclamé une baisse « géante » et écrit directement au conseil des gouverneurs ; le président de la Fed, Kevin Warsh, dit ne pas avoir reçu le courriel mais s'entretenir régulièrement avec lui. Reuters a rapporté que les obligations liées à l'IA ont reculé depuis octobre."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux d'inflation exact et la date de la réunion de janvier ne sont pas indiqués.",
+     "La date et le contenu du courriel présidentiel ne sont pas connus."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Fed hikes to 4.25%, flags more 2027 rises, a headwind for AI debt",
+      "url": "https://dealroom.co/news/180531-fed-hikes-to-4-25-flags-more-2027-rises-a-headwind-for-ai-debt/",
+      "date": "2026-12-09"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "mutandis-rachete-enosis-maroc-pour-153-m-et-passe-a-100-du-cap-20261208",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-08",
+  "event_date": "2026-12-08",
+  "event_label": "8 décembre 2026",
+  "title": "Mutandis rachète Enosis (Maroc) pour 153 M$ et passe à 100 % du capital",
+  "dek": "Les marques Mio et Zen rejoignent Magix, Maxis et Vitaïa ; paiement et transfert attendus mi-décembre.",
+  "brief": "Le groupe coté à Casablanca, fondé par Adil Douiri, achète le fabricant d'hygiène du foyer d'Anwar Radi ; le Conseil de la concurrence a donné son feu vert le 5 novembre.",
+  "body": [
+   {
+    "h": null,
+    "p": "Mutandis, groupe de biens de consommation coté à Casablanca et fondé par Adil Douiri, a signé l'accord définitif pour acheter 100 % d'Enosis et de ses filiales pour 153 millions de dollars. Enosis, fondée par Anwar Radi, possède les marques Mio et Zen ; Mutandis détient notamment Magix, Maxis et Vitaïa. Le paiement et le transfert de propriété sont attendus mi-décembre 2026."
+   },
+   {
+    "h": null,
+    "p": "Les discussions avaient été annoncées le 7 septembre, avec une lettre d'intention pour une participation majoritaire à une valorisation de 1,7 Md MAD ; le Conseil de la concurrence marocain a autorisé l'opération le 5 novembre. Enosis apporterait environ 150 M MAD d'EBITDA avant synergies, soit un prix d'environ 10,3 fois ce chiffre. Les deux groupes exploitent des sites à Berrechid et Jorf Lasfar."
+   }
+  ],
+  "figures": [
+   {
+    "v": "153 M$",
+    "l": "prix pour 100 %",
+    "n": "Enosis"
+   },
+   {
+    "v": "≈ 10,3 ×",
+    "l": "multiple d'EBITDA",
+    "n": "≈ 150 M MAD"
+   },
+   {
+    "v": "5 nov.",
+    "l": "feu vert du Conseil de la concurrence",
+    "n": ""
+   }
+  ],
+  "moka_context": "Les « synergies » sont les économies attendues en combinant deux entreprises (achats, usines, distribution).",
+  "why": "Consolidation d'un marché marocain de l'hygiène du foyer. Les comptes d'Enosis (chiffre d'affaires, dette) ne sont pas publiés.",
+  "unknowns": [
+   "Le chiffre d'affaires, la dette et les synergies ne sont pas indiqués.",
+   "Les vendeurs autres que le fondateur ne sont pas détaillés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Mutandis buys Morocco's Enosis for $153M in full detergent buyout",
+    "date": "2026-12-08",
+    "web": "https://dealroom.co/news/179925-mutandis-buys-morocco-s-enosis-for-153m-in-full-detergent-buyout/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "Consommation",
+   "M&A"
+  ],
+  "entities": [
+   "Mutandis",
+   "Enosis",
+   "Adil Douiri",
+   "Anwar Radi",
+   "Conseil de la concurrence (Maroc)"
+  ],
+  "cover": {
+   "big": "153 M$",
+   "small": "Mutandis · Enosis"
+  },
+  "explain": [
+   {
+    "q": "Que signifie un multiple de 10,3 fois l'EBITDA ?",
+    "a": "Le prix payé équivaut à environ dix ans et demi du résultat d'exploitation avant amortissements : un repère de valorisation."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Mutandis achète 100 % d'Enosis pour 153 M$.",
+     "Marques Mio et Zen rejoignent Magix, Maxis, Vitaïa.",
+     "Transfert attendu mi-décembre."
+    ],
+    "why": "Une consolidation marocaine validée par le régulateur de la concurrence.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Mutandis, groupe de biens de consommation coté à Casablanca et fondé par Adil Douiri, a signé l'accord définitif pour acheter 100 % d'Enosis et de ses filiales pour 153 millions de dollars. Enosis, fondée par Anwar Radi, possède les marques Mio et Zen ; Mutandis détient notamment Magix, Maxis et Vitaïa. Le paiement et le transfert de propriété sont attendus mi-décembre 2026.",
+       "Les discussions avaient été annoncées le 7 septembre, avec une lettre d'intention pour une participation majoritaire à une valorisation de 1,7 Md MAD ; le Conseil de la concurrence marocain a autorisé l'opération le 5 novembre. Enosis apporterait environ 150 M MAD d'EBITDA avant synergies, soit un prix d'environ 10,3 fois ce chiffre. Les deux groupes exploitent des sites à Berrechid et Jorf Lasfar."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le chiffre d'affaires, la dette et les synergies ne sont pas indiqués.",
+     "Les vendeurs autres que le fondateur ne sont pas détaillés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Mutandis buys Morocco's Enosis for $153M in full detergent buyout",
+      "url": "https://dealroom.co/news/179925-mutandis-buys-morocco-s-enosis-for-153m-in-full-detergent-buyout/",
+      "date": "2026-12-08"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bei-accorde-25-m-a-nmb-bank-zimbabwe-pour-financer-l-agricu-20261210",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 56,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-10",
+  "event_date": "2026-12-10",
+  "event_label": "10 décembre 2026",
+  "title": "La BEI accorde 25 M$ à NMB Bank (Zimbabwe) pour financer l'agriculture",
+  "dek": "Dix ans de maturité ; 7,5 M$ réservés aux énergies renouvelables agricoles, dont le solaire et l'irrigation.",
+  "brief": "NMB Bank reprêtera aux PME et entreprises de taille intermédiaire, notamment dans l'horticulture et les céréales.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Banque européenne d'investissement a ouvert à NMB Bank, au Zimbabwe, une ligne de dette de 25 millions de dollars sur dix ans pour financer l'agro-industrie, avec un accent sur l'horticulture et les céréales. 7,5 M$ sont réservés aux énergies renouvelables agricoles (production solaire et irrigation solaire). NMB reprêtera aux PME et aux entreprises de taille intermédiaire."
+   },
+   {
+    "h": null,
+    "p": "La ligne étend celle de 2022 (12,9 M$ sur sept ans). Le Zimbabwe devait 433 M$ à la BEI en septembre 2026, avec un objectif de règlement en mars 2027."
+   }
+  ],
+  "figures": [
+   {
+    "v": "25 M$",
+    "l": "ligne de dette sur 10 ans",
+    "n": "BEI · NMB Bank"
+   },
+   {
+    "v": "7,5 M$",
+    "l": "réservés aux énergies renouvelables",
+    "n": "solaire, irrigation"
+   },
+   {
+    "v": "433 M$",
+    "l": "arriérés du Zimbabwe envers la BEI",
+    "n": "sept. 2026"
+   }
+  ],
+  "moka_context": "Les « arriérés » sont des échéances de dette non payées par l'État.",
+  "why": "La BEI prête au secteur privé zimbabwéen malgré des arriérés publics à son égard : ces financements passent par une banque privée.",
+  "unknowns": [
+   "Taux, date de signature et calendrier de décaissement ne sont pas indiqués.",
+   "Le programme horticole européen associé n'est pas nommé."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EIB extends US$25 million line to NMB Bank for Zimbabwe agri-finance",
+    "date": "2026-12-10",
+    "web": "https://dealroom.co/news/180642-eib-extends-us-25-million-line-to-nmb-bank-for-zimbabwe-agri-finance/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Zimbabwe",
+   "Agriculture",
+   "BEI"
+  ],
+  "entities": [
+   "BEI",
+   "NMB Bank"
+  ],
+  "cover": {
+   "big": "25 M$",
+   "small": "BEI · NMB"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi la BEI prête-t-elle à une banque privée ?",
+    "a": "Parce qu'une banque locale connaît ses clients : elle reprête à de nombreuses PME qu'une grande institution ne pourrait pas financer une à une."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BEI accorde 25 M$ à NMB Bank pour l'agriculture zimbabwéenne.",
+     "7,5 M$ pour le solaire et l'irrigation.",
+     "Le Zimbabwe doit 433 M$ à la BEI (sept. 2026)."
+    ],
+    "why": "Une ligne agricole privée malgré des arriérés publics envers la BEI.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Banque européenne d'investissement a ouvert à NMB Bank, au Zimbabwe, une ligne de dette de 25 millions de dollars sur dix ans pour financer l'agro-industrie, avec un accent sur l'horticulture et les céréales. 7,5 M$ sont réservés aux énergies renouvelables agricoles (production solaire et irrigation solaire). NMB reprêtera aux PME et aux entreprises de taille intermédiaire.",
+       "La ligne étend celle de 2022 (12,9 M$ sur sept ans). Le Zimbabwe devait 433 M$ à la BEI en septembre 2026, avec un objectif de règlement en mars 2027."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, date de signature et calendrier de décaissement ne sont pas indiqués.",
+     "Le programme horticole européen associé n'est pas nommé."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EIB extends US$25 million line to NMB Bank for Zimbabwe agri-finance",
+      "url": "https://dealroom.co/news/180642-eib-extends-us-25-million-line-to-nmb-bank-for-zimbabwe-agri-finance/",
+      "date": "2026-12-10"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "broadcom-ventes-de-puces-d-ia-en-hausse-de-245-a-22-3-md-relev-20261210",
+  "category": "tech",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-10",
+  "event_date": "2026-12-10",
+  "event_label": "10 décembre 2026",
+  "title": "Broadcom : ventes de puces d'IA en hausse de 245 % à 22,3 Md$, relèvement de la prévision à 125 Md$",
+  "dek": "Le trimestre clos le 1er novembre est un record ; le titre reste en baisse de plus d'un tiers depuis son sommet de juin.",
+  "brief": "Le chiffre d'affaires atteint 35,4 Md$ (+97 % sur un an) et le bénéfice net 15,7 Md$.",
+  "body": [
+   {
+    "h": null,
+    "p": "Broadcom annonce pour le quatrième trimestre (clos le 1er novembre) un chiffre d'affaires de 35,4 milliards de dollars (+97 % sur un an) et un résultat d'exploitation de 19,4 Md$ (+159 %), deux records. Les ventes de puces d'IA progressent de 245 % à 22,3 Md$, soit environ 63 % du chiffre d'affaires, contre 21,7 Md$ guidés. Le bénéfice net atteint 15,7 Md$ contre 8,5 Md$."
+   },
+   {
+    "h": null,
+    "p": "La prévision de revenus IA pour l'exercice 2027 passe de 115 à 125 Md$ ; le trimestre suivant est attendu à environ 38,7 Md$, dont 26 Md$ d'IA. Des rachats d'actions jusqu'à 20 Md$ sont prévus jusqu'à fin 2027 et le dividende trimestriel passe à 0,72 $ (+11 %). Google, Anthropic, Meta et OpenAI figurent parmi les clients cités. Le titre, en baisse de plus d'un tiers depuis son record de juin, a progressé après la clôture."
+   }
+  ],
+  "figures": [
+   {
+    "v": "22,3 Md$",
+    "l": "ventes de puces d'IA",
+    "n": "+245 %, 63 % du CA"
+   },
+   {
+    "v": "35,4 Md$",
+    "l": "chiffre d'affaires du trimestre",
+    "n": "+97 %"
+   },
+   {
+    "v": "125 Md$",
+    "l": "prévision IA exercice 2027",
+    "n": "contre 115 Md$"
+   }
+  ],
+  "moka_context": "Le BPA ajusté est le bénéfice par action, retraité de certains éléments exceptionnels.",
+  "why": "Une demande en puces sur mesure pour l'IA qui reste très forte, alors que le titre reste sous son sommet. La perte d'un grand client figure parmi les risques cités.",
+  "unknowns": [
+   "Le cours exact après la publication et le prix du pic de juin ne sont pas indiqués.",
+   "Les termes des contrats de puces sur mesure ne sont pas publiés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Broadcom's AI chip sales jump 245% to $22.3B in record quarter",
+    "date": "2026-12-10",
+    "web": "https://dealroom.co/news/180621-broadcom-s-ai-chip-sales-jump-245-to-22-3b-in-record-quarter/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Broadcom",
+   "IA",
+   "Puces",
+   "Résultats"
+  ],
+  "entities": [
+   "Broadcom",
+   "Google",
+   "Anthropic",
+   "Meta",
+   "OpenAI"
+  ],
+  "cover": {
+   "big": "+245 %",
+   "small": "Broadcom · IA"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une puce d'IA « sur mesure » ?",
+    "a": "Un circuit conçu pour un client précis (par exemple un grand groupe du numérique) afin d'exécuter ses modèles d'IA plus efficacement qu'un processeur généraliste."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Broadcom : puces d'IA à 22,3 Md$ (+245 %).",
+     "Prévision IA 2027 relevée à 125 Md$.",
+     "Rachats jusqu'à 20 Md$ ; dividende en hausse de 11 %."
+    ],
+    "why": "La demande de puces d'IA reste forte, malgré un titre sous son sommet.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Broadcom annonce pour le quatrième trimestre (clos le 1er novembre) un chiffre d'affaires de 35,4 milliards de dollars (+97 % sur un an) et un résultat d'exploitation de 19,4 Md$ (+159 %), deux records. Les ventes de puces d'IA progressent de 245 % à 22,3 Md$, soit environ 63 % du chiffre d'affaires, contre 21,7 Md$ guidés. Le bénéfice net atteint 15,7 Md$ contre 8,5 Md$.",
+       "La prévision de revenus IA pour l'exercice 2027 passe de 115 à 125 Md$ ; le trimestre suivant est attendu à environ 38,7 Md$, dont 26 Md$ d'IA. Des rachats d'actions jusqu'à 20 Md$ sont prévus jusqu'à fin 2027 et le dividende trimestriel passe à 0,72 $ (+11 %). Google, Anthropic, Meta et OpenAI figurent parmi les clients cités. Le titre, en baisse de plus d'un tiers depuis son record de juin, a progressé après la clôture."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le cours exact après la publication et le prix du pic de juin ne sont pas indiqués.",
+     "Les termes des contrats de puces sur mesure ne sont pas publiés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Broadcom's AI chip sales jump 245% to $22.3B in record quarter",
+      "url": "https://dealroom.co/news/180621-broadcom-s-ai-chip-sales-jump-245-to-22-3b-in-record-quarter/",
+      "date": "2026-12-10"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ }
+]

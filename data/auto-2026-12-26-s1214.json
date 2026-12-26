@@ -1,0 +1,1903 @@
+[
+ {
+  "id": "shelter-afrique-approuve-30-m-pour-financer-1-560-logements-au-20261220",
+  "category": "capital",
+  "kind": "actu",
+  "score": 56,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-20",
+  "event_date": "2026-12-20",
+  "event_label": "20 décembre 2026",
+  "title": "Shelter Afrique approuve 30 M$ pour financer 1 560 logements au Burkina Faso, en Guinée et en Sierra Leone",
+  "dek": "Facilité en deux devises de 18 Md FCFA pour Vista Group Holding ; plus de 8 580 emplois visés.",
+  "brief": "La banque de développement du logement Shelter Afrique structure un financement de 8,7 Md FCFA plus 15 M$ pour des logements abordables.",
+  "body": [
+   {
+    "h": null,
+    "p": "Shelter Afrique Development Bank a approuvé une facilité de financement du logement en deux devises, de 18 milliards de francs CFA (environ 30 M$), pour Vista Group Holding : une tranche de 8,7 Md FCFA et 15 M$ supplémentaires. Elle vise du logement abordable au Burkina Faso, en Guinée et en Sierra Leone, avec plus de 1 560 logements neufs et plus de 8 580 emplois qualifiés ou non."
+   },
+   {
+    "h": null,
+    "p": "Un accord-cadre de coopération avait été signé à Bangkok en octobre 2026 en marge des assemblées du FMI et de la Banque mondiale. Shelter Afrique avait déjà accordé 12 M$ à Vista Bank Guinée en 2023, et clos en novembre 2026 une obligation durable de 60 Md FCFA ancrée par l'IFC et Ecobank, avec un portefeuille initial de 17 554 logements."
+   }
+  ],
+  "figures": [
+   {
+    "v": "18 Md FCFA",
+    "l": "facilité approuvée",
+    "n": "≈ 30 M$, deux devises"
+   },
+   {
+    "v": "1 560",
+    "l": "logements visés",
+    "n": "Burkina, Guinée, Sierra Leone"
+   },
+   {
+    "v": "8 580",
+    "l": "emplois visés",
+    "n": ""
+   }
+  ],
+  "moka_context": "Le logement abordable est un enjeu majeur de l'urbanisation rapide de l'Afrique.",
+  "why": "Un financement de développement pour le logement abordable en Afrique de l'Ouest. Les objectifs de logements et d'emplois sont des cibles, non des réalisations.",
+  "unknowns": [
+   "Taux, durée, garanties et calendrier des projets ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Shelter Afrique commits $30M to fund 1,560 homes across West Africa",
+    "date": "2026-12-20",
+    "web": "https://dealroom.co/news/183536-shelter-afrique-commits-30m-to-fund-1-560-homes-across-west-africa/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Logement",
+   "Afrique de l'Ouest",
+   "Shelter Afrique"
+  ],
+  "entities": [
+   "Shelter Afrique",
+   "Vista Group Holding",
+   "IFC",
+   "Ecobank"
+  ],
+  "cover": {
+   "big": "30 M$",
+   "small": "Shelter Afrique"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une facilité en deux devises ?",
+    "a": "Un financement dont une partie est libellée en monnaie locale (FCFA) et l'autre en dollars, pour s'adapter aux revenus et aux coûts du projet."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Shelter Afrique approuve 18 Md FCFA (≈ 30 M$) pour Vista Group.",
+     "1 560 logements visés au Burkina, en Guinée et en Sierra Leone.",
+     "Plus de 8 580 emplois visés."
+    ],
+    "why": "Un financement du logement abordable, aux objectifs encore à réaliser.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Shelter Afrique Development Bank a approuvé une facilité de financement du logement en deux devises, de 18 milliards de francs CFA (environ 30 M$), pour Vista Group Holding : une tranche de 8,7 Md FCFA et 15 M$ supplémentaires. Elle vise du logement abordable au Burkina Faso, en Guinée et en Sierra Leone, avec plus de 1 560 logements neufs et plus de 8 580 emplois qualifiés ou non.",
+       "Un accord-cadre de coopération avait été signé à Bangkok en octobre 2026 en marge des assemblées du FMI et de la Banque mondiale. Shelter Afrique avait déjà accordé 12 M$ à Vista Bank Guinée en 2023, et clos en novembre 2026 une obligation durable de 60 Md FCFA ancrée par l'IFC et Ecobank, avec un portefeuille initial de 17 554 logements."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, durée, garanties et calendrier des projets ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Shelter Afrique commits $30M to fund 1,560 homes across West Africa",
+      "url": "https://dealroom.co/news/183536-shelter-afrique-commits-30m-to-fund-1-560-homes-across-west-africa/",
+      "date": "2026-12-20"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-banque-egyptienne-saib-leve-5-md-egp-lors-de-sa-premiere-em-20261220",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-20",
+  "event_date": "2026-12-20",
+  "event_label": "20 décembre 2026",
+  "title": "La banque égyptienne saib lève 5 Md EGP lors de sa première émission obligataire",
+  "dek": "Obligation à trois ans à taux variable, notée A+, première tranche d'un programme de 20 Md EGP, avec EFG Hermes.",
+  "brief": "Environ 92,4 M$ ; le taux est indexé sur le taux de dépôt à un jour de la Banque centrale d'Égypte, moins 0,30 %.",
+  "body": [
+   {
+    "h": null,
+    "p": "La banque égyptienne saib (Société arabe internationale de banque) a levé 5 milliards de livres égyptiennes (environ 92,4 M$) lors de sa première émission obligataire : une tranche unique à trois ans, première utilisation d'un programme de 20 Md EGP, adossée à des droits financiers et créances et notée A+ par Middle East Rating & Investors Service. EFG Hermes est unique conseiller financier, teneur de livre et garant de placement."
+   },
+   {
+    "h": null,
+    "p": "Le taux est variable : taux de dépôt à un jour de la Banque centrale d'Égypte moins une marge de 0,30 %. La banque centrale a laissé son taux de dépôt à 20 % en décembre, et l'inflation de novembre était de 14,3 %. Les fonds servent à diversifier les sources de financement."
+   }
+  ],
+  "figures": [
+   {
+    "v": "5 Md EGP",
+    "l": "émission",
+    "n": "≈ 92,4 M$, trois ans"
+   },
+   {
+    "v": "20 Md EGP",
+    "l": "programme total",
+    "n": ""
+   },
+   {
+    "v": "20 %",
+    "l": "taux de dépôt de la BCE égyptienne",
+    "n": "inflation de novembre 14,3 %"
+   }
+  ],
+  "moka_context": "Une obligation « adossée à des créances » est garantie par des revenus futurs que la banque reçoit.",
+  "why": "Les banques égyptiennes se tournent vers le marché obligataire pour se financer. Le taux variable suit directement la politique monétaire.",
+  "unknowns": [
+   "Les dates de règlement et de cotation, ainsi que les acheteurs, ne sont pas indiqués.",
+   "L'usage précis des fonds n'est pas détaillé."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Egypt's saib bank raises $92.4M in debut bond with EFG Hermes",
+    "date": "2026-12-20",
+    "web": "https://dealroom.co/news/183520-egypt-s-saib-bank-raises-92-4m-in-debut-bond-with-efg-hermes/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Égypte",
+   "Obligations",
+   "Banque",
+   "EFG Hermes"
+  ],
+  "entities": [
+   "saib bank",
+   "EFG Hermes",
+   "Banque centrale d'Égypte",
+   "MERIS"
+  ],
+  "cover": {
+   "big": "5 Md EGP",
+   "small": "saib bank"
+  },
+  "explain": [
+   {
+    "q": "Que signifie « taux variable » ?",
+    "a": "Le taux de l'obligation suit un indice (ici le taux de dépôt de la banque centrale) et change avec lui."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "saib lève 5 Md EGP (≈ 92,4 M$) en première émission.",
+     "Obligation à trois ans, notée A+, taux variable.",
+     "Premier tirage d'un programme de 20 Md EGP."
+    ],
+    "why": "Une banque égyptienne s'ouvre au marché obligataire dans un contexte de taux élevés.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La banque égyptienne saib (Société arabe internationale de banque) a levé 5 milliards de livres égyptiennes (environ 92,4 M$) lors de sa première émission obligataire : une tranche unique à trois ans, première utilisation d'un programme de 20 Md EGP, adossée à des droits financiers et créances et notée A+ par Middle East Rating & Investors Service. EFG Hermes est unique conseiller financier, teneur de livre et garant de placement.",
+       "Le taux est variable : taux de dépôt à un jour de la Banque centrale d'Égypte moins une marge de 0,30 %. La banque centrale a laissé son taux de dépôt à 20 % en décembre, et l'inflation de novembre était de 14,3 %. Les fonds servent à diversifier les sources de financement."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les dates de règlement et de cotation, ainsi que les acheteurs, ne sont pas indiqués.",
+     "L'usage précis des fonds n'est pas détaillé."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Egypt's saib bank raises $92.4M in debut bond with EFG Hermes",
+      "url": "https://dealroom.co/news/183520-egypt-s-saib-bank-raises-92-4m-in-debut-bond-with-efg-hermes/",
+      "date": "2026-12-20"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "gemcorp-lance-avec-le-fonds-souverain-angolais-fsdea-un-fonds-20261218",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-18",
+  "event_date": "2026-12-18",
+  "event_label": "18 décembre 2026",
+  "title": "Gemcorp lance avec le fonds souverain angolais FSDEA un fonds d'infrastructures panafricain de 200 M$",
+  "dek": "Géré depuis Abu Dhabi (ADGM), avec un mandat en capital et en dette ; l'objectif de 500 M$ évoqué en 2025 n'est pas atteint.",
+  "brief": "Les secteurs visés sont l'énergie et la transition, les transports, la sécurité alimentaire et hydrique, la logistique et les communications.",
+  "body": [
+   {
+    "h": null,
+    "p": "Gemcorp Capital a lancé un fonds d'infrastructures panafricain de 200 M$ avec le fonds souverain angolais FSDEA. Le fonds est géré depuis Abu Dhabi Global Market (ADGM), avec un mandat flexible en capital et en dette. Il prolonge un partenariat annoncé en décembre 2025, dont l'objectif était d'environ 500 M$ : le FSDEA avait promis 50 M$, pouvant monter à 200 M$, et Gemcorp pouvait apporter jusqu'à 50 M$."
+   },
+   {
+    "h": null,
+    "p": "Les secteurs visés sont l'énergie et la transition énergétique, les transports, la sécurité alimentaire et hydrique, la logistique et les communications. Armando Manuel, président du FSDEA, veut « mobiliser davantage d'investissements institutionnels » dans les infrastructures africaines. Ninety One lève en parallèle un fonds de 404 M$."
+   }
+  ],
+  "figures": [
+   {
+    "v": "200 M$",
+    "l": "taille du fonds",
+    "n": "objectif 2025 : ≈ 500 M$"
+   },
+   {
+    "v": "50 M$",
+    "l": "engagement initial du FSDEA",
+    "n": "pouvant monter à 200 M$"
+   },
+   {
+    "v": "ADGM",
+    "l": "siège de gestion",
+    "n": "Abu Dhabi"
+   }
+  ],
+  "moka_context": "Un fonds « en capital et en dette » peut aussi bien prendre des parts que prêter aux projets.",
+  "why": "Le fonds est plus petit que le plan initial. On ne sait pas s'il est entièrement engagé ou si c'est un premier closing.",
+  "unknowns": [
+   "Le niveau d'engagement effectif et l'apport de tiers ne sont pas communiqués.",
+   "Aucun investissement précis n'est annoncé."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Gemcorp launches $200M pan-African infrastructure fund",
+    "date": "2026-12-18",
+    "web": "https://dealroom.co/news/183369-gemcorp-launches-200m-pan-african-infrastructure-fund/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Infrastructures",
+   "Angola",
+   "Fonds souverain"
+  ],
+  "entities": [
+   "Gemcorp Capital",
+   "FSDEA",
+   "Armando Manuel",
+   "Ninety One"
+  ],
+  "cover": {
+   "big": "200 M$",
+   "small": "Gemcorp · FSDEA"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le FSDEA ?",
+    "a": "Le fonds souverain de l'Angola, qui investit une partie des revenus pétroliers du pays à l'étranger et en Afrique."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Gemcorp et le FSDEA lancent un fonds de 200 M$.",
+     "Mandat panafricain : énergie, transport, logistique, communications.",
+     "Plan 2025 : environ 500 M$."
+    ],
+    "why": "Un fonds d'infrastructures plus petit que prévu.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Gemcorp Capital a lancé un fonds d'infrastructures panafricain de 200 M$ avec le fonds souverain angolais FSDEA. Le fonds est géré depuis Abu Dhabi Global Market (ADGM), avec un mandat flexible en capital et en dette. Il prolonge un partenariat annoncé en décembre 2025, dont l'objectif était d'environ 500 M$ : le FSDEA avait promis 50 M$, pouvant monter à 200 M$, et Gemcorp pouvait apporter jusqu'à 50 M$.",
+       "Les secteurs visés sont l'énergie et la transition énergétique, les transports, la sécurité alimentaire et hydrique, la logistique et les communications. Armando Manuel, président du FSDEA, veut « mobiliser davantage d'investissements institutionnels » dans les infrastructures africaines. Ninety One lève en parallèle un fonds de 404 M$."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le niveau d'engagement effectif et l'apport de tiers ne sont pas communiqués.",
+     "Aucun investissement précis n'est annoncé."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Gemcorp launches $200M pan-African infrastructure fund",
+      "url": "https://dealroom.co/news/183369-gemcorp-launches-200m-pan-african-infrastructure-fund/",
+      "date": "2026-12-18"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bad-approuve-500-000-pour-moderniser-le-marche-des-capitaux-20261218",
+  "category": "capital",
+  "kind": "actu",
+  "score": 50,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-18",
+  "event_date": "2026-12-18",
+  "event_label": "18 décembre 2026",
+  "title": "La BAD approuve 500 000 $ pour moderniser le marché des capitaux tunisien",
+  "dek": "Subvention d'assistance technique à la Bourse de Tunis : instruments nouveaux (ETF, sukuk, obligations vertes) et plateforme de reporting numérique XBRL.",
+  "brief": "Le projet, de trois ans, coûte 550 000 $ en tout, dont 50 000 $ de contribution en nature de la Bourse.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Banque africaine de développement a approuvé une subvention d'assistance technique de 500 000 dollars à la Bourse des Valeurs Mobilières de Tunis (BVMT), via son fonds fiduciaire multi-donateurs pour le développement des marchés de capitaux. Le projet coûte 550 000 $ au total, avec 50 000 $ en nature de la BVMT, et dure trois ans."
+   },
+   {
+    "h": null,
+    "p": "Il prévoit de revoir les règles pour de nouveaux instruments (ETF, sukuk, obligations vertes, véhicules immobiliers, obligations syndiquées de PME) et de lancer une plateforme de reporting numérique fondée sur XBRL. Objectifs : au moins 30 % des sociétés cotées l'utilisent, et au moins 100 acteurs du marché formés, dont 30 % de femmes."
+   }
+  ],
+  "figures": [
+   {
+    "v": "500 000 $",
+    "l": "subvention de la BAD",
+    "n": "coût total 550 000 $"
+   },
+   {
+    "v": "3 ans",
+    "l": "durée du projet",
+    "n": ""
+   },
+   {
+    "v": "100",
+    "l": "acteurs à former",
+    "n": "30 % de femmes"
+   }
+  ],
+  "moka_context": "Un « sukuk » est une obligation conforme à la finance islamique.",
+  "why": "Un montant faible, mais structurant : il vise à élargir les produits proposés sur un marché tunisien étroit.",
+  "unknowns": [
+   "La date d'approbation, le calendrier de décaissement et l'écart de financement ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : AfDB approves $500,000 grant to modernise Tunisia's capital market",
+    "date": "2026-12-18",
+    "web": "https://dealroom.co/news/183281-afdb-approves-500-000-grant-to-modernise-tunisia-s-capital-market/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Tunisie",
+   "Marché des capitaux",
+   "BAD"
+  ],
+  "entities": [
+   "BAD",
+   "Bourse de Tunis (BVMT)",
+   "Bilel Sahnoun"
+  ],
+  "cover": {
+   "big": "500 k$",
+   "small": "BAD · Tunisie"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le XBRL ?",
+    "a": "Un format numérique standard pour que les entreprises publient leurs données financières de façon lisible par les machines."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BAD accorde 500 000 $ à la Bourse de Tunis.",
+     "Cible : ETF, sukuk, obligations vertes, plateforme XBRL.",
+     "Projet de trois ans à 550 000 $."
+    ],
+    "why": "Une petite aide technique pour élargir le marché tunisien.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Banque africaine de développement a approuvé une subvention d'assistance technique de 500 000 dollars à la Bourse des Valeurs Mobilières de Tunis (BVMT), via son fonds fiduciaire multi-donateurs pour le développement des marchés de capitaux. Le projet coûte 550 000 $ au total, avec 50 000 $ en nature de la BVMT, et dure trois ans.",
+       "Il prévoit de revoir les règles pour de nouveaux instruments (ETF, sukuk, obligations vertes, véhicules immobiliers, obligations syndiquées de PME) et de lancer une plateforme de reporting numérique fondée sur XBRL. Objectifs : au moins 30 % des sociétés cotées l'utilisent, et au moins 100 acteurs du marché formés, dont 30 % de femmes."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La date d'approbation, le calendrier de décaissement et l'écart de financement ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : AfDB approves $500,000 grant to modernise Tunisia's capital market",
+      "url": "https://dealroom.co/news/183281-afdb-approves-500-000-grant-to-modernise-tunisia-s-capital-market/",
+      "date": "2026-12-18"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-accorde-20-m-a-cbi-benin-pour-le-financement-du-commer-20261218",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 54,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-18",
+  "event_date": "2026-12-18",
+  "event_label": "18 décembre 2026",
+  "title": "La BERD accorde 20 M€ à CBI Bénin pour le financement du commerce",
+  "dek": "Première opération avec le groupe Coris et deuxième ligne de commerce de la BERD au Bénin après celle de Bank of Africa en juin 2026.",
+  "brief": "CBI Bénin, banque de 16 agences, appartient au groupe Coris, présent dans 12 pays africains.",
+  "body": [
+   {
+    "h": null,
+    "p": "La BERD a engagé 20 millions d'euros de ligne de financement du commerce pour Coris Bank International Bénin (CBI Bénin), l'une des principales banques commerciales du pays, dans le cadre de son programme de facilitation du commerce (garanties aux banques confirmantes et financements à court terme). L'objectif est de soutenir l'import-export, d'élargir l'offre de financement du commerce et de diversifier les banques correspondantes."
+   },
+   {
+    "h": null,
+    "p": "CBI Bénin a 16 agences et fait partie du groupe Coris, présent dans 12 pays africains. C'est la première opération de la BERD avec le groupe Coris et la deuxième facilité de commerce au Bénin, après 20 M$ pour Bank of Africa-Bénin en juin 2026. Le Bénin est actionnaire de la BERD depuis 2024 et pays d'opérations depuis juillet 2025 ; la BERD y a investi 68 M€."
+   }
+  ],
+  "figures": [
+   {
+    "v": "20 M€",
+    "l": "ligne de commerce",
+    "n": "BERD · CBI Bénin"
+   },
+   {
+    "v": "16",
+    "l": "agences de CBI Bénin",
+    "n": "groupe Coris, 12 pays"
+   },
+   {
+    "v": "68 M€",
+    "l": "investis par la BERD au Bénin",
+    "n": "depuis 2025"
+   }
+  ],
+  "moka_context": "Un « pays d'opérations » de la BERD est un pays où elle peut investir directement.",
+  "why": "La BERD étend son rayon d'action en Afrique de l'Ouest francophone. Le même groupe Coris vient de coter sa filiale ivoirienne (voir 30 novembre).",
+  "unknowns": [
+   "Durée, prix, date de signature et montants tirés ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD extends €20M trade finance line to Benin's CBI",
+    "date": "2026-12-18",
+    "web": "https://dealroom.co/news/183173-ebrd-extends-20m-trade-finance-line-to-benin-s-cbi/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Bénin",
+   "BERD",
+   "Financement du commerce"
+  ],
+  "entities": [
+   "BERD",
+   "CBI Bénin",
+   "Coris Group",
+   "Bank of Africa Bénin"
+  ],
+  "cover": {
+   "big": "20 M€",
+   "small": "BERD · CBI Bénin"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une banque correspondante ?",
+    "a": "Une banque étrangère avec laquelle une banque locale traite ses paiements internationaux."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD accorde 20 M€ à CBI Bénin.",
+     "Première opération avec le groupe Coris.",
+     "Deuxième ligne de commerce de la BERD au Bénin."
+    ],
+    "why": "Un financement du commerce pour une banque béninoise du groupe Coris.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La BERD a engagé 20 millions d'euros de ligne de financement du commerce pour Coris Bank International Bénin (CBI Bénin), l'une des principales banques commerciales du pays, dans le cadre de son programme de facilitation du commerce (garanties aux banques confirmantes et financements à court terme). L'objectif est de soutenir l'import-export, d'élargir l'offre de financement du commerce et de diversifier les banques correspondantes.",
+       "CBI Bénin a 16 agences et fait partie du groupe Coris, présent dans 12 pays africains. C'est la première opération de la BERD avec le groupe Coris et la deuxième facilité de commerce au Bénin, après 20 M$ pour Bank of Africa-Bénin en juin 2026. Le Bénin est actionnaire de la BERD depuis 2024 et pays d'opérations depuis juillet 2025 ; la BERD y a investi 68 M€."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Durée, prix, date de signature et montants tirés ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD extends €20M trade finance line to Benin's CBI",
+      "url": "https://dealroom.co/news/183173-ebrd-extends-20m-trade-finance-line-to-benin-s-cbi/",
+      "date": "2026-12-18"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "axian-energy-obtient-jusqu-a-50-m-de-l-eaaif-pour-six-projets-20261217",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-17",
+  "event_date": "2026-12-17",
+  "event_label": "17 décembre 2026",
+  "title": "AXIAN Energy obtient jusqu'à 50 M$ de l'EAAIF pour six projets solaires et de stockage",
+  "dek": "Environ 430 MW de solaire et 60 MWh de stockage ; l'objectif est de dépasser 2 GW de capacité renouvelable en 2030.",
+  "brief": "Le prêt senior garanti vient de l'EAAIF, fonds du PIDG géré par Ninety One ; AXIAN a presque quintuplé sa capacité solaire en exploitation depuis 2023.",
+  "body": [
+   {
+    "h": null,
+    "p": "AXIAN Energy a obtenu un prêt senior garanti pouvant atteindre 50 millions de dollars de l'EAAIF, société du Private Infrastructure Development Group gérée par Ninety One. Il doit faire avancer six projets solaires et de stockage (environ 430 MW de solaire, 60 MWh de stockage) vers la clôture financière."
+   },
+   {
+    "h": null,
+    "p": "L'EAAIF avait accordé 30 M$ à AXIAN en 2023 ; le fonds affirme que sa capacité solaire en exploitation a presque quintuplé depuis. AXIAN veut dépasser 2 GW de capacité renouvelable installée en 2030. Elle a aussi obtenu cette année 60 M$ de la Mauritius Commercial Bank et 72 M€ pour le projet de 60 MW de Kolda au Sénégal, bouclé le 2 avril 2026."
+   }
+  ],
+  "figures": [
+   {
+    "v": "50 M$",
+    "l": "prêt senior garanti",
+    "n": "EAAIF"
+   },
+   {
+    "v": "≈ 430 MW",
+    "l": "solaire visé",
+    "n": "+ 60 MWh de stockage"
+   },
+   {
+    "v": "2 GW",
+    "l": "capacité visée en 2030",
+    "n": ""
+   }
+  ],
+  "moka_context": "Le stockage (MWh) permet de restituer le soir l'électricité solaire produite en journée.",
+  "why": "Un financement de développement pour une plateforme solaire régionale. La clôture financière des six projets n'est pas encore acquise.",
+  "unknowns": [
+   "Le prix, la durée, le calendrier de tirage et les noms des six projets ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : AXIAN Energy lands $50M EAAIF loan for African solar push",
+    "date": "2026-12-17",
+    "web": "https://dealroom.co/news/182802-axian-energy-lands-50m-eaaif-loan-for-african-solar-push/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Solaire",
+   "Afrique",
+   "EAAIF",
+   "AXIAN"
+  ],
+  "entities": [
+   "AXIAN Energy",
+   "EAAIF",
+   "PIDG",
+   "Ninety One",
+   "Mauritius Commercial Bank"
+  ],
+  "cover": {
+   "big": "50 M$",
+   "small": "AXIAN · EAAIF"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la « clôture financière » d'un projet ?",
+    "a": "Le moment où tous les contrats et financements sont signés et où la construction peut commencer."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "AXIAN Energy : prêt de 50 M$ de l'EAAIF.",
+     "Six projets : ≈ 430 MW de solaire et 60 MWh de stockage.",
+     "Objectif : plus de 2 GW en 2030."
+    ],
+    "why": "Un financement de développement pour des projets solaires encore à boucler.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "AXIAN Energy a obtenu un prêt senior garanti pouvant atteindre 50 millions de dollars de l'EAAIF, société du Private Infrastructure Development Group gérée par Ninety One. Il doit faire avancer six projets solaires et de stockage (environ 430 MW de solaire, 60 MWh de stockage) vers la clôture financière.",
+       "L'EAAIF avait accordé 30 M$ à AXIAN en 2023 ; le fonds affirme que sa capacité solaire en exploitation a presque quintuplé depuis. AXIAN veut dépasser 2 GW de capacité renouvelable installée en 2030. Elle a aussi obtenu cette année 60 M$ de la Mauritius Commercial Bank et 72 M€ pour le projet de 60 MW de Kolda au Sénégal, bouclé le 2 avril 2026."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix, la durée, le calendrier de tirage et les noms des six projets ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : AXIAN Energy lands $50M EAAIF loan for African solar push",
+      "url": "https://dealroom.co/news/182802-axian-energy-lands-50m-eaaif-loan-for-african-solar-push/",
+      "date": "2026-12-17"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "sun-king-obtient-40-m-en-kwacha-aupres-de-stanbic-zambie-pour-20261215",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-15",
+  "event_date": "2026-12-15",
+  "event_label": "15 décembre 2026",
+  "title": "Sun King obtient 40 M$ en kwacha auprès de Stanbic Zambie pour ses kits solaires",
+  "dek": "Facilité « borrowing base » verte ; le recours à la monnaie locale réduit le risque de change, comme au Nigeria avec IFC et Stanbic IBTC.",
+  "brief": "Sun King vise plus de 800 000 produits solaires en Zambie, pour plus de 3,5 millions de personnes, dont environ 2,9 millions sans électricité auparavant.",
+  "body": [
+   {
+    "h": null,
+    "p": "Sun King a sécurisé une facilité de dette de 40 M$ libellée en kwacha auprès de Stanbic Bank Zambia, de type « borrowing base » verte, pour des systèmes solaires domestiques vendus à tempérament. Elle vise plus de 800 000 produits solaires distribués, touchant plus de 3,5 millions de personnes, dont environ 2,9 millions accédant pour la première fois à l'électricité (environ 2,2 millions sous le seuil de pauvreté) ; la source qualifie ces chiffres de cible."
+   },
+   {
+    "h": null,
+    "p": "La libellé en kwacha réduit le risque de change puisque les remboursements se font en kwacha. Une facilité comparable de 80 M$ en nairas a été bouclée au Nigeria avec l'IFC et Stanbic IBTC. Acumen avait investi 5 M$ dans la filiale zambienne en septembre. L'accès à l'électricité en Zambie est d'environ 54 % selon le Pacte énergétique national."
+   }
+  ],
+  "figures": [
+   {
+    "v": "40 M$",
+    "l": "facilité en kwacha",
+    "n": "Stanbic Bank Zambia"
+   },
+   {
+    "v": "800 000+",
+    "l": "produits solaires visés",
+    "n": "3,5 M de personnes"
+   },
+   {
+    "v": "≈ 54 %",
+    "l": "accès à l'électricité en Zambie",
+    "n": "Pacte énergétique national"
+   }
+  ],
+  "moka_context": "Un prêt en monnaie locale évite que la dévaluation ne rende la dette plus chère.",
+  "why": "Le financement en monnaie locale est une condition clé du solaire domestique à crédit. Les chiffres d'impact sont des cibles.",
+  "unknowns": [
+   "Taux, durée, calendrier de tirage ne sont pas indiqués.",
+   "On ne sait pas si la facilité est signée ou en cours de signature."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Sun King lands $40M Stanbic facility to expand Zambia solar access",
+    "date": "2026-12-15",
+    "web": "https://dealroom.co/news/181976-sun-king-lands-40m-stanbic-facility-to-expand-zambia-solar-access/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Zambie",
+   "Solaire",
+   "Monnaie locale"
+  ],
+  "entities": [
+   "Sun King",
+   "Stanbic Bank Zambia",
+   "Acumen",
+   "IFC",
+   "Helen Lubamba"
+  ],
+  "cover": {
+   "big": "40 M$",
+   "small": "Sun King · Zambie"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une facilité « borrowing base » ?",
+    "a": "Une ligne de crédit dont le montant dépend de la valeur des créances (ici les paiements des clients de kits solaires)."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Sun King obtient 40 M$ en kwacha de Stanbic Zambie.",
+     "Cible : 800 000 produits solaires, 3,5 M de personnes.",
+     "Le financement local réduit le risque de change."
+    ],
+    "why": "Un financement solaire en monnaie locale, aux chiffres d'impact encore cibles.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Sun King a sécurisé une facilité de dette de 40 M$ libellée en kwacha auprès de Stanbic Bank Zambia, de type « borrowing base » verte, pour des systèmes solaires domestiques vendus à tempérament. Elle vise plus de 800 000 produits solaires distribués, touchant plus de 3,5 millions de personnes, dont environ 2,9 millions accédant pour la première fois à l'électricité (environ 2,2 millions sous le seuil de pauvreté) ; la source qualifie ces chiffres de cible.",
+       "La libellé en kwacha réduit le risque de change puisque les remboursements se font en kwacha. Une facilité comparable de 80 M$ en nairas a été bouclée au Nigeria avec l'IFC et Stanbic IBTC. Acumen avait investi 5 M$ dans la filiale zambienne en septembre. L'accès à l'électricité en Zambie est d'environ 54 % selon le Pacte énergétique national."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, durée, calendrier de tirage ne sont pas indiqués.",
+     "On ne sait pas si la facilité est signée ou en cours de signature."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Sun King lands $40M Stanbic facility to expand Zambia solar access",
+      "url": "https://dealroom.co/news/181976-sun-king-lands-40m-stanbic-facility-to-expand-zambia-solar-access/",
+      "date": "2026-12-15"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "bii-prete-100-m-a-etg-pour-les-intrants-agricoles-dans-32-pays-20261214",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-14",
+  "event_date": "2026-12-14",
+  "event_label": "14 décembre 2026",
+  "title": "BII prête 100 M$ à ETG pour les intrants agricoles dans 32 pays africains",
+  "dek": "Prêt lié à la durabilité : émissions, déforestation et reboisement ; première tranche pour la Zambie, l'Ouganda, la Tanzanie et le Malawi.",
+  "brief": "ETG, groupe agricole africain, travaille avec plus de 570 000 agriculteurs et vise un million de producteurs conseillés par an en 2030.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le groupe agricole africain ETG a obtenu un prêt de 100 M$ lié à la durabilité de British International Investment (BII), pour acheter des engrais et continuer d'acheter des produits aux agriculteurs. La première tranche financera des engrais pour la Zambie, l'Ouganda, la Tanzanie et le Malawi."
+   },
+   {
+    "h": null,
+    "p": "ETG opère dans 32 pays africains et travaille avec plus de 570 000 agriculteurs ; il vise un million d'agriculteurs conseillés par an d'ici 2030, avec un accent sur les femmes. Le prêt est lié à des objectifs d'émissions, de déforestation et de reboisement, avec des incitations financières. BII et ETG collaborent depuis 2012. En août, une facilité arrangée par FMO et TDB est passée de 394 à 600 M$."
+   }
+  ],
+  "figures": [
+   {
+    "v": "100 M$",
+    "l": "prêt de BII",
+    "n": "lié à la durabilité"
+   },
+   {
+    "v": "32",
+    "l": "pays d'opération d'ETG",
+    "n": ""
+   },
+   {
+    "v": "570 000+",
+    "l": "agriculteurs partenaires",
+    "n": "objectif 1 M en 2030"
+   }
+  ],
+  "moka_context": "Les « intrants » agricoles sont les engrais, semences et produits de traitement achetés avant la récolte.",
+  "why": "Un grand négociant agricole finance ses achats d'intrants avec de la dette de développement. Les objectifs de durabilité ne sont pas chiffrés publiquement.",
+  "unknowns": [
+   "Durée, taux, montant de la première tranche et seuils des indicateurs ne sont pas indiqués.",
+   "On ne sait pas si les 100 M$ sont intégralement tirés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : BII lends ETG $100M to expand farm inputs across Africa",
+    "date": "2026-12-14",
+    "web": "https://dealroom.co/news/181682-bii-lends-etg-100m-to-expand-farm-inputs-across-africa/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Agriculture",
+   "BII",
+   "Prêt durable"
+  ],
+  "entities": [
+   "ETG",
+   "British International Investment",
+   "FMO",
+   "TDB"
+  ],
+  "cover": {
+   "big": "100 M$",
+   "small": "ETG · BII"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un prêt lié à la durabilité ?",
+    "a": "Un prêt dont les conditions financières s'améliorent si l'emprunteur atteint des objectifs environnementaux ou sociaux."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "BII accorde 100 M$ à ETG, lié à la durabilité.",
+     "Première tranche : engrais pour quatre pays d'Afrique australe et de l'Est.",
+     "ETG opère dans 32 pays."
+    ],
+    "why": "Un grand prêt agricole aux objectifs de durabilité non chiffrés.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Le groupe agricole africain ETG a obtenu un prêt de 100 M$ lié à la durabilité de British International Investment (BII), pour acheter des engrais et continuer d'acheter des produits aux agriculteurs. La première tranche financera des engrais pour la Zambie, l'Ouganda, la Tanzanie et le Malawi.",
+       "ETG opère dans 32 pays africains et travaille avec plus de 570 000 agriculteurs ; il vise un million d'agriculteurs conseillés par an d'ici 2030, avec un accent sur les femmes. Le prêt est lié à des objectifs d'émissions, de déforestation et de reboisement, avec des incitations financières. BII et ETG collaborent depuis 2012. En août, une facilité arrangée par FMO et TDB est passée de 394 à 600 M$."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Durée, taux, montant de la première tranche et seuils des indicateurs ne sont pas indiqués.",
+     "On ne sait pas si les 100 M$ sont intégralement tirés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : BII lends ETG $100M to expand farm inputs across Africa",
+      "url": "https://dealroom.co/news/181682-bii-lends-etg-100m-to-expand-farm-inputs-across-africa/",
+      "date": "2026-12-14"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-ancre-le-fonds-helios-investors-v-750-m-avec-jusqu-a-7-20261214",
+  "category": "capital",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-14",
+  "event_date": "2026-12-14",
+  "event_label": "14 décembre 2026",
+  "title": "La BERD ancre le fonds Helios Investors V (750 M$) avec jusqu'à 75 M$",
+  "dek": "Premier engagement de la BERD dans un fonds conseillé par Helios ; le fonds cible les moyennes et grandes entreprises africaines.",
+  "brief": "Helios Investment Partners gère environ 3 Md$ ; la BERD a déjà engagé 75 M$ dans le fonds ADP IV de DPI.",
+  "body": [
+   {
+    "h": null,
+    "p": "La BERD investit jusqu'à 75 millions de dollars dans Helios Investors V, fonds visant 750 M$ pour des moyennes et grandes entreprises africaines : biens de consommation essentiels, infrastructures numériques, services financiers et services aux entreprises technologiques. Helios Investment Partners gère environ 3 Md$ ; c'est la première souscription de la BERD à un fonds conseillé par Helios."
+   },
+   {
+    "h": null,
+    "p": "Depuis 2025, la BERD a investi 873 M€ dans 18 projets régionaux d'Afrique subsaharienne, dont 82 % dans le privé. Elle a aussi engagé jusqu'à 75 M$ dans le fonds ADP IV de DPI, qui vise 1 Md$. Dirk Werner, directeur de la BERD pour les fonds propres, évoque un capital de long terme pour les entreprises africaines."
+   }
+  ],
+  "figures": [
+   {
+    "v": "75 M$",
+    "l": "engagement maximal de la BERD",
+    "n": "« jusqu'à »"
+   },
+   {
+    "v": "750 M$",
+    "l": "cible du fonds Helios V",
+    "n": ""
+   },
+   {
+    "v": "873 M€",
+    "l": "investis par la BERD en Afrique subsaharienne",
+    "n": "18 projets, depuis 2025"
+   }
+  ],
+  "moka_context": "Le « vintage » d'un fonds est son année de lancement ; il détermine les générations de rendements comparées.",
+  "why": "Deuxième grand fonds panafricain soutenu par la BERD en deux semaines : elle construit un portefeuille de gestionnaires africains.",
+  "unknowns": [
+   "La date de clôture, le total levé et la part exacte de la BERD ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD anchors Helios' $750M African private equity fund with $75M",
+    "date": "2026-12-14",
+    "web": "https://dealroom.co/news/181635-ebrd-anchors-helios-750m-african-private-equity-fund-with-75m/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Private equity",
+   "BERD",
+   "Helios"
+  ],
+  "entities": [
+   "BERD",
+   "Helios Investment Partners",
+   "Helios Investors V",
+   "DPI",
+   "Dirk Werner"
+  ],
+  "cover": {
+   "big": "75 M$",
+   "small": "BERD · Helios V"
+  },
+  "explain": [
+   {
+    "q": "Que veut dire « ancrer » un fonds ?",
+    "a": "Un investisseur important s'engage tôt, ce qui rassure les autres investisseurs."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD engage jusqu'à 75 M$ dans Helios Investors V (cible 750 M$).",
+     "Helios gère environ 3 Md$.",
+     "Deuxième grand fonds panafricain soutenu par la BERD."
+    ],
+    "why": "La BERD amplifie son soutien aux fonds de private equity africains.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La BERD investit jusqu'à 75 millions de dollars dans Helios Investors V, fonds visant 750 M$ pour des moyennes et grandes entreprises africaines : biens de consommation essentiels, infrastructures numériques, services financiers et services aux entreprises technologiques. Helios Investment Partners gère environ 3 Md$ ; c'est la première souscription de la BERD à un fonds conseillé par Helios.",
+       "Depuis 2025, la BERD a investi 873 M€ dans 18 projets régionaux d'Afrique subsaharienne, dont 82 % dans le privé. Elle a aussi engagé jusqu'à 75 M$ dans le fonds ADP IV de DPI, qui vise 1 Md$. Dirk Werner, directeur de la BERD pour les fonds propres, évoque un capital de long terme pour les entreprises africaines."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La date de clôture, le total levé et la part exacte de la BERD ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD anchors Helios' $750M African private equity fund with $75M",
+      "url": "https://dealroom.co/news/181635-ebrd-anchors-helios-750m-african-private-equity-fund-with-75m/",
+      "date": "2026-12-14"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "s-p-global-prend-le-controle-d-agusto-co-agence-de-notation-pa-20261214",
+  "category": "capital",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-14",
+  "event_date": "2026-12-14",
+  "event_label": "14 décembre 2026",
+  "title": "S&P Global prend le contrôle d'Agusto & Co, agence de notation panafricaine",
+  "dek": "Agusto, implantée au Nigeria, au Kenya, au Rwanda et au Ghana, garde son identité et ses méthodologies ; conditions financières non publiées.",
+  "brief": "L'opération est qualifiée de capital-croissance ; S&P Global est investisseur principal et parle d'« étape importante » de sa stratégie africaine.",
+  "body": [
+   {
+    "h": null,
+    "p": "S&P Global a finalisé une prise de participation majoritaire dans Agusto & Co, agence de notation de crédit panafricaine présente au Nigeria, au Kenya, au Rwanda et au Ghana. L'opération est un tour de capital-croissance, avec S&P Global en investisseur principal. Agusto conserve son identité distincte et ses méthodologies de notation. Les conditions financières (montant, valorisation) ne sont pas publiées."
+   },
+   {
+    "h": null,
+    "p": "La source rapproche l'opération des débats sur l'agence de notation africaine de l'Union africaine, sur les notes en monnaie locale et sur la « prime Afrique » sur les coûts d'emprunt."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 50 %",
+    "l": "participation de S&P Global",
+    "n": "majoritaire"
+   },
+   {
+    "v": "4",
+    "l": "pays d'Agusto",
+    "n": "Nigeria, Kenya, Rwanda, Ghana"
+   },
+   {
+    "v": "n.d.",
+    "l": "prix de l'opération",
+    "n": "non publié"
+   }
+  ],
+  "moka_context": "La « prime Afrique » désigne le surcoût que paient des emprunteurs africains par rapport à des risques comparables ailleurs, selon un débat récurrent.",
+  "why": "Un acteur mondial de la notation entre au capital d'une agence africaine : cela peut renforcer la crédibilité des notes locales, ou soulever des questions d'indépendance.",
+  "unknowns": [
+   "Le prix et la valorisation ne sont pas publiés.",
+   "Le pourcentage exact n'est pas précisé ; « majoritaire » signifie plus de 50 %."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : S&P Global takes majority stake in pan-African rater Agusto",
+    "date": "2026-12-14",
+    "web": "https://dealroom.co/news/181644-s-p-global-takes-majority-stake-in-pan-african-rater-agusto/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Notation",
+   "S&P Global",
+   "Nigeria"
+  ],
+  "entities": [
+   "S&P Global",
+   "Agusto & Co",
+   "Union africaine"
+  ],
+  "cover": {
+   "big": "S&P",
+   "small": "Agusto & Co"
+  },
+  "explain": [
+   {
+    "q": "À quoi sert une agence de notation ?",
+    "a": "Elle évalue la capacité d'un emprunteur à rembourser ; ses notes influencent les taux auxquels il peut emprunter."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "S&P Global devient majoritaire chez Agusto & Co.",
+     "Agusto garde son identité et ses méthodes.",
+     "Conditions financières non publiées."
+    ],
+    "why": "Un grand nom de la notation s'installe au capital d'une agence africaine.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "S&P Global a finalisé une prise de participation majoritaire dans Agusto & Co, agence de notation de crédit panafricaine présente au Nigeria, au Kenya, au Rwanda et au Ghana. L'opération est un tour de capital-croissance, avec S&P Global en investisseur principal. Agusto conserve son identité distincte et ses méthodologies de notation. Les conditions financières (montant, valorisation) ne sont pas publiées.",
+       "La source rapproche l'opération des débats sur l'agence de notation africaine de l'Union africaine, sur les notes en monnaie locale et sur la « prime Afrique » sur les coûts d'emprunt."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix et la valorisation ne sont pas publiés.",
+     "Le pourcentage exact n'est pas précisé ; « majoritaire » signifie plus de 50 %."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : S&P Global takes majority stake in pan-African rater Agusto",
+      "url": "https://dealroom.co/news/181644-s-p-global-takes-majority-stake-in-pan-african-rater-agusto/",
+      "date": "2026-12-14"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "nvidia-suspend-ses-ventes-de-puces-d-ia-en-chine-35-md-de-comm-20261216",
+  "category": "tech",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-16",
+  "event_date": "2026-12-16",
+  "event_label": "16 décembre 2026",
+  "title": "Nvidia suspend ses ventes de puces d'IA en Chine, 35 Md$ de commandes gelées selon Reuters",
+  "dek": "Quatre puces conformes aux règles américaines sont concernées ; la Chine représentait 11,05 Md$ du trimestre clos le 25 octobre.",
+  "brief": "ByteDance, Alibaba et Tencent auraient commandé plus de 3 millions de cartes RTX Pro 5500, pour plus de 35 Md$ au prix catalogue.",
+  "body": [
+   {
+    "h": null,
+    "p": "Selon Reuters, qui cite deux sources, Nvidia a informé ses clients chinois qu'elle « suspend les livraisons de quatre puces d'IA conformes aux règles d'exportation américaines » : L20, RTX Pro 5000, RTX Pro 6000D et les livraisons de décembre prévues de la nouvelle RTX Pro 5500. ByteDance, Alibaba et Tencent auraient commandé plus de 3 millions de cartes RTX Pro 5500, pour plus de 35 Md$ au prix catalogue ; les livraisons commerciales étaient attendues au premier trimestre 2027."
+   },
+   {
+    "h": null,
+    "p": "La Chine et Hong Kong ont rapporté 11,05 Md$ de chiffre d'affaires au trimestre clos le 25 octobre 2026, contre 2,97 Md$ un an plus tôt. Le secrétaire au Commerce Howard Lutnick devait témoigner devant la commission bancaire du Sénat le 17 décembre."
+   }
+  ],
+  "figures": [
+   {
+    "v": "35 Md$",
+    "l": "commandes concernées",
+    "n": "prix catalogue, > 3 M cartes"
+   },
+   {
+    "v": "11,05 Md$",
+    "l": "CA Chine + Hong Kong du trimestre",
+    "n": "contre 2,97 Md$"
+   },
+   {
+    "v": "4",
+    "l": "puces suspendues",
+    "n": "L20, RTX Pro 5000, 6000D, 5500"
+   }
+  ],
+  "moka_context": "Le « prix catalogue » est le prix officiel hors remises éventuelles.",
+  "why": "Le gel est rapporté par Reuters via des sources anonymes. Nvidia n'a pas expliqué ce qui l'a motivé ni sa durée.",
+  "unknowns": [
+   "La raison de la suspension, sa durée et le sort des commandes ne sont pas connus.",
+   "Information de Reuters, non confirmée publiquement par Nvidia dans la source."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Nvidia halts China chip sales, freezing $35B in orders",
+    "date": "2026-12-16",
+    "web": "https://dealroom.co/news/182244-nvidia-halts-china-chip-sales-freezing-35b-in-orders/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nvidia",
+   "Chine",
+   "Exportations",
+   "IA"
+  ],
+  "entities": [
+   "Nvidia",
+   "ByteDance",
+   "Alibaba",
+   "Tencent",
+   "Howard Lutnick"
+  ],
+  "cover": {
+   "big": "35 Md$",
+   "small": "Nvidia · Chine"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi des puces « conformes » sont-elles suspendues ?",
+    "a": "La source ne le dit pas : des règles d'exportation conformes aujourd'hui peuvent être durcies, ou Nvidia peut chercher à éviter de nouveaux risques réglementaires."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Nvidia suspend quatre puces d'IA vers la Chine.",
+     "Plus de 35 Md$ de commandes concernées (prix catalogue).",
+     "Raison et durée non précisées."
+    ],
+    "why": "Un gel qui pèse sur la deuxième région en importance du chiffre d'affaires de Nvidia.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Selon Reuters, qui cite deux sources, Nvidia a informé ses clients chinois qu'elle « suspend les livraisons de quatre puces d'IA conformes aux règles d'exportation américaines » : L20, RTX Pro 5000, RTX Pro 6000D et les livraisons de décembre prévues de la nouvelle RTX Pro 5500. ByteDance, Alibaba et Tencent auraient commandé plus de 3 millions de cartes RTX Pro 5500, pour plus de 35 Md$ au prix catalogue ; les livraisons commerciales étaient attendues au premier trimestre 2027.",
+       "La Chine et Hong Kong ont rapporté 11,05 Md$ de chiffre d'affaires au trimestre clos le 25 octobre 2026, contre 2,97 Md$ un an plus tôt. Le secrétaire au Commerce Howard Lutnick devait témoigner devant la commission bancaire du Sénat le 17 décembre."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La raison de la suspension, sa durée et le sort des commandes ne sont pas connus.",
+     "Information de Reuters, non confirmée publiquement par Nvidia dans la source."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Nvidia halts China chip sales, freezing $35B in orders",
+      "url": "https://dealroom.co/news/182244-nvidia-halts-china-chip-sales-freezing-35b-in-orders/",
+      "date": "2026-12-16"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "anthropic-depasse-2-000-md-de-capitalisation-apres-une-hausse-20261218",
+  "category": "tech",
+  "kind": "actu",
+  "score": 70,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-18",
+  "event_date": "2026-12-18",
+  "event_label": "18 décembre 2026",
+  "title": "Anthropic dépasse 2 000 Md$ de capitalisation après une hausse de 12,78 % en une séance",
+  "dek": "Le titre clôt à 155,07 $ vendredi 18 décembre ; l'entrée dans le Nasdaq-100 est prévue le 21 décembre.",
+  "brief": "L'introduction record de novembre avait valorisé l'entreprise à 1 800 Md$ ; le titre a gagné 109 % depuis son plus bas du 25 novembre.",
+  "body": [
+   {
+    "h": null,
+    "p": "Anthropic a clôturé en hausse de 12,78 % à 155,07 $ vendredi 18 décembre 2026, ce qui porte sa capitalisation au-dessus de 2 000 milliards de dollars pour la première fois, après six séances de hausse. Elle doit rejoindre le Nasdaq-100 avant l'ouverture du lundi 21 décembre ; l'article dit que cela a « probablement » alimenté la demande, sans le confirmer."
+   },
+   {
+    "h": null,
+    "p": "L'introduction de novembre, un record, avait valorisé l'entreprise à 1 800 Md$ ; le titre a gagné 109 % depuis son plus bas intrajournalier de 73,85 $ du 25 novembre. Il devient la septième plus grande société cotée américaine, devant Meta, Broadcom et TSMC. Piper Sandler a initié sa couverture mercredi avec une recommandation « surpondérer » et un objectif de 170 $."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 2 000 Md$",
+    "l": "capitalisation",
+    "n": "pour la 1re fois"
+   },
+   {
+    "v": "155,07 $",
+    "l": "clôture du 18 déc.",
+    "n": "+12,78 %"
+   },
+   {
+    "v": "+109 %",
+    "l": "depuis le plus bas du 25 nov.",
+    "n": "73,85 $"
+   }
+  ],
+  "moka_context": "La capitalisation boursière est le prix de l'action multiplié par le nombre d'actions.",
+  "why": "Une valeur de marché n'est pas du chiffre d'affaires : elle reflète les attentes des investisseurs, et elle peut baisser aussi vite. Cette information concerne l'entreprise qui édite Claude.",
+  "unknowns": [
+   "Le nombre d'actions et la méthode du calcul de la capitalisation ne sont pas précisés.",
+   "L'effet de l'entrée dans le Nasdaq-100 n'est pas confirmé."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Anthropic tops $2T market cap for first time after 12% surge",
+    "date": "2026-12-18",
+    "web": "https://dealroom.co/news/183435-anthropic-tops-2t-market-cap-for-first-time-after-12-surge/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Anthropic",
+   "Bourse",
+   "IA"
+  ],
+  "entities": [
+   "Anthropic",
+   "Nasdaq-100",
+   "Piper Sandler",
+   "Dario Amodei"
+  ],
+  "cover": {
+   "big": "2 000 Md$",
+   "small": "Anthropic"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le Nasdaq-100 ?",
+    "a": "Un indice des 100 plus grandes sociétés non financières cotées au Nasdaq. Quand une entreprise y entre, les fonds qui répliquent l'indice doivent acheter son action."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Anthropic : +12,78 % à 155,07 $, capitalisation > 2 000 Md$.",
+     "Entrée au Nasdaq-100 prévue le 21 décembre.",
+     "+109 % depuis le plus bas du 25 novembre."
+    ],
+    "why": "Un cap symbolique franchi, avec des attentes de marché très élevées.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Anthropic a clôturé en hausse de 12,78 % à 155,07 $ vendredi 18 décembre 2026, ce qui porte sa capitalisation au-dessus de 2 000 milliards de dollars pour la première fois, après six séances de hausse. Elle doit rejoindre le Nasdaq-100 avant l'ouverture du lundi 21 décembre ; l'article dit que cela a « probablement » alimenté la demande, sans le confirmer.",
+       "L'introduction de novembre, un record, avait valorisé l'entreprise à 1 800 Md$ ; le titre a gagné 109 % depuis son plus bas intrajournalier de 73,85 $ du 25 novembre. Il devient la septième plus grande société cotée américaine, devant Meta, Broadcom et TSMC. Piper Sandler a initié sa couverture mercredi avec une recommandation « surpondérer » et un objectif de 170 $."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le nombre d'actions et la méthode du calcul de la capitalisation ne sont pas précisés.",
+     "L'effet de l'entrée dans le Nasdaq-100 n'est pas confirmé."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Anthropic tops $2T market cap for first time after 12% surge",
+      "url": "https://dealroom.co/news/183435-anthropic-tops-2t-market-cap-for-first-time-after-12-surge/",
+      "date": "2026-12-18"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "le-procureur-general-de-new-york-enquete-sur-ce-que-le-conseil-20261217",
+  "category": "tech",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-17",
+  "event_date": "2026-12-17",
+  "event_label": "17 décembre 2026",
+  "title": "Le procureur général de New York enquête sur ce que le conseil de Nvidia savait des liens avec Megaspeed",
+  "dek": "Un subpoena a été envoyé en novembre ; la Californie, des agences fédérales et le Congrès examinent aussi des questions d'exportation.",
+  "brief": "L'enquête porte sur la connaissance par le conseil et la direction des relations de Jensen Huang avec un ancien dirigeant de Megaspeed International.",
+  "body": [
+   {
+    "h": null,
+    "p": "La procureure générale de New York, Letitia James, examine ce que le conseil et les dirigeants de Nvidia savaient des relations de Jensen Huang avec un ancien dirigeant de Megaspeed International. Son bureau a émis un subpoena à Nvidia en novembre, d'après une information du Wall Street Journal. Jensen Huang a reconnu en novembre une liaison avec cette ancienne dirigeante."
+   },
+   {
+    "h": null,
+    "p": "La Californie a aussi adressé un subpoena à Nvidia, et des agences fédérales ainsi que le Congrès examinent des questions de contrôle des exportations liées à Megaspeed. En décembre, des procureurs américains ont affirmé qu'un homme d'affaires chinois avait travaillé avec Megaspeed pour détourner des serveurs équipés de puces Nvidia vers la Chine. Nvidia dit coopérer et annonce l'embauche d'un responsable de la conformité et de nouvelles mesures de suivi des puces."
+   }
+  ],
+  "figures": [
+   {
+    "v": "NY + CA",
+    "l": "États ayant adressé un subpoena",
+    "n": "novembre"
+   },
+   {
+    "v": "Déc.",
+    "l": "allégation de détournement de serveurs",
+    "n": "procureurs fédéraux"
+   },
+   {
+    "v": "Nov.",
+    "l": "émission du subpoena",
+    "n": "selon le Wall Street Journal"
+   }
+  ],
+  "moka_context": "Le contrôle des exportations limite la vente de technologies sensibles à certains pays.",
+  "why": "La page ne précise ni la base légale de l'enquête, ni son calendrier. Elle ne dit pas non plus si des poursuites sont envisagées.",
+  "unknowns": [
+   "La base légale, le calendrier et la teneur du subpoena ne sont pas publics.",
+   "La réponse du conseil n'est pas détaillée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : New York AG subpoenas Nvidia board over Huang affair, Megaspeed ties",
+    "date": "2026-12-17",
+    "web": "https://dealroom.co/news/182695-new-york-ag-subpoenas-nvidia-board-over-huang-affair-megaspeed-ties/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nvidia",
+   "Gouvernance",
+   "Exportations"
+  ],
+  "entities": [
+   "Nvidia",
+   "Letitia James",
+   "Jensen Huang",
+   "Megaspeed International"
+  ],
+  "cover": {
+   "big": "NY",
+   "small": "Enquête · Nvidia"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un subpoena ?",
+    "a": "Une injonction officielle de produire des documents ou de témoigner dans une enquête."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La procureure générale de New York enquête sur le conseil de Nvidia.",
+     "La Californie et le Congrès examinent aussi des questions d'exportation.",
+     "Nvidia dit coopérer."
+    ],
+    "why": "Une enquête d'État sur la gouvernance, après les rebondissements de novembre.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La procureure générale de New York, Letitia James, examine ce que le conseil et les dirigeants de Nvidia savaient des relations de Jensen Huang avec un ancien dirigeant de Megaspeed International. Son bureau a émis un subpoena à Nvidia en novembre, d'après une information du Wall Street Journal. Jensen Huang a reconnu en novembre une liaison avec cette ancienne dirigeante.",
+       "La Californie a aussi adressé un subpoena à Nvidia, et des agences fédérales ainsi que le Congrès examinent des questions de contrôle des exportations liées à Megaspeed. En décembre, des procureurs américains ont affirmé qu'un homme d'affaires chinois avait travaillé avec Megaspeed pour détourner des serveurs équipés de puces Nvidia vers la Chine. Nvidia dit coopérer et annonce l'embauche d'un responsable de la conformité et de nouvelles mesures de suivi des puces."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La base légale, le calendrier et la teneur du subpoena ne sont pas publics.",
+     "La réponse du conseil n'est pas détaillée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : New York AG subpoenas Nvidia board over Huang affair, Megaspeed ties",
+      "url": "https://dealroom.co/news/182695-new-york-ag-subpoenas-nvidia-board-over-huang-affair-megaspeed-ties/",
+      "date": "2026-12-17"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-berd-prete-jusqu-a-15-m-tnd-a-daam-tunisie-pour-financer-le-20261217",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 52,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-17",
+  "event_date": "2026-12-17",
+  "event_label": "17 décembre 2026",
+  "title": "La BERD prête jusqu'à 15 M TND à DAAM (Tunisie) pour financer les entrepreneurs de moins de 35 ans",
+  "dek": "Environ 4,86 M$ : la microfinance tunisienne reprêtera à des micro, petites et moyennes entreprises détenues ou dirigées par des jeunes.",
+  "brief": "Le prêt s'inscrit dans le programme Youth in Business de la BERD, avec assistance technique financée par la Suisse (SECO).",
+  "body": [
+   {
+    "h": null,
+    "p": "La BERD prête jusqu'à 15 millions de dinars tunisiens (environ 4,86 M$) à DAAM, institution de microfinance tunisienne anciennement appelée Centre Financier aux Entrepreneurs et présentée comme la troisième du pays. DAAM reprêtera aux MPME détenues ou dirigées par des personnes de moins de 35 ans, avec une attention particulière aux jeunes femmes."
+   },
+   {
+    "h": null,
+    "p": "Le prêt relève du programme Youth in Business, avec une assistance technique du Small Business Impact Fund soutenu par le SECO suisse et des incitations liées aux résultats. En janvier, la BERD avait annoncé une facilité semblable de 15 M TND pour Advans Tunisie et approuvé 10 M TND pour Taysir Microfinance. Depuis 2012, elle a investi plus de 3,4 Md€ dans 104 projets tunisiens, dont 67 % dans le privé."
+   }
+  ],
+  "figures": [
+   {
+    "v": "15 M TND",
+    "l": "prêt maximal",
+    "n": "≈ 4,86 M$"
+   },
+   {
+    "v": "< 35 ans",
+    "l": "public cible",
+    "n": "MPME de jeunes"
+   },
+   {
+    "v": "3,4 Md€",
+    "l": "investis par la BERD en Tunisie",
+    "n": "104 projets depuis 2012"
+   }
+  ],
+  "moka_context": "Des « incitations liées aux résultats » sont des primes versées si l'institution atteint des objectifs (par exemple le nombre de jeunes financés).",
+  "why": "Un petit prêt, qui s'ajoute à une série d'opérations similaires avec des institutions de microfinance tunisiennes.",
+  "unknowns": [
+   "Les décaissements, le nombre de bénéficiaires, les taux et les échéances ne sont pas indiqués.",
+   "Le budget de l'assistance technique et la contribution suisse ne sont pas précisés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EBRD lends up to $4.86M to Tunisia's DAAM for young-founder credit",
+    "date": "2026-12-17",
+    "web": "https://dealroom.co/news/182884-ebrd-lends-up-to-4-86m-to-tunisia-s-daam-for-young-founder-credit/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Tunisie",
+   "Microfinance",
+   "Jeunes",
+   "BERD"
+  ],
+  "entities": [
+   "BERD",
+   "DAAM",
+   "SECO",
+   "Advans Tunisie",
+   "Taysir Microfinance"
+  ],
+  "cover": {
+   "big": "15 M TND",
+   "small": "BERD · DAAM"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le SECO ?",
+    "a": "Le secrétariat d'État suisse à l'économie, qui finance des programmes de développement."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BERD prête jusqu'à 15 M TND à DAAM.",
+     "Cible : entrepreneurs de moins de 35 ans.",
+     "Suite d'opérations avec la microfinance tunisienne."
+    ],
+    "why": "Une petite ligne ciblée sur la jeunesse entrepreneuriale tunisienne.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La BERD prête jusqu'à 15 millions de dinars tunisiens (environ 4,86 M$) à DAAM, institution de microfinance tunisienne anciennement appelée Centre Financier aux Entrepreneurs et présentée comme la troisième du pays. DAAM reprêtera aux MPME détenues ou dirigées par des personnes de moins de 35 ans, avec une attention particulière aux jeunes femmes.",
+       "Le prêt relève du programme Youth in Business, avec une assistance technique du Small Business Impact Fund soutenu par le SECO suisse et des incitations liées aux résultats. En janvier, la BERD avait annoncé une facilité semblable de 15 M TND pour Advans Tunisie et approuvé 10 M TND pour Taysir Microfinance. Depuis 2012, elle a investi plus de 3,4 Md€ dans 104 projets tunisiens, dont 67 % dans le privé."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les décaissements, le nombre de bénéficiaires, les taux et les échéances ne sont pas indiqués.",
+     "Le budget de l'assistance technique et la contribution suisse ne sont pas précisés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EBRD lends up to $4.86M to Tunisia's DAAM for young-founder credit",
+      "url": "https://dealroom.co/news/182884-ebrd-lends-up-to-4-86m-to-tunisia-s-daam-for-young-founder-credit/",
+      "date": "2026-12-17"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "mcnichols-nigeria-lance-une-levee-de-3-05-md-ngn-combinant-off-20261216",
+  "category": "capital",
+  "kind": "actu",
+  "score": 50,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-16",
+  "event_date": "2026-12-16",
+  "event_label": "16 décembre 2026",
+  "title": "McNichols (Nigeria) lance une levée de 3,05 Md NGN combinant offre publique et émission de droits",
+  "dek": "Ouverte le 15 décembre et jusqu'au 25 janvier 2027 ; la SEC nigériane a autorisé les deux offres le 14 décembre.",
+  "brief": "L'offre publique vise 1,92 Md NGN à 3 NGN l'action ; l'émission de droits 1,12 Md NGN à 1,50 NGN l'action.",
+  "body": [
+   {
+    "h": null,
+    "p": "McNichols Consolidated, entreprise nigériane de biens de consommation, lance une levée de fonds propres de 3,05 milliards de nairas (environ 2,22 M$) combinant une offre publique et une émission de droits. Les deux offres ont ouvert le 15 décembre 2026 et se terminent le 25 janvier 2027 ; la SEC nigériane les a enregistrées et autorisées le 14 décembre."
+   },
+   {
+    "h": null,
+    "p": "L'offre publique porte sur 638,68 millions d'actions à 3 NGN, pour 1,92 Md NGN. L'émission de droits porte sur 744,53 millions d'actions à 1,50 NGN, pour 1,12 Md NGN : les actionnaires peuvent acheter deux actions nouvelles pour trois détenues à la clôture du 8 juillet 2026. L'entreprise dit que les fonds seront employés « strictement » selon le prospectus ; le secteur est en reprise de rentabilité, avec une demande inégale."
+   }
+  ],
+  "figures": [
+   {
+    "v": "3,05 Md NGN",
+    "l": "levée visée",
+    "n": "≈ 2,22 M$"
+   },
+   {
+    "v": "2 pour 3",
+    "l": "ratio de l'émission de droits",
+    "n": "actions détenues au 8 juillet"
+   },
+   {
+    "v": "25 janv.",
+    "l": "clôture des offres",
+    "n": "2027"
+   }
+  ],
+  "moka_context": "Une offre publique s'adresse à tous les investisseurs, pas seulement aux actionnaires actuels.",
+  "why": "Un montant modeste, qui illustre la recherche de capital des entreprises de consommation nigérianes. Les états financiers de McNichols ne sont pas publiés dans la source.",
+  "unknowns": [
+   "L'usage précis des fonds, les garants, les investisseurs et la valorisation ne sont pas indiqués.",
+   "Les résultats financiers de McNichols ne sont pas communiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : McNichols opens $2.22M share sale on Nigerian Exchange",
+    "date": "2026-12-16",
+    "web": "https://dealroom.co/news/182481-mcnichols-opens-2-22m-share-sale-on-nigerian-exchange/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "Bourse",
+   "Émission de droits"
+  ],
+  "entities": [
+   "McNichols Consolidated",
+   "SEC Nigeria",
+   "Nigerian Exchange"
+  ],
+  "cover": {
+   "big": "3,05 Md NGN",
+   "small": "McNichols"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une émission de droits ?",
+    "a": "Une société propose à ses actionnaires existants d'acheter de nouvelles actions, en priorité et souvent à prix réduit."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "McNichols lève 3,05 Md NGN (≈ 2,22 M$).",
+     "Offre publique à 3 NGN et émission de droits à 1,50 NGN.",
+     "Ouverte jusqu'au 25 janvier 2027."
+    ],
+    "why": "Une levée de fonds propres modeste pour une entreprise nigériane de consommation.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "McNichols Consolidated, entreprise nigériane de biens de consommation, lance une levée de fonds propres de 3,05 milliards de nairas (environ 2,22 M$) combinant une offre publique et une émission de droits. Les deux offres ont ouvert le 15 décembre 2026 et se terminent le 25 janvier 2027 ; la SEC nigériane les a enregistrées et autorisées le 14 décembre.",
+       "L'offre publique porte sur 638,68 millions d'actions à 3 NGN, pour 1,92 Md NGN. L'émission de droits porte sur 744,53 millions d'actions à 1,50 NGN, pour 1,12 Md NGN : les actionnaires peuvent acheter deux actions nouvelles pour trois détenues à la clôture du 8 juillet 2026. L'entreprise dit que les fonds seront employés « strictement » selon le prospectus ; le secteur est en reprise de rentabilité, avec une demande inégale."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "L'usage précis des fonds, les garants, les investisseurs et la valorisation ne sont pas indiqués.",
+     "Les résultats financiers de McNichols ne sont pas communiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : McNichols opens $2.22M share sale on Nigerian Exchange",
+      "url": "https://dealroom.co/news/182481-mcnichols-opens-2-22m-share-sale-on-nigerian-exchange/",
+      "date": "2026-12-16"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ }
+]

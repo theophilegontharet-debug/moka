@@ -94,7 +94,7 @@ h1,h2,h3{font-family:var(--font-head); color:var(--title); font-weight:600; text
 
 /* ---------- Barre d'onglets (mobile) ---------- */
 .tabbar{position:fixed; left:0; right:0; bottom:0; z-index:40; background:color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom)}
-.tabbar nav{display:grid; grid-template-columns:repeat(4,1fr); height:var(--tabbar-h); max-width:560px; margin:0 auto}
+.tabbar nav{display:grid; grid-template-columns:repeat(5,1fr); height:var(--tabbar-h); max-width:560px; margin:0 auto}
 .tabbar a{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; font-size:11px; font-weight:600; color:var(--muted); position:relative}
 .tabbar a[aria-current="page"]{color:var(--accent-strong)}
 .tabbar a[aria-current="page"] .ico{stroke-width:2.2}
@@ -303,6 +303,29 @@ details.q p{margin:0 0 var(--s4); font-size:17px; line-height:1.6}
 .points li{counter-increment:pt; display:grid; grid-template-columns:30px 1fr; gap:var(--s3); font-size:19px; line-height:1.5; color:var(--title); font-weight:500}
 .points li::before{content:counter(pt); display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--cream); color:var(--mocha); font-family:var(--font-head); font-weight:600; font-size:14px; margin-top:1px}
 :root[data-theme="dark"] .points li::before{background:#3A2B20; color:var(--latte)}
+/* lecture : « lu » + historique + quiz */
+.meta .lu{color:var(--c-ecoafrique); font-weight:600}
+.card.is-lu h3,.row.is-lu h3{opacity:.74}
+.lu-flag{display:inline-flex; align-items:center; gap:6px; margin:10px 0 0; padding:5px 12px; border-radius:var(--r-pill); background:var(--soft); color:var(--c-ecoafrique); font-size:13px; font-weight:600}
+.segs{display:flex; flex-wrap:wrap; gap:8px; margin:var(--s3) 0 var(--s4)}
+.segs .chip[aria-current=page]{background:var(--espresso); border-color:var(--espresso); color:var(--ivory)}
+.day-h{margin:var(--s5) 0 0; font-size:var(--t-sm); font-weight:700; color:var(--muted); text-transform:capitalize; letter-spacing:.02em}
+.quiz{max-width:640px}
+.q-top{display:flex; align-items:center; gap:10px; font-size:13px; color:var(--muted); font-weight:600; margin:var(--s3) 0}
+.q-bar{flex:1; height:6px; border-radius:6px; background:var(--line); overflow:hidden} .q-bar i{display:block; height:100%; background:var(--accent); border-radius:6px}
+.q-card{background:var(--surface); border-radius:var(--r-md); padding:var(--s5); box-shadow:var(--shadow)}
+.q-card h2{font-size:var(--t-lg); line-height:1.3; margin:6px 0 var(--s4)}
+.q-opts{display:grid; gap:10px}
+.q-opt{display:block; width:100%; text-align:left; font:inherit; font-weight:600; color:var(--title); padding:13px 16px; min-height:48px; border-radius:14px; border:1.5px solid var(--line); background:var(--bg); cursor:pointer; transition:border-color .15s, background .15s}
+.q-opt:hover:not([disabled]){border-color:var(--latte)}
+.q-opt[disabled]{cursor:default}
+.q-opt.ok{border-color:#4E8A5A; background:rgba(78,138,90,.14)}
+.q-opt.ko{border-color:#B4503C; background:rgba(180,80,60,.14)}
+.q-fb b{display:block; margin-bottom:2px}
+.q-fb{margin-top:var(--s4); padding:12px 14px; border-radius:12px; background:var(--soft); font-size:14px; line-height:1.45}
+.q-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:var(--s4); align-items:center}
+.q-score{font-size:56px; font-weight:800; line-height:1; color:var(--title)}
+.q-miss{margin:var(--s4) 0 0; padding:0; list-style:none; display:grid; gap:8px; font-size:14px} .q-miss a{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
 .linkbtn{color:var(--accent); font-weight:600; text-decoration:underline; text-underline-offset:3px}
 .deep{font-size:18px; line-height:1.7; margin-top:var(--s8); padding-top:var(--s6); border-top:1px solid var(--line)}
 .deep p{margin:0 0 1.1em; max-width:64ch}
@@ -470,6 +493,7 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
       <a href="#" data-tab="home"><svg class="ico" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>À la une</a>
       <a href="#rubriques" data-tab="cats"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>Rubriques</a>
       <a href="#saved" data-tab="saved"><svg class="ico" viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-3.8L6 20V5a1 1 0 0 1 1-1z"/></svg>Sauvegardés <span class="cnt" data-savedcount hidden></span></a>
+      <a href="#quiz" data-tab="quiz"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.5a2.4 2.4 0 1 1 3.3 2.2c-.7.3-1 .8-1 1.5M12 16.6h.01"/></svg>Quiz</a>
       <a href="#sources" data-tab="sources"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>Sources</a>
     </nav>
   </div>
@@ -485,6 +509,7 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
   <a href="#" data-tab="home"><svg class="ico" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>À la une</a>
   <a href="#rubriques" data-tab="cats"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>Rubriques</a>
   <a href="#saved" data-tab="saved"><svg class="ico" viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-3.8L6 20V5a1 1 0 0 1 1-1z"/></svg>Sauvegardés<span class="cnt" data-savedcount hidden></span></a>
+  <a href="#quiz" data-tab="quiz"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.7 9.5a2.4 2.4 0 1 1 3.3 2.2c-.7.3-1 .8-1 1.5M12 16.6h.01"/></svg>Quiz</a>
   <a href="#sources" data-tab="sources"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>Sources</a>
 </nav></div>
 
@@ -616,14 +641,24 @@ function flags(a){
 function pubLabel(a){ if(!a.pdate) return "Date non confirmée"; const d=fmtDate(a.pdate,{day:"numeric",month:"short"}); return (a.synth?"Rédigé le ":"Publié le ")+d; }
 function metaHTML(a, short=false){
   const n=srcNames(a);
-  return `<div class="meta"><span class="pd">${esc(pubLabel(a))}</span><span>${n.length>1?`${n.length} sources`:esc(n[0]||"")}</span>${short?"":`<span>${esc(a.event_label||fmtDate(a.event_date))}</span>`}<span>${readMin(a)} min</span>${S.saved.has(a.id)?`<span style="color:var(--accent);font-weight:600">Sauvegardé</span>`:""}</div>`;
+  return `<div class="meta"><span class="pd">${esc(pubLabel(a))}</span><span>${n.length>1?`${n.length} sources`:esc(n[0]||"")}</span>${short?"":`<span>${esc(a.event_label||fmtDate(a.event_date))}</span>`}<span>${readMin(a)} min</span>${luDe(a.id)?`<span class="lu">✓ Lu ${esc(luCourt(luDe(a.id)))}</span>`:""}${S.saved.has(a.id)?`<span style="color:var(--accent);font-weight:600">Sauvegardé</span>`:""}</div>`;
 }
 function rowCard(a){
-  return `<a class="row" href="#a-${esc(a.id)}"><div>${eyebrow(a)}<h3>${esc(a.title)}</h3>${metaHTML(a,true)}</div>${mediaHTML(a,{w:320,h:320,badge:false,big:false})}</a>`;
+  return `<a class="row${luDe(a.id)?" is-lu":""}" href="#a-${esc(a.id)}"><div>${eyebrow(a)}<h3>${esc(a.title)}</h3>${metaHTML(a,true)}</div>${mediaHTML(a,{w:320,h:320,badge:false,big:false})}</a>`;
 }
+/* ---------- « Lu » : date de lecture visible ---------- */
+function luDe(id){ return (S.lus && S.lus[id]) || 0; }
+function luHeure(ts){ return new Date(ts).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"}); }
+function luJour0(ts){ const d=new Date(ts); d.setHours(0,0,0,0); return d.getTime(); }
+function luCourt(ts){ const j=Math.round((luJour0(Date.now())-luJour0(ts))/864e5);
+  if(j<=0) return "aujourd'hui à "+luHeure(ts); if(j===1) return "hier à "+luHeure(ts);
+  return "le "+new Date(ts).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}); }
+function luJourLabel(ts){ const j=Math.round((luJour0(Date.now())-luJour0(ts))/864e5);
+  if(j<=0) return "Aujourd'hui"; if(j===1) return "Hier";
+  return new Date(ts).toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"}); }
 function card(a){
   const dark = a.kind==="analyse";
-  return `<a class="card${dark?" dark":""}" href="#a-${esc(a.id)}">${mediaHTML(a,{w:800,h:500})}<div class="c-body">${eyebrow(a)}<h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p>${flags(a)}${metaHTML(a)}</div></a>`;
+  return `<a class="card${dark?" dark":""}${luDe(a.id)?" is-lu":""}" href="#a-${esc(a.id)}">${mediaHTML(a,{w:800,h:500})}<div class="c-body">${eyebrow(a)}<h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p>${flags(a)}${metaHTML(a)}</div></a>`;
 }
 function footer(){
   const m=S.meta; const auto = m && m.last_run ? `Dernière relève automatique : ${fmtDate(m.last_run,{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}.` : `Édition rédigée par Claude le 7 novembre 2026 à partir de vos newsletters ; la relève automatique n'a pas encore été lancée.`;
@@ -744,10 +779,66 @@ function viewCat(id){
   $app.innerHTML = `<section class="hello"><div class="d"><span class="eyebrow" style="--cat:${c?c.color:"var(--accent)"}"><i></i>Rubrique</span></div><h1>${esc(c?c.name:id)}</h1></section>`+catsBar(id)+statusNotice()+
     (first?`<div class="mix" style="margin-top:8px">${card(first)}<div class="stack">${more.map(rowCard).join("")}</div></div>`:`<div class="empty">Rien dans cette rubrique pour l'instant.</div>`)+footer();
 }
+function savedTabs(act){ const n=S.articles.filter(a=>luDe(a.id)).length;
+  return `<div class="segs"><a class="chip" href="#saved" ${act==="saved"?'aria-current="page"':""}>Sauvegardés</a><a class="chip" href="#lus" ${act==="lus"?'aria-current="page"':""}>Historique de lecture · ${n}</a></div>`; }
+function viewLus(){
+  setNav("saved"); if(!S.loaded) return;
+  const lus=S.articles.filter(a=>luDe(a.id)).sort((x,y)=>luDe(y.id)-luDe(x.id));
+  let h=`<section class="hello"><div class="d">Vos lectures</div><h1>Historique de lecture</h1><p>Chaque article ouvert est marqué « lu », avec la date de votre dernière lecture. Cet historique suit vos appareils liés à la synchronisation.</p></section>${savedTabs("lus")}`;
+  if(!lus.length) h+=`<div class="empty"><h2>Rien de lu pour l'instant</h2>Ouvrez un article : il apparaîtra ici avec sa date de lecture.</div>`;
+  else { let jour=""; h+=`<div class="stack" style="max-width:760px">`;
+    for(const a of lus){ const l=luJourLabel(luDe(a.id)); if(l!==jour){ jour=l; h+=`<h2 class="day-h">${esc(l)}</h2>`; } h+=rowCard(a); }
+    h+=`</div><div class="q-actions"><a class="btn primary" href="#quiz">Me tester sur ces lectures</a></div>`; }
+  $app.innerHTML=h+footer();
+}
+/* ---------- Quiz : questions tirées des articles déjà lus ---------- */
+const QUIZ_N=10;
+function qMel(t){ const r=t.slice(); for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]]; } return r; }
+function qSig(v){ return String(v).replace(/\d+([.,]\d+)?/g,"#"); }
+function qLundi(d){ const x=new Date(d+"T12:00:00"); const k=(x.getDay()+6)%7; x.setDate(x.getDate()-k); return x.toISOString().slice(0,10); }
+function qSemLabel(m){ const a=new Date(m+"T12:00:00"), b=new Date(a); b.setDate(b.getDate()+6); const f=(d,y)=>d.toLocaleDateString("fr-FR",{day:"numeric",month:"short"}); return f(a)+" – "+f(b); }
+function quizBuild(){
+  const lus=S.articles.filter(a=>luDe(a.id)&&a.pdate), tous=S.articles.filter(a=>a.pdate); if(lus.length<3) return null;
+  const sorted=a=>a, out=[];
+  const opts=(bonne,faux,n=4)=>{ const f=[...new Set(faux.filter(x=>x&&x!==bonne))]; const m=qMel(f).slice(0,n-1); if(m.length<2) return null; return qMel([bonne,...m]); };
+  const gen={
+    chiffre(a){ const fs=(a.figures||[]).filter(f=>/\d/.test(f.v)&&f.v.length<=14&&f.l&&f.l.length<=60); if(!fs.length) return null; const f=fs[Math.floor(Math.random()*fs.length)];
+      const sig=qSig(f.v); const faux=[...fs.map(x=>x.v), ...tous.flatMap(x=>(x.figures||[]).map(y=>y.v)).filter(v=>qSig(v)===sig)];
+      const o=opts(f.v,faux); if(!o) return null; return {t:"Chiffre", q:`Dans « ${a.title} », quelle valeur est associée à « ${f.l} » ?`, o, b:f.v, e:f.n||"", a}; },
+    titre(a){ const faux=qMel(tous.filter(x=>x.id!==a.id&&x.category===a.category)).slice(0,6).map(x=>x.title); const o=opts(a.title,faux); if(!o||!a.dek) return null; return {t:"Titre", q:`Quel article correspond à ce résumé ? « ${a.dek} »`, o, b:a.title, e:"", a}; },
+    semaine(a){ const m=qLundi(a.pdate), b=qSemLabel(m); const d=[-14,-7,7,14].map(k=>{ const x=new Date(m+"T12:00:00"); x.setDate(x.getDate()+k); return x.toISOString().slice(0,10); }).filter(x=>x<=new Date().toISOString().slice(0,10)).map(qSemLabel); const o=opts(b,d); if(!o) return null; return {t:"Date", q:`Quelle semaine a été publié « ${a.title} » ?`, o, b, e:"", a}; },
+    rubrique(a){ const b=CAT[a.category]?.name; if(!b) return null; const o=opts(b,CATS.map(c=>c.name)); if(!o) return null; return {t:"Rubrique", q:`Dans quelle rubrique Moka classe-t-on « ${a.title} » ?`, o, b, e:"", a}; },
+    acteur(a){ const en=(a.entities||[]).filter(x=>x&&x.length<=28); if(!en.length) return null; const b=en[Math.floor(Math.random()*en.length)]; const autres=tous.filter(x=>x.id!==a.id).flatMap(x=>x.entities||[]).filter(x=>x&&x.length<=28&&!(a.entities||[]).includes(x)); const o=opts(b,qMel(autres).slice(0,8)); if(!o) return null; return {t:"Acteur", q:`Laquelle de ces entités est citée dans « ${a.title} » ?`, o, b, e:"", a}; }
+  };
+  const types=["chiffre","chiffre","acteur","titre","semaine","rubrique"]; const pool=qMel(lus); let i=0, essais=0;
+  while(out.length<QUIZ_N && essais<400){ essais++; const a=pool[i++%pool.length]; const t=types[Math.floor(Math.random()*types.length)];
+    if(out.some(q=>q.a.id===a.id && q.t.toLowerCase()===t) ) continue;
+    const q=gen[t](a); if(q && !out.some(z=>z.q===q.q)) out.push(q); }
+  return out.length>=3 ? out : null;
+}
+function viewQuiz(){
+  setNav("quiz"); if(!S.loaded) return;
+  const nbLus=S.articles.filter(a=>luDe(a.id)).length;
+  const Q=S.quiz;
+  const entete=`<section class="hello"><div class="d">Se tester</div><h1>Quiz actualité</h1><p>Des questions tirées uniquement des articles que vous avez déjà lus.</p></section>`;
+  if(!Q){
+    if(nbLus<3){ $app.innerHTML=entete+`<div class="empty"><h2>Lisez d'abord quelques articles</h2>Il faut au moins 3 articles lus pour lancer un quiz (vous en avez ${nbLus}). Chaque article ouvert compte automatiquement.<div class="q-actions"><a class="btn primary" href="#">Aller aux actualités</a></div></div>`+footer(); return; }
+    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><h2>${Math.min(QUIZ_N,Math.max(3,nbLus*2))} questions environ sur vos ${nbLus} articles lus</h2><p style="color:var(--muted);margin:0 0 var(--s4)">Chiffres, entreprises, rubriques, dates : choisissez la bonne réponse, la correction s'affiche tout de suite.</p><div class="q-actions" style="margin-top:0"><button class="btn primary" id="qGo" type="button">Commencer</button><a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
+    $app.querySelector("#qGo").onclick=()=>{ const qs=quizBuild(); if(!qs){ $app.querySelector(".q-card").insertAdjacentHTML("beforeend",`<p class="q-fb">Pas assez de matière pour créer des questions fiables. Lisez quelques articles de plus.</p>`); return; } S.quiz={qs,i:0,score:0,rep:[],choisi:null}; viewQuiz(); };
+    return; }
+  if(Q.i>=Q.qs.length){
+    const rate=Q.qs.map((q,k)=>({q,ok:Q.rep[k]===q.b})), n=rate.filter(r=>r.ok).length, rates=rate.filter(r=>!r.ok);
+    $app.innerHTML=entete+`<div class="quiz"><div class="q-card"><div class="q-score">${n}<small style="font-size:24px;color:var(--muted)"> / ${Q.qs.length}</small></div><h2>${n===Q.qs.length?"Sans faute":n>=Q.qs.length*0.7?"Bien suivi":n>=Q.qs.length*0.4?"Pas mal, à consolider":"À relire"}</h2>${rates.length?`<p style="color:var(--muted);margin:0">À revoir :</p><ul class="q-miss">${rates.map(r=>`<li><a href="#a-${esc(r.q.a.id)}">${esc(r.q.a.title)}</a> — réponse : ${esc(r.q.b)}</li>`).join("")}</ul>`:""}<div class="q-actions"><button class="btn primary" id="qAgain" type="button">Rejouer</button><a class="btn" href="#lus">Historique de lecture</a></div></div></div>`+footer();
+    $app.querySelector("#qAgain").onclick=()=>{ S.quiz=null; viewQuiz(); }; return; }
+  const q=Q.qs[Q.i], rep=Q.choisi;
+  $app.innerHTML=entete+`<div class="quiz"><div class="q-top"><span>Question ${Q.i+1} / ${Q.qs.length}</span><span class="q-bar"><i style="width:${Math.round(Q.i/Q.qs.length*100)}%"></i></span><span>${esc(q.t)}</span></div><div class="q-card"><h2>${esc(q.q)}</h2><div class="q-opts" role="group" aria-label="Réponses">${q.o.map((o,k)=>`<button type="button" class="q-opt${rep!=null?(o===q.b?" ok":o===rep?" ko":""):""}" data-k="${k}" ${rep!=null?"disabled":""}>${esc(o)}</button>`).join("")}</div>${rep!=null?`<div class="q-fb" role="status"><b>${rep===q.b?"Bonne réponse.":"Raté — c’était : "+esc(q.b)}</b>${q.e?esc(q.e)+" · ":""}<a class="linkbtn" href="#a-${esc(q.a.id)}">Relire l'article</a></div><div class="q-actions"><button class="btn primary" id="qNext" type="button">${Q.i+1<Q.qs.length?"Question suivante":"Voir mon score"}</button></div>`:""}</div></div>`+footer();
+  $app.querySelectorAll(".q-opt").forEach(b=>b.onclick=()=>{ if(Q.choisi!=null) return; Q.choisi=q.o[+b.dataset.k]; Q.rep[Q.i]=Q.choisi; viewQuiz(); const n=$app.querySelector("#qNext"); if(n) n.focus(); });
+  const nx=$app.querySelector("#qNext"); if(nx) nx.onclick=()=>{ Q.i++; Q.choisi=null; viewQuiz(); window.scrollTo(0,0); };
+}
 function viewSaved(){
   setNav("saved"); if(!S.loaded) return;
   const list=S.articles.filter(a=>S.saved.has(a.id)).sort(byScore);
-  $app.innerHTML = `<section class="hello"><div class="d">Votre sélection</div><h1>Sauvegardés</h1><p>${S.uid?"Synchronisés avec votre compte, sur téléphone comme sur ordinateur.":"Enregistrés sur cet appareil."}</p></section>`+
+  $app.innerHTML = `<section class="hello"><div class="d">Votre sélection</div><h1>Sauvegardés</h1><p>${S.uid?"Synchronisés avec votre compte, sur téléphone comme sur ordinateur.":"Enregistrés sur cet appareil."}</p></section>${savedTabs("saved")}`+
     (list.length?`<div class="stack" style="max-width:760px">${list.map(rowCard).join("")}</div>`:`<div class="empty"><h2>Rien de sauvegardé</h2>Dans un article, touchez l'icône marque-page pour le retrouver ici.</div>`)+footer();
 }
 function chartHTML(ch){
@@ -831,6 +922,7 @@ function setFormat(f, a){
 function viewArticle(id){
   setNav(""); if(!S.loaded) return;
   const a=S.articles.find(x=>x.id===id);
+  const luAvant = a ? luDe(id) : 0;
   if(a) RAPPELS.lu(id);
   if(!a){ $app.innerHTML=`<div class="reader"><div class="reader-bar"><a class="icon-btn" href="#" aria-label="Retour">${I.back}</a></div><div class="empty"><h2>Article introuvable</h2>Il a peut-être été retiré de la base.</div></div>`; return; }
   const saved=S.saved.has(a.id); const v=VERIF[a.origin==="auto"?"auto":a.verification]||{};
@@ -851,7 +943,7 @@ function viewArticle(id){
     </div>
     <div class="r-hero">${mediaHTML(a,{w:1200,h:750,big:false,badge:!photoSrc(a)})}<div class="caption">${caption}${S.assets&&S.isOwner?`<button type="button" id="photoBtn">${im&&photoSrc(a)?"Changer la photo":"Ajouter une photo"}</button>`:""}</div></div>
     <div id="photoForm"></div>
-    <header class="r-head">${eyebrow(a)}<h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p></header>
+    <header class="r-head">${eyebrow(a)}<h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p><div class="lu-flag" id="luFlag">${luAvant?`✓ Déjà lu · ${esc(luCourt(luAvant))}`:"✓ Marqué comme lu"}</div></header>
     <div class="r-meta"><div class="srcdots">${names.slice(0,3).map(n=>`<span title="${esc(n)}">${esc(initials(n))}</span>`).join("")}</div>
       <span><b>${esc(names.join(", "))}</b></span><span>Événement : <b>${esc(a.event_label||fmtDate(a.event_date))}</b></span><span>${a.pdate?`${a.synth?"Synthèse Moka rédigée le":"Publié le"} <b>${esc(fmtDate(a.pdate,{day:"numeric",month:"long",year:"numeric"}))}</b>`:`Date de publication non confirmée`}</span><span>Ajouté à Moka le <b>${esc(fmtDate(addedOf(a),{day:"numeric",month:"long",year:"numeric"}))}</b></span></div>
     <div class="legend-line" style="margin-top:12px"><span class="tag ${v.cls||""}">${a.verification==="rapporte"&&a.origin!=="auto"?I.check:""}${esc(v.t||"")}</span>${a.moka_context?`<span class="tag">${I.book}Contexte Moka ajouté</span>`:""}${a.unknowns?.length?`<span class="tag">${I.help}${a.unknowns.length} inconnue${a.unknowns.length>1?"s":""}</span>`:""}</div>
@@ -968,7 +1060,9 @@ const NOTIF_DEF = {fuseau:"Africa/Abidjan", max_jour:4, silence:{debut:22,fin:7}
 const JOURS_FR=["lun","mar","mer","jeu","ven","sam","dim"];
 const RAPPELS = {
   db(){ return new Promise((ok,ko)=>{ const r=indexedDB.open("moka-rappels",2); r.onupgradeneeded=()=>{ const d=r.result; for(const n of ["lus","montres","ecoutes"]) if(!d.objectStoreNames.contains(n)) d.createObjectStore(n); }; r.onsuccess=()=>ok(r.result); r.onerror=()=>ko(r.error); }); },
-  async lu(id){ try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(Date.now(),id); SYNCHRO.planifier(); }catch(e){} },
+  async lu(id){ const t=Date.now(); S.lus=S.lus||{}; S.lus[id]=t; try{ const d=await this.db(); d.transaction("lus","readwrite").objectStore("lus").put(t,id); SYNCHRO.planifier(); }catch(e){} },
+  async chargerLus(){ try{ const d=await this.db(); const o=await new Promise((ok,ko)=>{ const r={}; const q=d.transaction("lus").objectStore("lus").openCursor(); q.onsuccess=()=>{ const c=q.result; if(c){ r[c.key]=+c.value||0; c.continue(); } else ok(r); }; q.onerror=()=>ko(q.error); });
+      S.lus=Object.assign(o,S.lus||{}); if(S.loaded && (["","#lus","#quiz"].includes(location.hash)||/^#(cat-|semaine-)/.test(location.hash))) rerender(); }catch(e){ S.lus=S.lus||{}; } },
   async ecoute(id){ try{ const d=await this.db(); d.transaction("ecoutes","readwrite").objectStore("ecoutes").put(Date.now(),id); SYNCHRO.planifier(); }catch(e){} },
   async compte(store){ try{ const d=await this.db(); return await new Promise((ok,ko)=>{ const q=d.transaction(store).objectStore(store).count(); q.onsuccess=()=>ok(q.result); q.onerror=()=>ko(q.error); }); }catch(e){ return 0; } },
   prefs(){ let p={}; try{ p=JSON.parse(localStorage.getItem("moka.notif.prefs")||"{}"); }catch(e){}
@@ -1022,10 +1116,12 @@ const SYNCHRO = {
   async ecrireLocal(e){
     try{ const d=await RAPPELS.db(); for(const st of ["lus","ecoutes","montres"]){ const ids=Object.keys(e[st]||{}); if(!ids.length) continue;
       await new Promise((ok,ko)=>{ const t=d.transaction(st,"readwrite"), os=t.objectStore(st); for(const id of ids) os.put(e[st][id],id); t.oncomplete=ok; t.onerror=()=>ko(t.error); }); } }catch(err){}
-    const avant=[...S.saved].sort().join("|");
+    const avant=[...S.saved].sort().join("|"); let luNouveau=false;
+    for(const [id,t] of Object.entries(e.lus||{})){ S.lus=S.lus||{}; if((S.lus[id]||0)<t){ S.lus[id]=t; luNouveau=true; } }
     S.saved=new Set(Object.entries(e.saved||{}).filter(([,v])=>v[1]===1).map(([id])=>id));
     try{ localStorage.setItem("moka.saved",JSON.stringify([...S.saved])); localStorage.setItem("moka.saved.t",JSON.stringify(e.saved||{})); }catch(err){}
-    if(avant!==[...S.saved].sort().join("|")){ setNav(""); if(["","#saved"].includes(location.hash)||location.hash.startsWith("#cat-")) rerender(); } },
+    if(avant!==[...S.saved].sort().join("|")){ setNav(""); if(["","#saved"].includes(location.hash)||location.hash.startsWith("#cat-")) rerender(); }
+    else if(luNouveau && (["","#lus"].includes(location.hash)||/^#(cat-|semaine-)/.test(location.hash))) rerender(); },
   prefsLire(){ let t=0; try{ t=+localStorage.getItem("moka.notif.prefs.t")||0; }catch(e){} return {prefs:RAPPELS.prefs(), t}; },
   prefsEcrire(p,t){ try{ localStorage.setItem("moka.notif.prefs",JSON.stringify(p)); localStorage.setItem("moka.notif.prefs.t",String(t)); }catch(e){} },
   async sub(){ try{ if(!RAPPELS.supporte() || Notification.permission!=="granted") return null; const reg=await Promise.race([RAPPELS.reg(), new Promise(r=>setTimeout(()=>r(null),3000))]); if(!reg) return null; const s=await reg.pushManager.getSubscription(); return s?s.toJSON():null; }catch(e){ return null; } },
@@ -1151,6 +1247,8 @@ function route(){
   if(h==="sans-date") return viewUndated();
   if(h==="rubriques") return viewCats();
   if(h==="saved") return viewSaved();
+  if(h==="lus") return viewLus();
+  if(h==="quiz") return viewQuiz();
   if(h==="sources") return viewSources();
   if(h==="rappels"||h==="notifications") return viewRappels();
   return viewHome();
@@ -1349,7 +1447,7 @@ const MokaAudio = (()=>{
 
 /* ---------- Démarrage ---------- */
 async function boot(){
-  loadLocalSaved(); setNav("home"); SYNCHRO.init();
+  loadLocalSaved(); setNav("home"); RAPPELS.chargerLus(); SYNCHRO.init();
   const use = (n)=> (window.claude && typeof window.claude.use==="function") ? window.claude.use(n).catch(()=>null) : Promise.resolve(null);
   const [db,user] = await Promise.all([use("db"),use("user")]);
   S.db=db; S.user=user;

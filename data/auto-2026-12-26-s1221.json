@@ -1,0 +1,1905 @@
+[
+ {
+  "id": "le-nigeria-cede-51-de-deux-raffineries-d-etat-a-un-consortium-20261225",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-25",
+  "event_date": "2026-12-25",
+  "event_label": "25 décembre 2026",
+  "title": "Le Nigeria cède 51 % de deux raffineries d'État à un consortium chinois",
+  "dek": "Warri et Port Harcourt : le consortium Sanjiang–New Future prend la direction opérationnelle ; le prix n'est pas communiqué.",
+  "brief": "Les accords ont été signés à Jiaxing (Chine) le 4 décembre ; la mobilisation physique est attendue début 2027.",
+  "body": [
+   {
+    "h": null,
+    "p": "La NNPC a convenu de transférer le contrôle majoritaire de ses raffineries de Warri et de Port Harcourt au consortium Sanjiang–New Future, dans le cadre d'un « partenariat technique en capital ». Le consortium, composé de Sanjiang Chemical Company et de Xingcheng (Fuzhou) Industrial Park Operation and Management, prend 51 % et la direction opérationnelle ; la NNPC garde 49 %."
+   },
+   {
+    "h": null,
+    "p": "Un accord de collaboration, une feuille de termes et deux accords-cadres ont été signés à Jiaxing le 4 décembre 2026. La mobilisation physique est attendue début 2027 ; une usine de méthanol de 2,4 millions de tonnes par an est visée pour décembre 2030. Selon Daily Trust, le Nigeria avait dépensé environ 2,39 Md$ pour ces raffineries sous l'administration précédente ; Port Harcourt avait redémarré en novembre 2024 et s'était arrêtée en mai 2025."
+   }
+  ],
+  "figures": [
+   {
+    "v": "51 %",
+    "l": "part du consortium chinois",
+    "n": "NNPC garde 49 %"
+   },
+   {
+    "v": "≈ 2,39 Md$",
+    "l": "dépensé auparavant selon Daily Trust",
+    "n": "réhabilitation"
+   },
+   {
+    "v": "Début 2027",
+    "l": "mobilisation attendue",
+    "n": "méthanol : déc. 2030"
+   }
+  ],
+  "moka_context": "Un « partenariat technique en capital » associe un partenaire technique à une participation au capital plutôt qu'à un simple contrat.",
+  "why": "Le Nigeria confie à un partenaire étranger des raffineries qui n'ont pas tenu leur promesse. L'absence de prix et de calendrier financier est notable.",
+  "unknowns": [
+   "Le prix payé, les engagements de capitaux frais et le traitement des dettes ne sont pas indiqués.",
+   "Une partie de l'information (dépenses passées) vient de Daily Trust, non consulté."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Nigeria hands control of two refineries to Chinese consortium",
+    "date": "2026-12-25",
+    "web": "https://dealroom.co/news/184866-nigeria-hands-control-of-two-refineries-to-chinese-consortium-spurring-d/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "Raffinage",
+   "NNPC",
+   "Chine"
+  ],
+  "entities": [
+   "NNPC",
+   "Sanjiang Chemical Company",
+   "Xingcheng (Fuzhou) Industrial Park",
+   "Warri",
+   "Port Harcourt"
+  ],
+  "cover": {
+   "big": "51 %",
+   "small": "Raffineries nigérianes"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi le Nigeria importe-t-il du carburant malgré ses raffineries ?",
+    "a": "Ses raffineries publiques ont fonctionné de manière intermittente ; la source cite l'arrêt de Port Harcourt en mai 2025."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La NNPC cède 51 % de Warri et Port Harcourt à un consortium chinois.",
+     "Signature le 4 décembre à Jiaxing ; mobilisation début 2027.",
+     "Prix et engagements financiers non publiés."
+    ],
+    "why": "Un pari de redressement industriel, sans conditions financières publiques.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La NNPC a convenu de transférer le contrôle majoritaire de ses raffineries de Warri et de Port Harcourt au consortium Sanjiang–New Future, dans le cadre d'un « partenariat technique en capital ». Le consortium, composé de Sanjiang Chemical Company et de Xingcheng (Fuzhou) Industrial Park Operation and Management, prend 51 % et la direction opérationnelle ; la NNPC garde 49 %.",
+       "Un accord de collaboration, une feuille de termes et deux accords-cadres ont été signés à Jiaxing le 4 décembre 2026. La mobilisation physique est attendue début 2027 ; une usine de méthanol de 2,4 millions de tonnes par an est visée pour décembre 2030. Selon Daily Trust, le Nigeria avait dépensé environ 2,39 Md$ pour ces raffineries sous l'administration précédente ; Port Harcourt avait redémarré en novembre 2024 et s'était arrêtée en mai 2025."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix payé, les engagements de capitaux frais et le traitement des dettes ne sont pas indiqués.",
+     "Une partie de l'information (dépenses passées) vient de Daily Trust, non consulté."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Nigeria hands control of two refineries to Chinese consortium",
+      "url": "https://dealroom.co/news/184866-nigeria-hands-control-of-two-refineries-to-chinese-consortium-spurring-d/",
+      "date": "2026-12-25"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "afg-bank-cameroun-obtient-un-pret-syndique-de-65-m-pour-les-pm-20261224",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-24",
+  "event_date": "2026-12-24",
+  "event_label": "24 décembre 2026",
+  "title": "AFG Bank Cameroun obtient un prêt syndiqué de 65 M€ pour les PME",
+  "dek": "Prêt à cinq ans signé le 18 décembre, arrangé par FMO et Swedfund ; au moins 30 % pour les entreprises de femmes.",
+  "brief": "Environ 69,4 M$ (42,6 Md FCFA), avec garantie de la maison mère AFG Holding et couverture du dispositif EFSD+.",
+  "body": [
+   {
+    "h": null,
+    "p": "AFG Bank Cameroun a obtenu un prêt syndiqué à cinq ans de 65 millions d'euros (42,6 milliards de FCFA, environ 69,4 M$), signé le 18 décembre, réservé aux PME de tous secteurs au Cameroun. Les arrangeurs sont le néerlandais FMO et le suédois Swedfund ; le belge BIO participe aussi. FMO avait approuvé en avril un prêt senior de 30 M€ au sein du syndicat."
+   },
+   {
+    "h": null,
+    "p": "Le prêt est garanti par la maison mère AFG Holding (Côte d'Ivoire) et couvert par le Fonds européen pour le développement durable Plus (outil Global Gateway). Au moins 30 % (19,5 M€) sont réservés aux PME détenues majoritairement par des femmes, ou dont les femmes détiennent au moins 30 % des sièges du conseil. Au troisième trimestre 2026, les prêts à moyen et long terme représentaient 19,3 % des nouveaux crédits aux PME ; le taux moyen était de 11,96 % pour les PME contre 7,70 % pour les grandes entreprises."
+   }
+  ],
+  "figures": [
+   {
+    "v": "65 M€",
+    "l": "prêt syndiqué à 5 ans",
+    "n": "≈ 69,4 M$"
+   },
+   {
+    "v": "≥ 30 %",
+    "l": "réservés aux PME de femmes",
+    "n": "19,5 M€"
+   },
+   {
+    "v": "11,96 % vs 7,70 %",
+    "l": "taux moyen PME contre grandes entreprises",
+    "n": "Cameroun, T3 2026"
+   }
+  ],
+  "moka_context": "Le dispositif EFSD+ de l'Union européenne couvre une partie du risque des prêteurs pour les inciter à financer des pays à risque.",
+  "why": "Le surcoût du crédit aux PME camerounaises est de plus de quatre points face aux grandes entreprises, ce qui montre le besoin de financements longs.",
+  "unknowns": [
+   "Les parts de Swedfund et de BIO ainsi que le taux du prêt ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : AFG Bank Cameroun lands $69.4M debt facility to fund local SMEs",
+    "date": "2026-12-24",
+    "web": "https://dealroom.co/news/184756-afg-bank-cameroun-lands-69-4m-debt-facility-to-fund-local-smes/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Cameroun",
+   "PME",
+   "FMO",
+   "Swedfund"
+  ],
+  "entities": [
+   "AFG Bank Cameroun",
+   "FMO",
+   "Swedfund",
+   "BIO",
+   "AFG Holding"
+  ],
+  "cover": {
+   "big": "65 M€",
+   "small": "AFG Bank Cameroun"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un prêt syndiqué ?",
+    "a": "Un prêt accordé ensemble par plusieurs prêteurs, avec un ou plusieurs arrangeurs qui le structurent."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "AFG Bank Cameroun obtient 65 M€ sur cinq ans.",
+     "FMO et Swedfund arrangent, BIO participe.",
+     "Au moins 30 % pour les PME de femmes."
+    ],
+    "why": "Un prêt long pour les PME camerounaises, dans un marché au crédit cher.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "AFG Bank Cameroun a obtenu un prêt syndiqué à cinq ans de 65 millions d'euros (42,6 milliards de FCFA, environ 69,4 M$), signé le 18 décembre, réservé aux PME de tous secteurs au Cameroun. Les arrangeurs sont le néerlandais FMO et le suédois Swedfund ; le belge BIO participe aussi. FMO avait approuvé en avril un prêt senior de 30 M€ au sein du syndicat.",
+       "Le prêt est garanti par la maison mère AFG Holding (Côte d'Ivoire) et couvert par le Fonds européen pour le développement durable Plus (outil Global Gateway). Au moins 30 % (19,5 M€) sont réservés aux PME détenues majoritairement par des femmes, ou dont les femmes détiennent au moins 30 % des sièges du conseil. Au troisième trimestre 2026, les prêts à moyen et long terme représentaient 19,3 % des nouveaux crédits aux PME ; le taux moyen était de 11,96 % pour les PME contre 7,70 % pour les grandes entreprises."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les parts de Swedfund et de BIO ainsi que le taux du prêt ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : AFG Bank Cameroun lands $69.4M debt facility to fund local SMEs",
+      "url": "https://dealroom.co/news/184756-afg-bank-cameroun-lands-69-4m-debt-facility-to-fund-local-smes/",
+      "date": "2026-12-24"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-nbe-cloture-plus-de-480-m-de-dette-syndiquee-aupres-d-insti-20261223",
+  "category": "capital",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "event_label": "23 décembre 2026",
+  "title": "La NBE clôture plus de 480 M$ de dette syndiquée auprès d'institutions africaines",
+  "dek": "Première syndication de la National Bank of Egypt réservée à des institutions africaines, coordonnée par l'Africa Finance Corporation.",
+  "brief": "Les engagements initiaux ont dépassé l'objectif de 400 M$ ; les fonds diversifient le financement en devises de la banque.",
+  "body": [
+   {
+    "h": null,
+    "p": "La National Bank of Egypt (NBE) a clôturé une facilité de dette syndiquée de plus de 480 M$ dans sa première phase de lancement. L'Africa Finance Corporation (AFC) en est coordinatrice, arrangeur principal, souscripteur, agent de la facilité et prêteur. Les engagements initiaux dépassent l'objectif de lancement de 400 M$."
+   },
+   {
+    "h": null,
+    "p": "C'est la première syndication de la NBE commercialisée uniquement auprès d'institutions africaines. Elle sert aux besoins de financement généraux et à diversifier les sources de financement en devises. La veille, l'AFC avait signé une facilité distincte de 500 M$ avec Banque Misr."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 480 M$",
+    "l": "dette syndiquée",
+    "n": "objectif de lancement 400 M$"
+   },
+   {
+    "v": "1re",
+    "l": "syndication de la NBE réservée à l'Afrique",
+    "n": ""
+   },
+   {
+    "v": "500 M$",
+    "l": "facilité AFC de Banque Misr",
+    "n": "signée la veille"
+   }
+  ],
+  "moka_context": "Le « mandated lead arranger » organise la syndication et en répond devant les autres prêteurs.",
+  "why": "Les banques égyptiennes cherchent des devises auprès d'institutions africaines. La durée, le prix et la liste des prêteurs ne sont pas publiés.",
+  "unknowns": [
+   "Durée, prix, liste des prêteurs et montant tiré ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : National Bank of Egypt closes $480M debt deal aimed at African lenders",
+    "date": "2026-12-23",
+    "web": "https://dealroom.co/news/184538-national-bank-of-egypt-closes-480m-debt-deal-aimed-at-african-lenders/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Égypte",
+   "Dette syndiquée",
+   "AFC"
+  ],
+  "entities": [
+   "National Bank of Egypt",
+   "Africa Finance Corporation",
+   "Mohamed El-Etreby",
+   "Soha El-Torky"
+  ],
+  "cover": {
+   "big": "480 M$",
+   "small": "NBE · AFC"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi diversifier le financement en devises ?",
+    "a": "Une banque qui dépend d'un seul type de prêteur est plus exposée en cas de crise de confiance ou de rareté du dollar."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La NBE clôture plus de 480 M$ de dette syndiquée.",
+     "Coordonnée par l'AFC, réservée à des institutions africaines.",
+     "Dépasse l'objectif initial de 400 M$."
+    ],
+    "why": "Un financement intra-africain pour la plus grande banque égyptienne.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La National Bank of Egypt (NBE) a clôturé une facilité de dette syndiquée de plus de 480 M$ dans sa première phase de lancement. L'Africa Finance Corporation (AFC) en est coordinatrice, arrangeur principal, souscripteur, agent de la facilité et prêteur. Les engagements initiaux dépassent l'objectif de lancement de 400 M$.",
+       "C'est la première syndication de la NBE commercialisée uniquement auprès d'institutions africaines. Elle sert aux besoins de financement généraux et à diversifier les sources de financement en devises. La veille, l'AFC avait signé une facilité distincte de 500 M$ avec Banque Misr."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Durée, prix, liste des prêteurs et montant tiré ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : National Bank of Egypt closes $480M debt deal aimed at African lenders",
+      "url": "https://dealroom.co/news/184538-national-bank-of-egypt-closes-480m-debt-deal-aimed-at-african-lenders/",
+      "date": "2026-12-23"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "kcb-finalise-l-achat-d-une-participation-minoritaire-dans-pesa-20261223",
+  "category": "tech",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "event_label": "23 décembre 2026",
+  "title": "KCB finalise l'achat d'une participation minoritaire dans Pesapal",
+  "dek": "L'opération, annoncée en novembre 2025, a été bouclée le 22 décembre après les autorisations des cinq marchés de Pesapal.",
+  "brief": "Pesapal, société kényane de paiements numériques agréée par la Banque centrale du Kenya, donne à KCB une présence de paiement marchand dans cinq marchés.",
+  "body": [
+   {
+    "h": null,
+    "p": "KCB Group, première banque commerciale d'Afrique de l'Est, a finalisé le 22 décembre 2026 l'acquisition d'une participation minoritaire dans Pesapal, fintech kényane de paiements numériques agréée par la Banque centrale du Kenya, après les autorisations réglementaires de ses marchés. L'opération avait été annoncée en novembre 2025."
+   },
+   {
+    "h": null,
+    "p": "Un dépôt tanzanien de septembre 2026 faisait état de 22,23 %, selon TechTrends. Le prix et les droits attachés ne sont pas publiés. En décembre 2025, KCB avait déjà acquis 75 % de Riverbank Solutions (paiements et logiciels pour entreprises) pour 1,4 Md KES. Pesapal lui apporte des paiements marchands dans cinq marchés."
+   }
+  ],
+  "figures": [
+   {
+    "v": "22,23 %",
+    "l": "participation selon un dépôt tanzanien",
+    "n": "TechTrends, sept. 2026"
+   },
+   {
+    "v": "22 déc.",
+    "l": "date de clôture",
+    "n": ""
+   },
+   {
+    "v": "5",
+    "l": "marchés couverts",
+    "n": "paiements marchands"
+   }
+  ],
+  "moka_context": "Une participation minoritaire ne donne pas le contrôle mais peut ouvrir un partenariat commercial.",
+  "why": "KCB rachète des briques de paiement plutôt que de les construire. Le chiffre de 22,23 % ne vient pas de KCB.",
+  "unknowns": [
+   "Le prix et les droits attachés à la participation ne sont pas publiés.",
+   "Le pourcentage exact est celui d'un dépôt cité par un média, non confirmé par KCB."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : KCB closes Pesapal stake deal, adding merchant payments across five markets",
+    "date": "2026-12-23",
+    "web": "https://dealroom.co/news/184346-kcb-closes-pesapal-stake-deal-adding-merchant-payments-across-five-marke/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Kenya",
+   "Paiements",
+   "KCB",
+   "Fintech"
+  ],
+  "entities": [
+   "KCB Group",
+   "Pesapal",
+   "Riverbank Solutions",
+   "Paul Russo"
+  ],
+  "cover": {
+   "big": "22 déc.",
+   "small": "KCB · Pesapal"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un paiement marchand ?",
+    "a": "Un paiement d'un client à un commerçant, par carte, mobile ou QR code, pris en charge par un prestataire comme Pesapal."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "KCB finalise sa participation minoritaire dans Pesapal.",
+     "Clôture le 22 décembre, après approbations réglementaires.",
+     "Participation citée : 22,23 % (non confirmée)."
+    ],
+    "why": "Une banque qui achète de la distribution de paiements.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "KCB Group, première banque commerciale d'Afrique de l'Est, a finalisé le 22 décembre 2026 l'acquisition d'une participation minoritaire dans Pesapal, fintech kényane de paiements numériques agréée par la Banque centrale du Kenya, après les autorisations réglementaires de ses marchés. L'opération avait été annoncée en novembre 2025.",
+       "Un dépôt tanzanien de septembre 2026 faisait état de 22,23 %, selon TechTrends. Le prix et les droits attachés ne sont pas publiés. En décembre 2025, KCB avait déjà acquis 75 % de Riverbank Solutions (paiements et logiciels pour entreprises) pour 1,4 Md KES. Pesapal lui apporte des paiements marchands dans cinq marchés."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix et les droits attachés à la participation ne sont pas publiés.",
+     "Le pourcentage exact est celui d'un dépôt cité par un média, non confirmé par KCB."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : KCB closes Pesapal stake deal, adding merchant payments across five markets",
+      "url": "https://dealroom.co/news/184346-kcb-closes-pesapal-stake-deal-adding-merchant-payments-across-five-marke/",
+      "date": "2026-12-23"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "misr-life-insurance-leve-9-6-md-egp-en-bourse-du-caire-avec-un-20261223",
+  "category": "capital",
+  "kind": "actu",
+  "score": 66,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "event_label": "23 décembre 2026",
+  "title": "Misr Life Insurance lève 9,6 Md EGP en Bourse du Caire, avec une demande publique sursouscrite 53,8 fois",
+  "dek": "Une vente de 15 % du capital par Misr Insurance Holding, détenue par le Fonds souverain d'Égypte ; EFG Hermes coordonne.",
+  "brief": "La valorisation est d'environ 64 Md EGP (1,19 Md$) ; c'est la première grande compagnie d'assurance à entrer à la Bourse égyptienne.",
+  "body": [
+   {
+    "h": null,
+    "p": "Misr Life Insurance a levé 9,6 milliards de livres égyptiennes (environ 178 M$) lors de son introduction à la Bourse égyptienne, pour une valorisation d'environ 64 Md EGP (1,19 Md$). EFG Hermes est seul coordinateur global et teneur de livre. Le vendeur est Misr Insurance Holding Company, détenue à 100 % par le Fonds souverain d'Égypte : l'opération est une vente secondaire de 750 millions d'actions existantes (15 % du capital) à 12,80 EGP, donc le produit va au vendeur."
+   },
+   {
+    "h": null,
+    "p": "La demande dépasse 1 Md$ : la tranche privée est sursouscrite 3,42 fois, la tranche publique 53,8 fois, avec plus de 15 000 actionnaires. En 2025, Misr Life représentait 26,3 % des revenus d'exploitation de l'assurance égyptienne, avec 8,9 Md EGP de primes brutes émises et un bénéfice net ajusté de 5,7 Md EGP. C'est la troisième compagnie d'assurance cotée en plus de 31 ans, et la quatrième introduction d'EFG Hermes à la Bourse égyptienne en 2026."
+   }
+  ],
+  "figures": [
+   {
+    "v": "9,6 Md EGP",
+    "l": "levés",
+    "n": "≈ 178 M$, 15 % du capital"
+   },
+   {
+    "v": "53,8 ×",
+    "l": "sursouscription de la tranche publique",
+    "n": "privée 3,42 ×"
+   },
+   {
+    "v": "26,3 %",
+    "l": "part des revenus d'assurance égyptiens",
+    "n": "2025"
+   }
+  ],
+  "moka_context": "Une tranche « publique » s'adresse aux particuliers ; la tranche « privée » aux institutions.",
+  "why": "Une cession de l'État via la Bourse, dans le cadre des privatisations égyptiennes. Le produit va au vendeur public, non à l'entreprise.",
+  "unknowns": [
+   "La date de début de cotation, les frais et la participation restante du Fonds souverain ne sont pas indiqués.",
+   "L'identité des acheteurs n'est pas publiée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EFG Hermes closes $178M Misr Life Insurance IPO on Egyptian Exchange",
+    "date": "2026-12-23",
+    "web": "https://dealroom.co/news/184316-efg-hermes-closes-178m-misr-life-insurance-ipo-on-egyptian-exchange/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Égypte",
+   "IPO",
+   "Assurance"
+  ],
+  "entities": [
+   "Misr Life Insurance",
+   "Misr Insurance Holding",
+   "Fonds souverain d'Égypte",
+   "EFG Hermes"
+  ],
+  "cover": {
+   "big": "9,6 Md EGP",
+   "small": "Misr Life"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que les « primes brutes émises » (GWP) ?",
+    "a": "Le total des primes d'assurance facturées avant déduction de la réassurance."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Misr Life lève 9,6 Md EGP (≈ 178 M$) à la Bourse égyptienne.",
+     "Tranche publique sursouscrite 53,8 fois.",
+     "Vente secondaire de 15 % par l'État."
+    ],
+    "why": "Une grosse introduction égyptienne dans l'assurance, financée par la vente d'actions de l'État.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Misr Life Insurance a levé 9,6 milliards de livres égyptiennes (environ 178 M$) lors de son introduction à la Bourse égyptienne, pour une valorisation d'environ 64 Md EGP (1,19 Md$). EFG Hermes est seul coordinateur global et teneur de livre. Le vendeur est Misr Insurance Holding Company, détenue à 100 % par le Fonds souverain d'Égypte : l'opération est une vente secondaire de 750 millions d'actions existantes (15 % du capital) à 12,80 EGP, donc le produit va au vendeur.",
+       "La demande dépasse 1 Md$ : la tranche privée est sursouscrite 3,42 fois, la tranche publique 53,8 fois, avec plus de 15 000 actionnaires. En 2025, Misr Life représentait 26,3 % des revenus d'exploitation de l'assurance égyptienne, avec 8,9 Md EGP de primes brutes émises et un bénéfice net ajusté de 5,7 Md EGP. C'est la troisième compagnie d'assurance cotée en plus de 31 ans, et la quatrième introduction d'EFG Hermes à la Bourse égyptienne en 2026."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La date de début de cotation, les frais et la participation restante du Fonds souverain ne sont pas indiqués.",
+     "L'identité des acheteurs n'est pas publiée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EFG Hermes closes $178M Misr Life Insurance IPO on Egyptian Exchange",
+      "url": "https://dealroom.co/news/184316-efg-hermes-closes-178m-misr-life-insurance-ipo-on-egyptian-exchange/",
+      "date": "2026-12-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "watec-fait-ses-debuts-a-casablanca-40-902-investisseurs-et-une-20261224",
+  "category": "capital",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-24",
+  "event_date": "2026-12-24",
+  "event_label": "24 décembre 2026",
+  "title": "Watec fait ses débuts à Casablanca : 40 902 investisseurs et une offre sursouscrite 44,8 fois",
+  "dek": "L'entreprise d'ingénierie de l'eau valorise environ 1,44 Md MAD (140 M$) ; l'offre mêle augmentation de capital et vente d'actions existantes.",
+  "brief": "Le client public SRM Souss-Massa a représenté 74,2 % du chiffre d'affaires 2025 ; les cinq premiers clients, publics, 84,8 %.",
+  "body": [
+   {
+    "h": null,
+    "p": "Watec, société marocaine d'ingénierie et de traitement de l'eau, a débuté à la Bourse de Casablanca le 24 décembre 2026. L'offre de 782,7 M MAD a reçu 35,08 Md MAD d'ordres de 40 902 investisseurs, soit 44,8 fois. Le prix est de 255 MAD ; 54,5 % du capital est mis en bourse ; la valorisation est d'environ 1,44 Md MAD (environ 140 M$)."
+   },
+   {
+    "h": null,
+    "p": "L'offre comprend une augmentation de capital de 288,7 M MAD (environ 28,1 M$) pour la société et 494 M MAD de ventes d'actions existantes. AM Invest Morocco ramène sa part de 65 % à 25 % ; le fondateur et directeur général Mohamed Amine garde 20,5 %. Le chiffre d'affaires est passé de 226,2 M MAD (2023) à 502,7 M MAD (2025), soit environ 49,1 % de croissance annuelle moyenne. Le risque de concentration est élevé : SRM Souss-Massa pèse 74,2 % du chiffre d'affaires 2025."
+   }
+  ],
+  "figures": [
+   {
+    "v": "44,8 ×",
+    "l": "sursouscription",
+    "n": "35,08 Md MAD d'ordres"
+   },
+   {
+    "v": "40 902",
+    "l": "investisseurs",
+    "n": ""
+   },
+   {
+    "v": "74,2 %",
+    "l": "du CA 2025 réalisé avec SRM Souss-Massa",
+    "n": "concentration de la clientèle"
+   }
+  ],
+  "moka_context": "Une « augmentation de capital » crée de nouvelles actions et apporte de l'argent à l'entreprise, contrairement à la vente d'actions existantes.",
+  "why": "Une forte demande, après Jet Energy en novembre. La dépendance à un client public est le principal risque identifié.",
+  "unknowns": [
+   "Le cours du premier jour et l'utilisation détaillée des fonds ne sont pas indiqués.",
+   "La contrepartie du contrat du consortium n'est pas précisée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Morocco's Watec draws 44.8x demand in $28.1M IPO on Casablanca Bourse",
+    "date": "2026-12-24",
+    "web": "https://dealroom.co/news/184776-morocco-s-watec-draws-44-8x-demand-in-28-1m-ipo-on-casablanca-bourse/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "IPO",
+   "Eau",
+   "Casablanca"
+  ],
+  "entities": [
+   "Watec",
+   "Bourse de Casablanca",
+   "AM Invest Morocco",
+   "SRM Souss-Massa",
+   "Mohamed Amine"
+  ],
+  "cover": {
+   "big": "44,8 ×",
+   "small": "Watec"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la concentration de la clientèle ?",
+    "a": "Quand quelques clients pèsent l'essentiel des revenus : la perte d'un seul peut fragiliser l'entreprise."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Watec cotée à Casablanca : offre sursouscrite 44,8 fois.",
+     "40 902 investisseurs, valorisation d'environ 1,44 Md MAD.",
+     "74,2 % du CA 2025 avec un seul client public."
+    ],
+    "why": "Une IPO marocaine très demandée, mais dépendante d'un client public.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Watec, société marocaine d'ingénierie et de traitement de l'eau, a débuté à la Bourse de Casablanca le 24 décembre 2026. L'offre de 782,7 M MAD a reçu 35,08 Md MAD d'ordres de 40 902 investisseurs, soit 44,8 fois. Le prix est de 255 MAD ; 54,5 % du capital est mis en bourse ; la valorisation est d'environ 1,44 Md MAD (environ 140 M$).",
+       "L'offre comprend une augmentation de capital de 288,7 M MAD (environ 28,1 M$) pour la société et 494 M MAD de ventes d'actions existantes. AM Invest Morocco ramène sa part de 65 % à 25 % ; le fondateur et directeur général Mohamed Amine garde 20,5 %. Le chiffre d'affaires est passé de 226,2 M MAD (2023) à 502,7 M MAD (2025), soit environ 49,1 % de croissance annuelle moyenne. Le risque de concentration est élevé : SRM Souss-Massa pèse 74,2 % du chiffre d'affaires 2025."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le cours du premier jour et l'utilisation détaillée des fonds ne sont pas indiqués.",
+     "La contrepartie du contrat du consortium n'est pas précisée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Morocco's Watec draws 44.8x demand in $28.1M IPO on Casablanca Bourse",
+      "url": "https://dealroom.co/news/184776-morocco-s-watec-draws-44-8x-demand-in-28-1m-ipo-on-casablanca-bourse/",
+      "date": "2026-12-24"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "auto-hall-maroc-leve-300-m-mad-lors-de-sa-premiere-emission-ob-20261223",
+  "category": "capital",
+  "kind": "actu",
+  "score": 54,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "event_label": "23 décembre 2026",
+  "title": "Auto Hall (Maroc) lève 300 M MAD lors de sa première émission obligataire",
+  "dek": "Placement privé à sept ans à taux variable ; le groupe a levé 550 M MAD sur un programme de 1,1 Md MAD.",
+  "brief": "Le distributeur automobile vise plus de 10 Md MAD de chiffre d'affaires annuel en 2030 ; sa part de marché a monté à 10,2 %.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le distributeur automobile marocain Auto Hall a levé 300 millions de dirhams (environ 29 M$) lors de sa première émission obligataire : un placement privé à sept ans, vendu à des investisseurs qualifiés (banques, assureurs, fonds), avec remboursement du principal par étapes. Le taux est variable, révisé chaque année sur un indice à 52 semaines."
+   },
+   {
+    "h": null,
+    "p": "C'est la deuxième partie d'un plan de financement de 1,1 Md MAD approuvé en mars 2026 ; une vente d'actions de septembre avait levé 250 M MAD, soit 550 M MAD au total, la moitié du plan. Sur neuf mois 2026, le chiffre d'affaires consolidé progresse de 18,8 % à 4,96 Md MAD ; la part de marché passe de 9,5 % à 10,2 %. Le marché marocain a vendu 228 060 véhicules neufs jusqu'en novembre (+9,6 %), les marques chinoises progressant de 119,6 % ; Auto Hall a ajouté iCAUR à sa gamme."
+   }
+  ],
+  "figures": [
+   {
+    "v": "300 M MAD",
+    "l": "émission obligataire",
+    "n": "≈ 29 M$, 7 ans"
+   },
+   {
+    "v": "550 M MAD",
+    "l": "total levé sur un plan de 1,1 Md",
+    "n": "moitié du plan"
+   },
+   {
+    "v": "+18,8 %",
+    "l": "chiffre d'affaires 9 mois",
+    "n": "4,96 Md MAD"
+   }
+  ],
+  "moka_context": "Un taux « révisé annuellement sur un indice à 52 semaines » suit le rendement des bons du Trésor à un an.",
+  "why": "Une entreprise cotée se finance par la dette privée dans un marché automobile qui change : les marques chinoises montent vite.",
+  "unknowns": [
+   "Le taux de départ et les projets financés ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Auto Hall raises $29M in first bond sale as Morocco's car market shifts",
+    "date": "2026-12-23",
+    "web": "https://dealroom.co/news/184610-auto-hall-raises-29m-in-first-bond-sale-as-morocco-s-car-market-shifts/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "Automobile",
+   "Obligations"
+  ],
+  "entities": [
+   "Auto Hall",
+   "iCAUR"
+  ],
+  "cover": {
+   "big": "300 M MAD",
+   "small": "Auto Hall"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un placement privé ?",
+    "a": "Une émission vendue à un petit nombre d'investisseurs qualifiés, sans offre publique."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Auto Hall lève 300 M MAD en première obligation (7 ans).",
+     "550 M MAD levés sur un plan de 1,1 Md MAD.",
+     "Part de marché passée de 9,5 % à 10,2 %."
+    ],
+    "why": "Une première obligation pour un distributeur marocain en croissance.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Le distributeur automobile marocain Auto Hall a levé 300 millions de dirhams (environ 29 M$) lors de sa première émission obligataire : un placement privé à sept ans, vendu à des investisseurs qualifiés (banques, assureurs, fonds), avec remboursement du principal par étapes. Le taux est variable, révisé chaque année sur un indice à 52 semaines.",
+       "C'est la deuxième partie d'un plan de financement de 1,1 Md MAD approuvé en mars 2026 ; une vente d'actions de septembre avait levé 250 M MAD, soit 550 M MAD au total, la moitié du plan. Sur neuf mois 2026, le chiffre d'affaires consolidé progresse de 18,8 % à 4,96 Md MAD ; la part de marché passe de 9,5 % à 10,2 %. Le marché marocain a vendu 228 060 véhicules neufs jusqu'en novembre (+9,6 %), les marques chinoises progressant de 119,6 % ; Auto Hall a ajouté iCAUR à sa gamme."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux de départ et les projets financés ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Auto Hall raises $29M in first bond sale as Morocco's car market shifts",
+      "url": "https://dealroom.co/news/184610-auto-hall-raises-29m-in-first-bond-sale-as-morocco-s-car-market-shifts/",
+      "date": "2026-12-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "safaricom-consacre-11-44-md-kes-de-son-obligation-verte-a-la-5-20261223",
+  "category": "tech",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-23",
+  "event_date": "2026-12-23",
+  "event_label": "23 décembre 2026",
+  "title": "Safaricom consacre 11,44 Md KES de son obligation verte à la 5G",
+  "dek": "Première tranche d'un programme de 40 Md KES : 20 Md KES émis en décembre 2025 à 10,4 %, échéance 2030.",
+  "brief": "La 5G couvre environ 30 % de la population kényane avec 1 934 stations de base ; l'investissement 2026/27 reste de 58 à 61 Md KES.",
+  "body": [
+   {
+    "h": null,
+    "p": "Safaricom a affecté 11,44 milliards de shillings (environ 88 M$) du produit de sa première obligation verte au déploiement de la 5G. L'obligation, première tranche d'un programme de billets à moyen terme de 40 Md KES, totalise 20 Md KES (environ 154 M$) ; elle a été levée en décembre 2025, après l'introduction en Bourse. Le taux fixe est de 10,4 %, l'échéance décembre 2030."
+   },
+   {
+    "h": null,
+    "p": "La 5G reçoit 57 % du produit. Le reste : 5 Md KES pour remplacer des liaisons micro-ondes par de la fibre, 3,42 Md KES pour le réseau d'accès radio et 113,3 M KES pour la gestion des centres de données. Safaricom dit que les 20 Md KES étaient alloués à des projets éligibles au 11 décembre 2025. En septembre 2026, la 5G couvre environ 30 % de la population avec 1 934 stations ; le haut débit fixe progresse de 31,8 % à 569 900 clients en six mois."
+   }
+  ],
+  "figures": [
+   {
+    "v": "11,44 Md KES",
+    "l": "alloués à la 5G",
+    "n": "57 % du produit"
+   },
+   {
+    "v": "10,4 %",
+    "l": "taux fixe de l'obligation",
+    "n": "échéance déc. 2030"
+   },
+   {
+    "v": "≈ 30 %",
+    "l": "population couverte par la 5G",
+    "n": "1 934 stations"
+   }
+  ],
+  "moka_context": "Un programme de « billets à moyen terme » permet d'émettre plusieurs fois, en tranches, sous un même cadre.",
+  "why": "Un rapport d'allocation de l'obligation verte : il indique où est allé l'argent, pas son rendement. Aucun calendrier de déploiement 5G n'est donné.",
+  "unknowns": [
+   "Les arrangeurs et les investisseurs ne sont pas nommés.",
+   "Aucun objectif de rendement ni calendrier de la 5G n'est publié."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Safaricom directs $88M of its $154M green bond to 5G rollout",
+    "date": "2026-12-23",
+    "web": "https://dealroom.co/news/184503-safaricom-directs-88m-of-its-154m-green-bond-to-5g-rollout/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Kenya",
+   "Safaricom",
+   "Obligation verte",
+   "5G"
+  ],
+  "entities": [
+   "Safaricom"
+  ],
+  "cover": {
+   "big": "11,44 Md KES",
+   "small": "Safaricom · 5G"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi une obligation « verte » finance-t-elle la 5G ?",
+    "a": "Les projets éligibles incluent des investissements jugés plus efficaces sur le plan énergétique, comme le remplacement de liaisons anciennes par de la fibre."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Safaricom affecte 11,44 Md KES à la 5G (57 % de son obligation verte).",
+     "Obligation de 20 Md KES, 10,4 %, échéance 2030.",
+     "Couverture 5G : environ 30 % de la population."
+    ],
+    "why": "Un compte rendu d'utilisation des fonds d'une obligation verte.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Safaricom a affecté 11,44 milliards de shillings (environ 88 M$) du produit de sa première obligation verte au déploiement de la 5G. L'obligation, première tranche d'un programme de billets à moyen terme de 40 Md KES, totalise 20 Md KES (environ 154 M$) ; elle a été levée en décembre 2025, après l'introduction en Bourse. Le taux fixe est de 10,4 %, l'échéance décembre 2030.",
+       "La 5G reçoit 57 % du produit. Le reste : 5 Md KES pour remplacer des liaisons micro-ondes par de la fibre, 3,42 Md KES pour le réseau d'accès radio et 113,3 M KES pour la gestion des centres de données. Safaricom dit que les 20 Md KES étaient alloués à des projets éligibles au 11 décembre 2025. En septembre 2026, la 5G couvre environ 30 % de la population avec 1 934 stations ; le haut débit fixe progresse de 31,8 % à 569 900 clients en six mois."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les arrangeurs et les investisseurs ne sont pas nommés.",
+     "Aucun objectif de rendement ni calendrier de la 5G n'est publié."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Safaricom directs $88M of its $154M green bond to 5G rollout",
+      "url": "https://dealroom.co/news/184503-safaricom-directs-88m-of-its-154m-green-bond-to-5g-rollout/",
+      "date": "2026-12-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "banque-misr-signe-un-pret-de-500-m-a-cinq-ans-avec-l-africa-fi-20261222",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-22",
+  "event_date": "2026-12-22",
+  "event_label": "22 décembre 2026",
+  "title": "Banque Misr signe un prêt de 500 M$ à cinq ans avec l'Africa Finance Corporation",
+  "dek": "Prêt senior non garanti pour financer des secteurs éligibles et le commerce ; la banque chercherait aussi à refinancer 1 Md$ arrivant à échéance en 2026.",
+  "brief": "L'AFC, dont l'Égypte est actionnaire depuis 2023, y voit des opportunités dans les énergies renouvelables, le gaz, l'industrie lourde, les télécoms et la finance.",
+  "body": [
+   {
+    "h": null,
+    "p": "Banque Misr, l'une des plus grandes banques d'Égypte, a signé un prêt senior non garanti de 500 millions de dollars à cinq ans avec l'Africa Finance Corporation (AFC). Il finance ses prêts dans des secteurs égyptiens éligibles, ainsi que le financement du commerce. La source indique que la banque cherche à refinancer un autre prêt de 1 Md$ qui arrive à échéance en 2026."
+   },
+   {
+    "h": null,
+    "p": "Quand l'Égypte est devenue actionnaire de l'AFC en 2023, celle-ci avait signalé des opportunités dans les énergies renouvelables, le gaz naturel, l'industrie lourde, les télécoms et la finance. Le directeur général de Banque Misr, Hesham Okasha, se dit « heureux » de ce partenariat. Dealroom classe l'opération dans le 95e centile des opérations de dette comparables (jugement propre à Dealroom)."
+   }
+  ],
+  "figures": [
+   {
+    "v": "500 M$",
+    "l": "prêt senior non garanti",
+    "n": "5 ans, AFC"
+   },
+   {
+    "v": "1 Md$",
+    "l": "prêt à refinancer",
+    "n": "échéance 2026"
+   },
+   {
+    "v": "2023",
+    "l": "Égypte actionnaire de l'AFC",
+    "n": ""
+   }
+  ],
+  "moka_context": "Un refinancement remplace un emprunt arrivant à échéance par un nouveau.",
+  "why": "Une banque publique égyptienne se refinance auprès d'une institution africaine, ce qui participe à la même vague que la syndication de la NBE.",
+  "unknowns": [
+   "Le taux et le calendrier de tirage ne sont pas indiqués.",
+   "Le classement « 95e centile » est celui de Dealroom, non vérifié."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Banque Misr lands $500M five-year loan from Africa Finance Corporation",
+    "date": "2026-12-22",
+    "web": "https://dealroom.co/news/184236-banque-misr-lands-500m-five-year-loan-from-africa-finance-corporation/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Égypte",
+   "Banque Misr",
+   "AFC",
+   "Dette"
+  ],
+  "entities": [
+   "Banque Misr",
+   "Africa Finance Corporation",
+   "Hesham Okasha"
+  ],
+  "cover": {
+   "big": "500 M$",
+   "small": "Banque Misr · AFC"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un prêt « non garanti » ?",
+    "a": "Un prêt sans sûreté sur des actifs précis : le prêteur compte sur la solvabilité générale de l'emprunteur."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Banque Misr signe 500 M$ à cinq ans avec l'AFC.",
+     "Fonds pour le crédit et le commerce.",
+     "Refinancement d'un autre prêt de 1 Md$ en vue."
+    ],
+    "why": "Un grand prêt intra-africain pour une banque égyptienne.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Banque Misr, l'une des plus grandes banques d'Égypte, a signé un prêt senior non garanti de 500 millions de dollars à cinq ans avec l'Africa Finance Corporation (AFC). Il finance ses prêts dans des secteurs égyptiens éligibles, ainsi que le financement du commerce. La source indique que la banque cherche à refinancer un autre prêt de 1 Md$ qui arrive à échéance en 2026.",
+       "Quand l'Égypte est devenue actionnaire de l'AFC en 2023, celle-ci avait signalé des opportunités dans les énergies renouvelables, le gaz naturel, l'industrie lourde, les télécoms et la finance. Le directeur général de Banque Misr, Hesham Okasha, se dit « heureux » de ce partenariat. Dealroom classe l'opération dans le 95e centile des opérations de dette comparables (jugement propre à Dealroom)."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux et le calendrier de tirage ne sont pas indiqués.",
+     "Le classement « 95e centile » est celui de Dealroom, non vérifié."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Banque Misr lands $500M five-year loan from Africa Finance Corporation",
+      "url": "https://dealroom.co/news/184236-banque-misr-lands-500m-five-year-loan-from-africa-finance-corporation/",
+      "date": "2026-12-22"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "m-pesa-etend-les-paiements-transfrontaliers-aux-commercants-d-20261222",
+  "category": "tech",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-22",
+  "event_date": "2026-12-22",
+  "event_label": "22 décembre 2026",
+  "title": "M-PESA étend les paiements transfrontaliers aux commerçants d'Ouganda, du Rwanda et de Tanzanie",
+  "dek": "« Lipa Kama Kawaida » relie les portefeuilles kényans à des commerçants de trois pays et à certains commerçants des Émirats, via TerraPay.",
+  "brief": "5 200 commerçants sont inscrits ; Safaricom applique une marge de change de 5 % par paiement.",
+  "body": [
+   {
+    "h": null,
+    "p": "Safaricom lance Lipa Kama Kawaida : les utilisateurs de M-PESA paient des commerçants participants en Ouganda, au Rwanda et en Tanzanie depuis leur portefeuille kényan, et certains commerçants des Émirats arabes unis, dans les deux sens. Les partenaires sont MTN MoMo (Ouganda, Rwanda) et Vodacom M-PESA (Tanzanie), via la plateforme Xend de TerraPay. L'accès se fait par USSD *840# ou l'application My OneApp ; les fonds arrivent immédiatement chez le commerçant dans sa monnaie."
+   },
+   {
+    "h": null,
+    "p": "Au lancement, 5 200 commerçants sont inscrits et la base visée est d'environ 3 millions de clients. M-PESA a généré 182,7 Md KES (1,4 Md$) au cours de l'exercice clos en mars 2026, près de la moitié des 400 Md KES du chiffre d'affaires de Safaricom. Une marge de change de 5 % s'applique à chaque paiement. La répartition des commerçants par pays n'est pas publiée."
+   }
+  ],
+  "figures": [
+   {
+    "v": "5 200",
+    "l": "commerçants inscrits",
+    "n": "au lancement"
+   },
+   {
+    "v": "182,7 Md KES",
+    "l": "revenus M-PESA",
+    "n": "exercice clos mars 2026 (≈ 1,4 Md$)"
+   },
+   {
+    "v": "5 %",
+    "l": "marge de change",
+    "n": "par paiement"
+   }
+  ],
+  "moka_context": "Une « marge de change » est un supplément ajouté au taux de change officiel lors de la conversion.",
+  "why": "Un service qui relie des portefeuilles d'opérateurs différents. La marge de 5 % est un coût que le client paie ; l'ampleur réelle n'est pas encore connue.",
+  "unknowns": [
+   "Le nombre de commerçants par pays n'est pas publié.",
+   "La date exacte du lancement varie selon les sources (17 décembre selon TechCabal)."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Safaricom extends $1.4B M-PESA into cross-border merchant payments",
+    "date": "2026-12-22",
+    "web": "https://dealroom.co/news/184070-safaricom-extends-1-4b-m-pesa-into-cross-border-merchant-payments/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Kenya",
+   "M-PESA",
+   "Paiements transfrontaliers"
+  ],
+  "entities": [
+   "Safaricom",
+   "MTN MoMo",
+   "Vodacom",
+   "TerraPay"
+  ],
+  "cover": {
+   "big": "5 200",
+   "small": "M-PESA · commerçants"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que l'USSD ?",
+    "a": "Un service de menus accessible depuis n'importe quel téléphone mobile en composant un code (ici *840#), sans internet."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "M-PESA lance les paiements marchands transfrontaliers.",
+     "Ouganda, Rwanda, Tanzanie et certains commerçants des Émirats.",
+     "5 200 commerçants et marge de change de 5 %."
+    ],
+    "why": "Une extension utile mais à coût de change significatif.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Safaricom lance Lipa Kama Kawaida : les utilisateurs de M-PESA paient des commerçants participants en Ouganda, au Rwanda et en Tanzanie depuis leur portefeuille kényan, et certains commerçants des Émirats arabes unis, dans les deux sens. Les partenaires sont MTN MoMo (Ouganda, Rwanda) et Vodacom M-PESA (Tanzanie), via la plateforme Xend de TerraPay. L'accès se fait par USSD *840# ou l'application My OneApp ; les fonds arrivent immédiatement chez le commerçant dans sa monnaie.",
+       "Au lancement, 5 200 commerçants sont inscrits et la base visée est d'environ 3 millions de clients. M-PESA a généré 182,7 Md KES (1,4 Md$) au cours de l'exercice clos en mars 2026, près de la moitié des 400 Md KES du chiffre d'affaires de Safaricom. Une marge de change de 5 % s'applique à chaque paiement. La répartition des commerçants par pays n'est pas publiée."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le nombre de commerçants par pays n'est pas publié.",
+     "La date exacte du lancement varie selon les sources (17 décembre selon TechCabal)."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Safaricom extends $1.4B M-PESA into cross-border merchant payments",
+      "url": "https://dealroom.co/news/184070-safaricom-extends-1-4b-m-pesa-into-cross-border-merchant-payments/",
+      "date": "2026-12-22"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "tanger-med-prend-le-controle-de-marsa-maroc-35-a-plus-de-50-20261221",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-21",
+  "event_date": "2026-12-21",
+  "event_label": "21 décembre 2026",
+  "title": "Tanger Med prend le contrôle de Marsa Maroc : 35 % à plus de 50 %",
+  "dek": "Deux opérations de transfert d'actions ; Tanger Med Port Authority passe à 70,2 % et Nador West Med à 33,1 % chez TMSA.",
+  "brief": "L'annonce a été faite le 18 décembre par TMSA et l'ANGSPE ; aucune nouvelle action n'est créée et le prix n'est pas communiqué.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le groupe Tanger Med (TMSA) prend pour la première fois le contrôle majoritaire de Marsa Maroc, en portant sa participation de 35 % à plus de 50 %. L'annonce a été faite le 18 décembre 2026 par TMSA et l'ANGSPE, la réorganisation ayant eu lieu la veille. Elle porte sur 11 009 341 actions (plus de 15 % du capital et des droits de vote) en deux parties : Tanger Med Dev Log a acheté 2 462 145 actions (3,35 %) en Bourse de Casablanca, et l'État a transféré 8 547 196 actions (11,65 %) à TMSA Holding."
+   },
+   {
+    "h": null,
+    "p": "Aucune action nouvelle n'est créée. TMSA détient désormais 70,2 % de Tanger Med Port Authority (contre 57,8 %) et 33,1 % de Nador West Med (contre 14,6 %). Marsa Maroc a vu son chiffre d'affaires progresser de 13,1 % à 4,87 Md MAD sur neuf mois 2026 ; Tanger Med prévoit un nouveau terminal pour atteindre 20 millions de conteneurs en 2031."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 50 %",
+    "l": "part de TMSA dans Marsa Maroc",
+    "n": "contre 35 %"
+   },
+   {
+    "v": "70,2 %",
+    "l": "part de TMSA dans Tanger Med Port Authority",
+    "n": "contre 57,8 %"
+   },
+   {
+    "v": "20 M",
+    "l": "conteneurs visés en 2031",
+    "n": "nouveau terminal"
+   }
+  ],
+  "moka_context": "Une « réorganisation » d'actifs publics déplace des participations sans nécessairement faire entrer d'argent frais.",
+  "why": "Un regroupement d'actifs portuaires sous un même pôle public marocain. La valeur de la transaction n'est pas publiée.",
+  "unknowns": [
+   "La valeur de l'opération n'est pas indiquée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Morocco's TMSA takes majority of Marsa Maroc in state port shake-up",
+    "date": "2026-12-21",
+    "web": "https://dealroom.co/news/183600-morocco-s-tmsa-takes-majority-of-marsa-maroc-in-state-port-shake-up/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Maroc",
+   "Ports",
+   "Tanger Med",
+   "Marsa Maroc"
+  ],
+  "entities": [
+   "TMSA",
+   "Marsa Maroc",
+   "ANGSPE",
+   "Tanger Med Port Authority",
+   "Nador West Med"
+  ],
+  "cover": {
+   "big": "> 50 %",
+   "small": "TMSA · Marsa Maroc"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que Marsa Maroc ?",
+    "a": "Le principal opérateur portuaire du Maroc, coté à Casablanca, qui gère notamment des terminaux de conteneurs."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "TMSA passe de 35 % à plus de 50 % de Marsa Maroc.",
+     "L'État transfère 11,65 % à TMSA Holding.",
+     "TMSA monte aussi chez Tanger Med PA (70,2 %) et Nador West Med (33,1 %)."
+    ],
+    "why": "Une consolidation portuaire sous contrôle public au Maroc.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Le groupe Tanger Med (TMSA) prend pour la première fois le contrôle majoritaire de Marsa Maroc, en portant sa participation de 35 % à plus de 50 %. L'annonce a été faite le 18 décembre 2026 par TMSA et l'ANGSPE, la réorganisation ayant eu lieu la veille. Elle porte sur 11 009 341 actions (plus de 15 % du capital et des droits de vote) en deux parties : Tanger Med Dev Log a acheté 2 462 145 actions (3,35 %) en Bourse de Casablanca, et l'État a transféré 8 547 196 actions (11,65 %) à TMSA Holding.",
+       "Aucune action nouvelle n'est créée. TMSA détient désormais 70,2 % de Tanger Med Port Authority (contre 57,8 %) et 33,1 % de Nador West Med (contre 14,6 %). Marsa Maroc a vu son chiffre d'affaires progresser de 13,1 % à 4,87 Md MAD sur neuf mois 2026 ; Tanger Med prévoit un nouveau terminal pour atteindre 20 millions de conteneurs en 2031."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La valeur de l'opération n'est pas indiquée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Morocco's TMSA takes majority of Marsa Maroc in state port shake-up",
+      "url": "https://dealroom.co/news/183600-morocco-s-tmsa-takes-majority-of-marsa-maroc-in-state-port-shake-up/",
+      "date": "2026-12-21"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "le-senat-americain-adopte-trois-lois-de-controle-des-exportati-20261221",
+  "category": "monde",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-21",
+  "event_date": "2026-12-21",
+  "event_label": "21 décembre 2026",
+  "title": "Le Sénat américain adopte trois lois de contrôle des exportations de puces vers la Chine",
+  "dek": "AI OVERWATCH, MATCH et Chip Security Acts, adoptés par consentement unanime ; la Chambre doit les examiner lundi.",
+  "brief": "Les textes étaient bloqués dans la loi de finances de la défense à cause de dispositions liées à la guerre en Iran.",
+  "body": [
+   {
+    "h": null,
+    "p": "Tôt dimanche 20 décembre, le Sénat américain a adopté par consentement unanime un paquet de trois lois de contrôle des exportations (AI OVERWATCH, MATCH et Chip Security) et l'a envoyé à la Chambre. AI OVERWATCH donne plus de pouvoir au Congrès sur les puces que les entreprises américaines peuvent vendre à la Chine. La Chip Security Act impose des protections pour détecter un détournement illégal des puces avancées vendues à l'étranger. La MATCH Act pousse les entreprises étrangères à limiter la vente à la Chine d'équipements de fabrication de puces d'IA, sous peine de contrôles américains."
+   },
+   {
+    "h": null,
+    "p": "Les textes étaient bloqués dans la loi de finances de la défense à cause de dispositions liées à la guerre en Iran. La Chambre devait les examiner lundi, avec une procédure de suspension des règles exigeant les deux tiers des voix. Le secrétaire au Commerce Howard Lutnick, Jensen Huang et le directeur juridique de Nvidia ont été interrogés sur l'accès de la Chine aux puces américaines."
+   }
+  ],
+  "figures": [
+   {
+    "v": "3",
+    "l": "lois adoptées",
+    "n": "AI OVERWATCH, MATCH, Chip Security"
+   },
+   {
+    "v": "2/3",
+    "l": "majorité requise à la Chambre",
+    "n": "suspension des règles"
+   },
+   {
+    "v": "Unanime",
+    "l": "consentement du Sénat",
+    "n": ""
+   }
+  ],
+  "moka_context": "La « suspension des règles » est une procédure accélérée de la Chambre, réservée aux textes consensuels.",
+  "why": "Une rare unanimité au Sénat sur la technologie, avec des effets possibles pour Nvidia et pour les fabricants d'équipements étrangers. Le résultat à la Chambre n'est pas connu.",
+  "unknowns": [
+   "Le vote de la Chambre, la date d'entrée en vigueur, les sanctions et les puces visées ne sont pas indiqués.",
+   "La réaction de Nvidia n'est pas rapportée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : US Senate passes chip export controls targeting Nvidia sales to China",
+    "date": "2026-12-21",
+    "web": "https://dealroom.co/news/183591-us-senate-passes-chip-export-controls-targeting-nvidia-sales-to-china/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "États-Unis",
+   "Chine",
+   "Puces",
+   "Exportations"
+  ],
+  "entities": [
+   "Sénat américain",
+   "Nvidia",
+   "Howard Lutnick",
+   "Jensen Huang",
+   "Tim Teter"
+  ],
+  "cover": {
+   "big": "3 lois",
+   "small": "Sénat · puces"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le « consentement unanime » ?",
+    "a": "Une procédure où aucun sénateur ne s'oppose : le texte est adopté sans vote nominal."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Le Sénat adopte trois lois de contrôle des exportations de puces.",
+     "Elles visent la Chine : accès, détournement, équipements.",
+     "La Chambre doit voter à la majorité des deux tiers."
+    ],
+    "why": "Un tournant législatif américain sur les puces d'IA, encore à confirmer à la Chambre.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Tôt dimanche 20 décembre, le Sénat américain a adopté par consentement unanime un paquet de trois lois de contrôle des exportations (AI OVERWATCH, MATCH et Chip Security) et l'a envoyé à la Chambre. AI OVERWATCH donne plus de pouvoir au Congrès sur les puces que les entreprises américaines peuvent vendre à la Chine. La Chip Security Act impose des protections pour détecter un détournement illégal des puces avancées vendues à l'étranger. La MATCH Act pousse les entreprises étrangères à limiter la vente à la Chine d'équipements de fabrication de puces d'IA, sous peine de contrôles américains.",
+       "Les textes étaient bloqués dans la loi de finances de la défense à cause de dispositions liées à la guerre en Iran. La Chambre devait les examiner lundi, avec une procédure de suspension des règles exigeant les deux tiers des voix. Le secrétaire au Commerce Howard Lutnick, Jensen Huang et le directeur juridique de Nvidia ont été interrogés sur l'accès de la Chine aux puces américaines."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le vote de la Chambre, la date d'entrée en vigueur, les sanctions et les puces visées ne sont pas indiqués.",
+     "La réaction de Nvidia n'est pas rapportée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : US Senate passes chip export controls targeting Nvidia sales to China",
+      "url": "https://dealroom.co/news/183591-us-senate-passes-chip-export-controls-targeting-nvidia-sales-to-china/",
+      "date": "2026-12-21"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "homeport-leve-40-md-ngn-en-billets-de-tresorerie-91-de-la-dett-20261222",
+  "category": "capital",
+  "kind": "actu",
+  "score": 52,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-22",
+  "event_date": "2026-12-22",
+  "event_label": "22 décembre 2026",
+  "title": "Homeport lève 40 Md NGN en billets de trésorerie, 91 % de la dette d'entreprise validée par FMDQ",
+  "dek": "Deux séries sous un programme de 100 Md NGN ; environ 40 % du programme est utilisé.",
+  "brief": "Homeport, fournisseur de matériaux de construction, agricoles et industriels au Nigeria, finance son fonds de roulement.",
+  "body": [
+   {
+    "h": null,
+    "p": "Homeport Limited a levé 40,05 milliards de nairas (environ 29,1 M$) en billets de trésorerie non garantis, approuvés à la cotation sur FMDQ Exchange le 17 décembre. L'émission représente environ 91 % des 44,10 Md NGN de dette d'entreprise validés par FMDQ, avec une obligation de 4,05 Md NGN de Dimension Data SPV Funding."
+   },
+   {
+    "h": null,
+    "p": "Il y a deux séries : 5,42 Md NGN (série 1) et 34,63 Md NGN (série 2), dans un programme de 100 Md NGN, utilisé à environ 40 %, laissant environ 59,95 Md NGN. AVA Capital est chef de file. Le taux d'escompte moyen des billets était de 19,35 % au troisième trimestre, avec certaines offres de décembre à 21–24 %."
+   }
+  ],
+  "figures": [
+   {
+    "v": "40,05 Md NGN",
+    "l": "billets de trésorerie",
+    "n": "≈ 29,1 M$"
+   },
+   {
+    "v": "91 %",
+    "l": "de la dette validée par FMDQ",
+    "n": "44,10 Md NGN"
+   },
+   {
+    "v": "19,35 %",
+    "l": "taux d'escompte moyen T3",
+    "n": "offres de déc. à 21–24 %"
+   }
+  ],
+  "moka_context": "FMDQ est la place de cotation des titres de dette et de change au Nigeria.",
+  "why": "Le financement à court terme se fait à des taux proches de 20 % au Nigeria. Le taux de Homeport n'est pas publié.",
+  "unknowns": [
+   "Les échéances, le taux d'escompte de Homeport et les investisseurs ne sont pas indiqués.",
+   "Les résultats financiers de l'entreprise ne sont pas publiés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Homeport raises $29.1M in commercial paper on Nigeria's FMDQ",
+    "date": "2026-12-22",
+    "web": "https://dealroom.co/news/184198-homeport-raises-29-1m-in-commercial-paper-on-nigeria-s-fmdq/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nigeria",
+   "Billets de trésorerie",
+   "FMDQ"
+  ],
+  "entities": [
+   "Homeport",
+   "FMDQ Exchange",
+   "AVA Capital",
+   "Dimension Data"
+  ],
+  "cover": {
+   "big": "40 Md NGN",
+   "small": "Homeport"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un taux d'escompte ?",
+    "a": "Le prix d'un billet de trésorerie est inférieur à sa valeur nominale ; l'écart représente l'intérêt, exprimé en taux d'escompte."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Homeport lève 40,05 Md NGN en billets de trésorerie.",
+     "91 % de la dette d'entreprise validée par FMDQ.",
+     "Programme de 100 Md NGN, environ 40 % utilisé."
+    ],
+    "why": "Un marché du papier commercial nigérian dominé par un seul émetteur ce mois-ci.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Homeport Limited a levé 40,05 milliards de nairas (environ 29,1 M$) en billets de trésorerie non garantis, approuvés à la cotation sur FMDQ Exchange le 17 décembre. L'émission représente environ 91 % des 44,10 Md NGN de dette d'entreprise validés par FMDQ, avec une obligation de 4,05 Md NGN de Dimension Data SPV Funding.",
+       "Il y a deux séries : 5,42 Md NGN (série 1) et 34,63 Md NGN (série 2), dans un programme de 100 Md NGN, utilisé à environ 40 %, laissant environ 59,95 Md NGN. AVA Capital est chef de file. Le taux d'escompte moyen des billets était de 19,35 % au troisième trimestre, avec certaines offres de décembre à 21–24 %."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les échéances, le taux d'escompte de Homeport et les investisseurs ne sont pas indiqués.",
+     "Les résultats financiers de l'entreprise ne sont pas publiés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Homeport raises $29.1M in commercial paper on Nigeria's FMDQ",
+      "url": "https://dealroom.co/news/184198-homeport-raises-29-1m-in-commercial-paper-on-nigeria-s-fmdq/",
+      "date": "2026-12-22"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "l-ethiopie-ouvre-son-ecosysteme-de-startups-aux-fondateurs-et-20261224",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 56,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-24",
+  "event_date": "2026-12-24",
+  "event_label": "24 décembre 2026",
+  "title": "L'Éthiopie ouvre son écosystème de startups aux fondateurs et investisseurs étrangers",
+  "dek": "Une directive d'octobre permet à des startups, fonds de capital-risque et incubateurs étrangers de demander une reconnaissance ; permis de travail de trois ans.",
+  "brief": "Les startups étrangères sont exemptées des exigences de capital minimum ; la plateforme KAMA, lancée en novembre, relie les startups à huit entreprises publiques.",
+  "body": [
+   {
+    "h": null,
+    "p": "Une directive signée en octobre par la ministre de l'Innovation et de la Technologie, Frehiwot Tamiru, permet aux fondateurs étrangers, fonds de capital-risque, incubateurs, accélérateurs et investisseurs providentiels de demander une reconnaissance au titre de la proclamation sur les startups, adoptée en juillet 2025. Les startups étrangères et les acteurs de l'écosystème sont exemptés des exigences de capital minimum de la proclamation sur l'investissement."
+   },
+   {
+    "h": null,
+    "p": "Les étrangers rejoignant des startups désignées comme fondateurs ou associés peuvent obtenir des permis de travail de trois ans. Les évaluations préliminaires se font en cinq jours ouvrés, la réponse en 30 jours ouvrés après la pré-évaluation. KAMA, lancée en novembre par Ethiopian Investment Holdings avec ALX Africa, relie les startups à des défis de huit entreprises publiques, avec un fonds rapporté de 10 M$."
+   }
+  ],
+  "figures": [
+   {
+    "v": "3 ans",
+    "l": "durée des permis de travail",
+    "n": "fondateurs et associés étrangers"
+   },
+   {
+    "v": "30 jours",
+    "l": "délai de réponse",
+    "n": "ouvrés, après pré-évaluation"
+   },
+   {
+    "v": "10 M$",
+    "l": "fonds de KAMA",
+    "n": "huit entreprises publiques"
+   }
+  ],
+  "moka_context": "Un « capital minimum » est un montant que des investisseurs étrangers doivent normalement apporter ; ici les startups en sont exemptées.",
+  "why": "Un assouplissement réglementaire dans l'un des plus grands marchés d'Afrique de l'Est. Les valeurs des exonérations fiscales ne sont pas publiées.",
+  "unknowns": [
+   "L'année de signature d'octobre, les exonérations fiscales, les seuils de notation et la taille du fonds de fonds ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Ethiopia opens startup ecosystem to foreign founders and investors",
+    "date": "2026-12-24",
+    "web": "https://dealroom.co/news/184694-ethiopia-opens-startup-ecosystem-to-foreign-founders-and-investors/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Éthiopie",
+   "Startups",
+   "Réglementation"
+  ],
+  "entities": [
+   "Éthiopie",
+   "Frehiwot Tamiru",
+   "Ethiopian Investment Holdings",
+   "ALX Africa",
+   "KAMA"
+  ],
+  "cover": {
+   "big": "3 ans",
+   "small": "Permis · Éthiopie"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la proclamation sur les startups ?",
+    "a": "Une loi éthiopienne de 2025 qui crée un cadre pour reconnaître les startups et leur accorder des avantages."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "L'Éthiopie ouvre ses règles de startups aux étrangers.",
+     "Permis de travail de trois ans, pas de capital minimum.",
+     "KAMA : huit entreprises publiques, 10 M$."
+    ],
+    "why": "Un assouplissement attendu par les fondateurs étrangers.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Une directive signée en octobre par la ministre de l'Innovation et de la Technologie, Frehiwot Tamiru, permet aux fondateurs étrangers, fonds de capital-risque, incubateurs, accélérateurs et investisseurs providentiels de demander une reconnaissance au titre de la proclamation sur les startups, adoptée en juillet 2025. Les startups étrangères et les acteurs de l'écosystème sont exemptés des exigences de capital minimum de la proclamation sur l'investissement.",
+       "Les étrangers rejoignant des startups désignées comme fondateurs ou associés peuvent obtenir des permis de travail de trois ans. Les évaluations préliminaires se font en cinq jours ouvrés, la réponse en 30 jours ouvrés après la pré-évaluation. KAMA, lancée en novembre par Ethiopian Investment Holdings avec ALX Africa, relie les startups à des défis de huit entreprises publiques, avec un fonds rapporté de 10 M$."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "L'année de signature d'octobre, les exonérations fiscales, les seuils de notation et la taille du fonds de fonds ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Ethiopia opens startup ecosystem to foreign founders and investors",
+      "url": "https://dealroom.co/news/184694-ethiopia-opens-startup-ecosystem-to-foreign-founders-and-investors/",
+      "date": "2026-12-24"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "epharm-leve-10-m-pour-racheter-90-de-l-usine-pharmaceutique-et-20261221",
+  "category": "capital",
+  "kind": "actu",
+  "score": 52,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-12-21",
+  "event_date": "2026-12-21",
+  "event_label": "21 décembre 2026",
+  "title": "EPHARM lève 10 M$ pour racheter 90 % de l'usine pharmaceutique éthiopienne d'Africure",
+  "dek": "L'opération, conseillée par le programme britannique Manufacturing Africa, couvre une usine de la zone économique spéciale de Kilinto, à Addis-Abeba.",
+  "brief": "La capacité atteint 800 M de comprimés, 500 M de gélules, 138 M de sachets et 14 M de flacons de sirop par an.",
+  "body": [
+   {
+    "h": null,
+    "p": "EPHARM a obtenu 10 millions de dollars de financement pour acheter 90 % d'Africure Pharmaceuticals en Éthiopie. Le programme britannique Manufacturing Africa l'a conseillé et l'a présenté à BluePeak Capital. L'usine est située dans la zone économique spéciale de Kilinto, à Addis-Abeba. Africure quittait ses opérations éthiopiennes ; le vendeur a confirmé la finalisation en octobre et utilisé 4 M$ du produit pour rembourser de la dette senior."
+   },
+   {
+    "h": null,
+    "p": "La capacité annuelle est de 800 millions de comprimés, 500 millions de gélules, 138 millions de sachets et 14 millions de flacons de sirop. L'opération doit soutenir 220 emplois directs et 395 indirects. EPHARM prévoit un projet de pénicilline pour 8 à 10 M$, conditionné à son financement."
+   }
+  ],
+  "figures": [
+   {
+    "v": "10 M$",
+    "l": "financement obtenu",
+    "n": "90 % d'Africure Éthiopie"
+   },
+   {
+    "v": "800 M",
+    "l": "comprimés par an",
+    "n": "capacité"
+   },
+   {
+    "v": "220 + 395",
+    "l": "emplois directs + indirects",
+    "n": ""
+   }
+  ],
+  "moka_context": "Une zone économique spéciale offre des avantages fiscaux et administratifs aux entreprises qui s'y installent.",
+  "why": "Une reprise locale d'un outil industriel quitté par un groupe étranger : un schéma qui revient dans la pharmacie africaine.",
+  "unknowns": [
+   "Le prêteur à l'origine des 10 M$, le calendrier de transfert de production et la valorisation ne sont pas indiqués.",
+   "Le financement du projet de pénicilline n'est pas acquis."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EPHARM lands $10M to buy 90% of Africure's Ethiopia plant",
+    "date": "2026-12-21",
+    "web": "https://dealroom.co/news/183842-epharm-lands-10m-to-buy-90-of-africure-s-ethiopia-plant/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Éthiopie",
+   "Pharmacie",
+   "Industrie"
+  ],
+  "entities": [
+   "EPHARM",
+   "Africure Pharmaceuticals",
+   "Manufacturing Africa",
+   "BluePeak Capital"
+  ],
+  "cover": {
+   "big": "10 M$",
+   "small": "EPHARM · Africure"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que Manufacturing Africa ?",
+    "a": "Un programme financé par le Royaume-Uni qui aide des entreprises à investir dans l'industrie en Afrique."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "EPHARM obtient 10 M$ pour acheter 90 % d'Africure Éthiopie.",
+     "Usine de Kilinto : 800 M de comprimés par an.",
+     "Plan de pénicilline à financer."
+    ],
+    "why": "Une reprise pharmaceutique locale, soutenue par un programme britannique.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "EPHARM a obtenu 10 millions de dollars de financement pour acheter 90 % d'Africure Pharmaceuticals en Éthiopie. Le programme britannique Manufacturing Africa l'a conseillé et l'a présenté à BluePeak Capital. L'usine est située dans la zone économique spéciale de Kilinto, à Addis-Abeba. Africure quittait ses opérations éthiopiennes ; le vendeur a confirmé la finalisation en octobre et utilisé 4 M$ du produit pour rembourser de la dette senior.",
+       "La capacité annuelle est de 800 millions de comprimés, 500 millions de gélules, 138 millions de sachets et 14 millions de flacons de sirop. L'opération doit soutenir 220 emplois directs et 395 indirects. EPHARM prévoit un projet de pénicilline pour 8 à 10 M$, conditionné à son financement."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prêteur à l'origine des 10 M$, le calendrier de transfert de production et la valorisation ne sont pas indiqués.",
+     "Le financement du projet de pénicilline n'est pas acquis."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EPHARM lands $10M to buy 90% of Africure's Ethiopia plant",
+      "url": "https://dealroom.co/news/183842-epharm-lands-10m-to-buy-90-of-africure-s-ethiopia-plant/",
+      "date": "2026-12-21"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ }
+]

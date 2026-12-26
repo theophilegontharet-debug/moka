@@ -1,0 +1,1698 @@
+[
+ {
+  "id": "trella-egypte-leve-22-m-en-pre-serie-c-menee-par-beltone-vc-et-20261129",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-29",
+  "event_date": "2026-11-29",
+  "event_label": "29 novembre 2026",
+  "title": "Trella (Égypte) lève 22 M$ en pré-série C, menée par Beltone VC et Verod-Kepple",
+  "dek": "La plateforme de logistique, qui se dit rentable, compte environ 90 000 transporteurs et 1 400 chargeurs.",
+  "brief": "Trella, société égyptienne de technologie logistique, lève 22 M$ avec Beltone Venture Capital et Verod-Kepple Africa Ventures en co-chefs de file ; RAED Ventures et Maersk participent.",
+  "body": [
+   {
+    "h": null,
+    "p": "Trella lève 22 millions de dollars lors d'un tour pré-série C, mené conjointement par Beltone Venture Capital et Verod-Kepple Africa Ventures (VKAV). RAED Ventures et Maersk participent. Les fonds serviront à étendre les services de fret et les capacités numériques, et à soutenir Bosla, sa branche de logiciels logistiques pour entreprises."
+   },
+   {
+    "h": null,
+    "p": "La société revendique environ 90 000 transporteurs, quelque 900 000 chargements et près de 1 400 chargeurs, et se dit rentable. Elle a levé environ 67 M$ au total, dont une série A de 42 M$ en 2021 (30 M$ en fonds propres, 12 M$ en dette) menée par Maersk Growth et RAED Ventures."
+   }
+  ],
+  "figures": [
+   {
+    "v": "22 M$",
+    "l": "tour pré-série C",
+    "n": "Beltone VC et VKAV"
+   },
+   {
+    "v": "≈ 90 000",
+    "l": "transporteurs sur la plateforme",
+    "n": "≈ 1 400 chargeurs"
+   },
+   {
+    "v": "≈ 67 M$",
+    "l": "total levé à ce jour",
+    "n": ""
+   }
+  ],
+  "moka_context": "Une plateforme de fret met en relation des chargeurs (qui ont des marchandises) et des transporteurs (qui ont des camions).",
+  "why": "Une startup logistique qui se dit rentable lève encore : le fret routier égyptien reste très fragmenté. La rentabilité est déclarée par l'entreprise, non vérifiée.",
+  "unknowns": [
+   "La valorisation, la part cédée et les montants par investisseur ne sont pas publiés.",
+   "La page qualifie le tour de « série C » dans un encadré, ce qui contredit le titre « pré-série C ».",
+   "La rentabilité est une affirmation de l'entreprise."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Egypt's Trella raises $22M pre-Series C led by Beltone, Verod-Kepple",
+    "date": "2026-11-29",
+    "web": "https://dealroom.co/news/176901-egypt-s-trella-raises-22m-pre-series-c-led-by-beltone-verod-kepple/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Égypte",
+   "Logistique",
+   "Pré-série C"
+  ],
+  "entities": [
+   "Trella",
+   "Beltone Venture Capital",
+   "Verod-Kepple Africa Ventures",
+   "RAED Ventures",
+   "Maersk",
+   "Bosla"
+  ],
+  "cover": {
+   "big": "22 M$",
+   "small": "Trella"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un tour « pré-série C » ?",
+    "a": "Un tour intermédiaire entre les séries B et C, pour financer la croissance avant un gros tour suivant."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Trella lève 22 M$ en pré-série C (Beltone VC, VKAV).",
+     "Environ 90 000 transporteurs et 1 400 chargeurs, rentable selon elle.",
+     "Total levé : environ 67 M$."
+    ],
+    "why": "Une levée logistique égyptienne, rentabilité déclarée mais non vérifiée.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Trella lève 22 millions de dollars lors d'un tour pré-série C, mené conjointement par Beltone Venture Capital et Verod-Kepple Africa Ventures (VKAV). RAED Ventures et Maersk participent. Les fonds serviront à étendre les services de fret et les capacités numériques, et à soutenir Bosla, sa branche de logiciels logistiques pour entreprises.",
+       "La société revendique environ 90 000 transporteurs, quelque 900 000 chargements et près de 1 400 chargeurs, et se dit rentable. Elle a levé environ 67 M$ au total, dont une série A de 42 M$ en 2021 (30 M$ en fonds propres, 12 M$ en dette) menée par Maersk Growth et RAED Ventures."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La valorisation, la part cédée et les montants par investisseur ne sont pas publiés.",
+     "La page qualifie le tour de « série C » dans un encadré, ce qui contredit le titre « pré-série C ».",
+     "La rentabilité est une affirmation de l'entreprise."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Egypt's Trella raises $22M pre-Series C led by Beltone, Verod-Kepple",
+      "url": "https://dealroom.co/news/176901-egypt-s-trella-raises-22m-pre-series-c-led-by-beltone-verod-kepple/",
+      "date": "2026-11-29"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "fidelity-bank-ghana-ouvre-une-introduction-en-bourse-de-1-6-md-20261128",
+  "category": "capital",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-28",
+  "event_date": "2026-11-28",
+  "event_label": "28 novembre 2026",
+  "title": "Fidelity Bank Ghana ouvre une introduction en Bourse de 1,6 Md GHS après vingt ans",
+  "dek": "L'offre court du 30 novembre au 9 décembre : 160 millions d'actions à 10 GHS, pour environ 135 M$.",
+  "brief": "Fidelity Bank Ghana veut lever jusqu'à 1,6 milliard de cedis en vendant des actions sur la Bourse du Ghana, soit environ le double de l'IPO de First Atlantic Bank en décembre 2025.",
+  "body": [
+   {
+    "h": null,
+    "p": "Fidelity Bank Ghana propose 160 millions d'actions à 10 cedis, soit jusqu'à 1,6 milliard de cedis (environ 135 M$). L'offre est ouverte du 30 novembre au 9 décembre 2026. La souscription minimale est de 500 actions (5 000 GHS), sans maximum."
+   },
+   {
+    "h": null,
+    "p": "La banque, ouverte en 2006, avait envisagé une cotation autour de ses dix ans, mais l'a retardée à cause de la crise énergétique, du Covid-19 et du programme d'échange de la dette intérieure. Les fonds iront à la modernisation bancaire et numérique, à l'extension des agences et au fonds de roulement."
+   },
+   {
+    "h": null,
+    "p": "L'opération vaut environ le double de l'IPO de First Atlantic Bank de décembre 2025, qui avait levé 786 M GHS."
+   }
+  ],
+  "figures": [
+   {
+    "v": "1,6 Md GHS",
+    "l": "montant visé",
+    "n": "≈ 135 M$"
+   },
+   {
+    "v": "160 M",
+    "l": "actions à 10 GHS",
+    "n": "min. 500 actions"
+   },
+   {
+    "v": "30 nov.–9 déc.",
+    "l": "période d'offre",
+    "n": ""
+   }
+  ],
+  "moka_context": "Le programme d'échange de la dette intérieure (DDEP) a restructuré les obligations publiques du Ghana et pesé sur les bilans bancaires.",
+  "why": "C'est une des plus grosses introductions bancaires ghanéennes : elle teste l'appétit des investisseurs après la restructuration de la dette publique du pays.",
+  "unknowns": [
+   "Les souscriptions et résultats ne sont pas connus.",
+   "La date de cotation, les banques de placement et la valorisation ne sont pas indiquées."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Fidelity Bank Ghana opens $135M IPO after 20 years",
+    "date": "2026-11-28",
+    "web": "https://dealroom.co/news/176848-fidelity-bank-ghana-opens-135m-ipo-after-20-years/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Ghana",
+   "IPO",
+   "Banque"
+  ],
+  "entities": [
+   "Fidelity Bank Ghana",
+   "Bourse du Ghana",
+   "First Atlantic Bank",
+   "Edward Effah"
+  ],
+  "cover": {
+   "big": "1,6 Md GHS",
+   "small": "Fidelity Bank"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi une banque entre-t-elle en Bourse ?",
+    "a": "Pour lever du capital, renforcer ses fonds propres et donner de la liquidité à ses actionnaires."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Fidelity Bank Ghana veut lever 1,6 Md GHS (≈ 135 M$).",
+     "Offre du 30 novembre au 9 décembre à 10 GHS l'action.",
+     "Environ le double de l'IPO de First Atlantic (déc. 2025)."
+    ],
+    "why": "Un test de marché pour les banques ghanéennes cotées.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Fidelity Bank Ghana propose 160 millions d'actions à 10 cedis, soit jusqu'à 1,6 milliard de cedis (environ 135 M$). L'offre est ouverte du 30 novembre au 9 décembre 2026. La souscription minimale est de 500 actions (5 000 GHS), sans maximum.",
+       "La banque, ouverte en 2006, avait envisagé une cotation autour de ses dix ans, mais l'a retardée à cause de la crise énergétique, du Covid-19 et du programme d'échange de la dette intérieure. Les fonds iront à la modernisation bancaire et numérique, à l'extension des agences et au fonds de roulement.",
+       "L'opération vaut environ le double de l'IPO de First Atlantic Bank de décembre 2025, qui avait levé 786 M GHS."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les souscriptions et résultats ne sont pas connus.",
+     "La date de cotation, les banques de placement et la valorisation ne sont pas indiquées."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Fidelity Bank Ghana opens $135M IPO after 20 years",
+      "url": "https://dealroom.co/news/176848-fidelity-bank-ghana-opens-135m-ipo-after-20-years/",
+      "date": "2026-11-28"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bei-accorde-jusqu-a-5-8-md-zar-a-l-idc-sud-africaine-pour-l-20261126",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-26",
+  "event_date": "2026-11-26",
+  "event_label": "26 novembre 2026",
+  "title": "La BEI accorde jusqu'à 5,8 Md ZAR à l'IDC sud-africaine pour les minerais critiques",
+  "dek": "Environ 330 M$ pour l'extraction, le raffinage et le recyclage, une première pour la BEI hors de l'UE sur ce thème.",
+  "brief": "La Banque européenne d'investissement et l'Industrial Development Corporation signent une facilité de dette pour les chaînes de valeur des minerais critiques en Afrique du Sud et en Afrique subsaharienne.",
+  "body": [
+   {
+    "h": null,
+    "p": "L'IDC sud-africaine a signé une facilité de dette allant jusqu'à 5,8 milliards de rands (environ 330 M$) avec la Banque européenne d'investissement (BEI). Elle doit financer l'extraction, le traitement, le raffinage, le recyclage et la substitution de minerais critiques, ainsi que des infrastructures d'énergie, de transport et numériques liées."
+   },
+   {
+    "h": null,
+    "p": "C'est le premier financement de minerais critiques de la BEI hors de l'UE depuis le lancement de son initiative sur les matières premières critiques en 2025. Il s'appuie sur un partenariat commercial entre l'Afrique du Sud et l'UE. La BEI attend environ 900 M€ d'investissements au total, l'IDC prêtant ensuite aux projets."
+   }
+  ],
+  "figures": [
+   {
+    "v": "5,8 Md ZAR",
+    "l": "facilité de dette",
+    "n": "≈ 330 M$"
+   },
+   {
+    "v": "≈ 900 M€",
+    "l": "investissement total attendu",
+    "n": "objectif de mobilisation"
+   },
+   {
+    "v": "1re",
+    "l": "opération minerais critiques de la BEI hors UE",
+    "n": "depuis 2025"
+   }
+  ],
+  "moka_context": "Une facilité de dette est une ligne de crédit : l'IDC peut s'en servir au fur et à mesure pour prêter à des projets.",
+  "why": "L'Europe cherche à sécuriser ses approvisionnements en minerais critiques ailleurs qu'en Chine. Le chiffre de 900 M€ est un objectif, pas un montant déployé.",
+  "unknowns": [
+   "Les projets financés et le calendrier ne sont pas indiqués.",
+   "On ne sait pas quelle part des 900 M€ est engagée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EIB backs South Africa's IDC with $330M critical minerals facility",
+    "date": "2026-11-26",
+    "web": "https://dealroom.co/news/176295-eib-backs-south-africa-s-idc-with-330m-critical-minerals-facility/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Afrique du Sud",
+   "Minerais critiques",
+   "BEI"
+  ],
+  "entities": [
+   "BEI",
+   "IDC",
+   "Mmakgoshi Lekhethe",
+   "Ambroise Fayolle"
+  ],
+  "cover": {
+   "big": "330 M$",
+   "small": "BEI · IDC"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un minerai critique ?",
+    "a": "Un minerai essentiel aux technologies d'avenir (batteries, éoliennes, électronique) et dont l'approvisionnement est concentré dans peu de pays."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "BEI et IDC : facilité de 5,8 Md ZAR (≈ 330 M$).",
+     "Cible : minerais critiques, du raffinage au recyclage.",
+     "900 M€ d'investissement attendus (objectif)."
+    ],
+    "why": "L'Europe finance l'extraction et le raffinage de minerais critiques en Afrique australe.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "L'IDC sud-africaine a signé une facilité de dette allant jusqu'à 5,8 milliards de rands (environ 330 M$) avec la Banque européenne d'investissement (BEI). Elle doit financer l'extraction, le traitement, le raffinage, le recyclage et la substitution de minerais critiques, ainsi que des infrastructures d'énergie, de transport et numériques liées.",
+       "C'est le premier financement de minerais critiques de la BEI hors de l'UE depuis le lancement de son initiative sur les matières premières critiques en 2025. Il s'appuie sur un partenariat commercial entre l'Afrique du Sud et l'UE. La BEI attend environ 900 M€ d'investissements au total, l'IDC prêtant ensuite aux projets."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les projets financés et le calendrier ne sont pas indiqués.",
+     "On ne sait pas quelle part des 900 M€ est engagée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EIB backs South Africa's IDC with $330M critical minerals facility",
+      "url": "https://dealroom.co/news/176295-eib-backs-south-africa-s-idc-with-330m-critical-minerals-facility/",
+      "date": "2026-11-26"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "bank-windhoek-leve-650-m-n-a-la-bourse-de-johannesbourg-offre-20261126",
+  "category": "capital",
+  "kind": "actu",
+  "score": 60,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-26",
+  "event_date": "2026-11-26",
+  "event_label": "26 novembre 2026",
+  "title": "Bank Windhoek lève 650 M N$ à la Bourse de Johannesbourg, offre sursouscrite environ cinq fois",
+  "dek": "Obligations à trois ans à taux variable, au rendement plus serré que la précédente émission.",
+  "brief": "Bank Windhoek (Namibie) émet 650 M N$ (≈ 36,8 M$) de billets seniors non garantis, cotés le 27 novembre, avec des offres supérieures à 3,3 Md N$.",
+  "body": [
+   {
+    "h": null,
+    "p": "Bank Windhoek a levé 650 millions de dollars namibiens (environ 36,8 M$) via des obligations seniors non garanties à trois ans et à taux variable cotées sur la Bourse de Johannesbourg (JSE). Cotation le 27 novembre 2026, échéance le 27 novembre 2029."
+   },
+   {
+    "h": null,
+    "p": "Les offres ont dépassé 3,3 Md N$, soit environ cinq fois le montant émis. L'enchère était ouverte à 500 M N$ avec une option d'extension à 750 M N$. Le prix est le taux ZARONIA composé quotidien plus 120 points de base, 0,66 point de moins que la précédente émission. Le programme atteint 960 M N$ sur 5 Md N$ autorisés."
+   }
+  ],
+  "figures": [
+   {
+    "v": "650 M N$",
+    "l": "levés",
+    "n": "≈ 36,8 M$"
+   },
+   {
+    "v": "> 3,3 Md N$",
+    "l": "offres reçues",
+    "n": "≈ 5 fois l'émission"
+   },
+   {
+    "v": "+120 pb",
+    "l": "marge sur ZARONIA",
+    "n": "0,66 pt plus serré"
+   }
+  ],
+  "moka_context": "Un taux variable suit un indice (ici ZARONIA) plus une marge fixe.",
+  "why": "Une marge plus basse que la fois précédente signale un appétit accru des investisseurs. Le coût réel pour la banque ne sera visible qu'à ses prochains résultats.",
+  "unknowns": [
+   "L'usage des fonds n'est pas indiqué.",
+   "La source donne deux ratios (environ cinq fois l'émission, six fois l'ouverture à 500 M N$)."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Bank Windhoek raises $36.8M on JSE as bids top N$3.3B",
+    "date": "2026-11-26",
+    "web": "https://dealroom.co/news/176027-bank-windhoek-raises-36-8m-on-jse-as-bids-top-n-3-3b/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Namibie",
+   "Obligations",
+   "JSE"
+  ],
+  "entities": [
+   "Bank Windhoek",
+   "JSE",
+   "ZARONIA"
+  ],
+  "cover": {
+   "big": "650 M N$",
+   "small": "Bank Windhoek"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que le ZARONIA ?",
+    "a": "Un taux d'intérêt de référence à un jour pour le rand sud-africain, utilisé pour fixer le taux des obligations à taux variable."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Bank Windhoek lève 650 M N$ à la JSE.",
+     "Offres supérieures à 3,3 Md N$.",
+     "ZARONIA + 120 pb, plus serré que la précédente émission."
+    ],
+    "why": "Un marché obligataire régional qui absorbe une dette bancaire à meilleur prix.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Bank Windhoek a levé 650 millions de dollars namibiens (environ 36,8 M$) via des obligations seniors non garanties à trois ans et à taux variable cotées sur la Bourse de Johannesbourg (JSE). Cotation le 27 novembre 2026, échéance le 27 novembre 2029.",
+       "Les offres ont dépassé 3,3 Md N$, soit environ cinq fois le montant émis. L'enchère était ouverte à 500 M N$ avec une option d'extension à 750 M N$. Le prix est le taux ZARONIA composé quotidien plus 120 points de base, 0,66 point de moins que la précédente émission. Le programme atteint 960 M N$ sur 5 Md N$ autorisés."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "L'usage des fonds n'est pas indiqué.",
+     "La source donne deux ratios (environ cinq fois l'émission, six fois l'ouverture à 500 M N$)."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Bank Windhoek raises $36.8M on JSE as bids top N$3.3B",
+      "url": "https://dealroom.co/news/176027-bank-windhoek-raises-36-8m-on-jse-as-bids-top-n-3-3b/",
+      "date": "2026-11-26"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bei-prete-75-m-a-biovac-pour-une-usine-de-vaccins-au-cap-20261125",
+  "category": "energie-industrie",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-25",
+  "event_date": "2026-11-25",
+  "event_label": "25 novembre 2026",
+  "title": "La BEI prête 75 M€ à Biovac pour une usine de vaccins au Cap",
+  "dek": "Objectif : environ 150 millions de doses par an d'ici fin 2028, dont des vaccins contre le choléra si approuvés.",
+  "brief": "Le fabricant sud-africain Biovac, en partie détenu par l'État, obtient un financement de 75 M€ de la BEI pour construire une usine de vaccins au Cap.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Banque européenne d'investissement accorde 75 millions d'euros (environ 82 M$) de dette à Biovac pour une usine au Cap, visant à renforcer la production africaine de vaccins d'ici fin 2028. La capacité serait d'environ 150 millions de doses par an, dont 30 à 40 millions de doses contre le choléra si elles sont approuvées."
+   },
+   {
+    "h": null,
+    "p": "Biovac cherche l'approbation d'une production complète du vaccin anticholérique, dont la technologie de base vient de l'Institut international des vaccins en Corée du Sud ; les essais sont en cours, avec des premières données attendues d'ici juin."
+   },
+   {
+    "h": null,
+    "p": "L'Afrique a besoin de plus d'un milliard de doses par an et n'en fabrique qu'environ 1 % (Africa CDC). L'Union africaine vise 60 % de production locale d'ici 2040."
+   }
+  ],
+  "figures": [
+   {
+    "v": "75 M€",
+    "l": "prêt de la BEI",
+    "n": "≈ 82 M$"
+   },
+   {
+    "v": "≈ 150 M",
+    "l": "doses par an visées",
+    "n": "fin 2028"
+   },
+   {
+    "v": "≈ 1 %",
+    "l": "des vaccins consommés en Afrique produits localement",
+    "n": "Africa CDC"
+   }
+  ],
+  "moka_context": "L'Union africaine vise 60 % de production locale de vaccins en 2040.",
+  "why": "Le financement est acquis, mais l'usine n'est pas bâtie et le vaccin anticholérique dépend d'essais en cours.",
+  "unknowns": [
+   "Les conditions du prêt, le coût total de l'usine et le calendrier de construction ne sont pas indiqués.",
+   "La date d'approbation réglementaire est inconnue."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : EIB lends South Africa's Biovac €75M to build African vaccine plant",
+    "date": "2026-11-25",
+    "web": "https://dealroom.co/news/175873-eib-lends-south-africa-s-biovac-75m-to-build-african-vaccine-plant/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Santé",
+   "Vaccins",
+   "Afrique du Sud"
+  ],
+  "entities": [
+   "Biovac",
+   "BEI",
+   "Africa CDC",
+   "Institut international des vaccins"
+  ],
+  "cover": {
+   "big": "75 M€",
+   "small": "Biovac · BEI"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi produire des vaccins en Afrique ?",
+    "a": "Pour réduire la dépendance aux importations et accélérer les réponses lors d'épidémies comme le choléra."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BEI prête 75 M€ à Biovac pour une usine au Cap.",
+     "Capacité visée : 150 M de doses par an d'ici fin 2028.",
+     "Seulement 1 % des vaccins utilisés en Afrique y sont fabriqués."
+    ],
+    "why": "Un prêt important pour la production locale de vaccins, avec un calendrier encore lointain.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Banque européenne d'investissement accorde 75 millions d'euros (environ 82 M$) de dette à Biovac pour une usine au Cap, visant à renforcer la production africaine de vaccins d'ici fin 2028. La capacité serait d'environ 150 millions de doses par an, dont 30 à 40 millions de doses contre le choléra si elles sont approuvées.",
+       "Biovac cherche l'approbation d'une production complète du vaccin anticholérique, dont la technologie de base vient de l'Institut international des vaccins en Corée du Sud ; les essais sont en cours, avec des premières données attendues d'ici juin.",
+       "L'Afrique a besoin de plus d'un milliard de doses par an et n'en fabrique qu'environ 1 % (Africa CDC). L'Union africaine vise 60 % de production locale d'ici 2040."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les conditions du prêt, le coût total de l'usine et le calendrier de construction ne sont pas indiqués.",
+     "La date d'approbation réglementaire est inconnue."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : EIB lends South Africa's Biovac €75M to build African vaccine plant",
+      "url": "https://dealroom.co/news/175873-eib-lends-south-africa-s-biovac-75m-to-build-african-vaccine-plant/",
+      "date": "2026-11-25"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-pic-sud-africaine-prend-le-controle-total-de-gateway-real-e-20261127",
+  "category": "capital",
+  "kind": "actu",
+  "score": 62,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-27",
+  "event_date": "2026-11-27",
+  "event_label": "27 novembre 2026",
+  "title": "La PIC sud-africaine prend le contrôle total de Gateway Real Estate Africa pour 149 M$",
+  "dek": "Grit Real Estate restructure son bilan : ses prêteurs ont conditionné leur soutien à des cessions d'actifs.",
+  "brief": "La Public Investment Corporation, gestionnaire d'actifs de l'État, rachète en espèces les 48,08 % restants de Gateway à Grit Real Estate Income Group.",
+  "body": [
+   {
+    "h": null,
+    "p": "La Public Investment Corporation (PIC), agissant pour le fonds de pension des fonctionnaires, a convenu d'acheter pour 149 M$ en espèces les 48,08 % restants de Gateway Real Estate Africa, détenus par Grit Real Estate Income Group. La PIC était déjà le premier actionnaire."
+   },
+   {
+    "h": null,
+    "p": "Grit est en restructuration et ses prêteurs ont conditionné leur soutien à des ventes d'actifs. La PIC reprend la dette de Gateway. Des entités contrôlées par Steven Herring (fondateur de Heriot REIT) achèteraient l'essentiel des propriétés restantes. Les actifs se situent notamment au Ghana, au Sénégal et en Afrique du Sud, avec des centres commerciaux en Zambie et au Mozambique."
+   },
+   {
+    "h": null,
+    "p": "La clôture dépend des accords des prêteurs et des autorités, et doit intervenir d'ici mars."
+   }
+  ],
+  "figures": [
+   {
+    "v": "149 M$",
+    "l": "prix des 48,08 %",
+    "n": "en espèces"
+   },
+   {
+    "v": "48,08 %",
+    "l": "part cédée par Grit",
+    "n": "PIC déjà premier actionnaire"
+   },
+   {
+    "v": "Mars",
+    "l": "échéance de clôture",
+    "n": "sous conditions"
+   }
+  ],
+  "moka_context": "Un REIT est une société foncière cotée qui détient des immeubles loués et en distribue les revenus.",
+  "why": "Un acteur public reprend le contrôle d'un portefeuille immobilier africain parce que son vendeur doit se désendetter. Le prix paie un actif dont la dette est reprise : le montant total de l'engagement est plus élevé.",
+  "unknowns": [
+   "La valorisation de Gateway et le montant de sa dette ne sont pas indiqués.",
+   "Le prix payé par les entités liées à Steven Herring n'est pas communiqué.",
+   "L'année exacte de clôture n'est pas précisée."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : South Africa's PIC takes full control of Gateway in $149M deal",
+    "date": "2026-11-27",
+    "web": "https://dealroom.co/news/176396-south-africa-s-pic-takes-full-control-of-gateway-in-149m-deal/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Immobilier",
+   "Afrique du Sud",
+   "M&A"
+  ],
+  "entities": [
+   "PIC",
+   "Grit Real Estate Income Group",
+   "Gateway Real Estate Africa",
+   "Steven Herring",
+   "Heriot REIT"
+  ],
+  "cover": {
+   "big": "149 M$",
+   "small": "PIC · Gateway"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce que la PIC ?",
+    "a": "La Public Investment Corporation est le plus grand gestionnaire d'actifs d'Afrique du Sud, détenu par l'État. Elle gère notamment les retraites des fonctionnaires."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La PIC achète les 48,08 % restants de Gateway pour 149 M$.",
+     "Grit vend sous pression de ses prêteurs.",
+     "Clôture attendue d'ici mars, sous conditions."
+    ],
+    "why": "Une cession forcée par la restructuration du vendeur.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "La Public Investment Corporation (PIC), agissant pour le fonds de pension des fonctionnaires, a convenu d'acheter pour 149 M$ en espèces les 48,08 % restants de Gateway Real Estate Africa, détenus par Grit Real Estate Income Group. La PIC était déjà le premier actionnaire.",
+       "Grit est en restructuration et ses prêteurs ont conditionné leur soutien à des ventes d'actifs. La PIC reprend la dette de Gateway. Des entités contrôlées par Steven Herring (fondateur de Heriot REIT) achèteraient l'essentiel des propriétés restantes. Les actifs se situent notamment au Ghana, au Sénégal et en Afrique du Sud, avec des centres commerciaux en Zambie et au Mozambique.",
+       "La clôture dépend des accords des prêteurs et des autorités, et doit intervenir d'ici mars."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La valorisation de Gateway et le montant de sa dette ne sont pas indiqués.",
+     "Le prix payé par les entités liées à Steven Herring n'est pas communiqué.",
+     "L'année exacte de clôture n'est pas précisée."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : South Africa's PIC takes full control of Gateway in $149M deal",
+      "url": "https://dealroom.co/news/176396-south-africa-s-pic-takes-full-control-of-gateway-in-149m-deal/",
+      "date": "2026-11-27"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "afreximbank-prete-30-m-a-dfcu-bank-pour-le-financement-des-exp-20261124",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-24",
+  "event_date": "2026-11-24",
+  "event_label": "24 novembre 2026",
+  "title": "Afreximbank prête 30 M€ à dfcu Bank pour le financement des exportations ougandaises",
+  "dek": "Première ligne de ce type accordée à une banque ougandaise, signée le 24 novembre à Kampala.",
+  "brief": "Afreximbank ouvre à dfcu Bank (Ouganda) une ligne de crédit renouvelable à court terme de 30 M€, à reprêter aux entreprises de la chaîne de valeur de l'export.",
+  "body": [
+   {
+    "h": null,
+    "p": "Afreximbank a accordé à dfcu Bank une ligne de crédit renouvelable à court terme de 30 millions d'euros, signée le 24 novembre 2026 à Kampala. dfcu reprêtera aux entreprises ougandaises de la chaîne d'exportation pour le fonds de roulement et les investissements."
+   },
+   {
+    "h": null,
+    "p": "Les secteurs visés sont l'agro-industrie, l'industrie, le commerce, les infrastructures, l'énergie, les services financiers, l'hôtellerie et la logistique. Afreximbank présente cette ligne comme la première de ce type accordée à une banque ougandaise."
+   },
+   {
+    "h": null,
+    "p": "Selon la Banque d'Ouganda, le crédit au secteur privé a progressé de 16,1 % sur un an en juin 2026 ; elle met en garde contre l'effet d'éviction des emprunts publics."
+   }
+  ],
+  "figures": [
+   {
+    "v": "30 M€",
+    "l": "ligne de crédit",
+    "n": "renouvelable, court terme"
+   },
+   {
+    "v": "16,1 %",
+    "l": "croissance du crédit privé",
+    "n": "juin 2026, sur un an"
+   },
+   {
+    "v": "1re",
+    "l": "ligne de ce type pour une banque ougandaise",
+    "n": "selon Afreximbank"
+   }
+  ],
+  "moka_context": "Un « effet d'éviction » apparaît quand l'État emprunte tellement aux banques que celles-ci prêtent moins au privé.",
+  "why": "Une ligne renouvelable permet de reprêter plusieurs fois les mêmes fonds. L'effet réel dépend de la part qui atteindra les exportateurs.",
+  "unknowns": [
+   "Taux, durée et conditions d'éligibilité ne sont pas publiés.",
+   "La part des fonds qui atteindra effectivement les entreprises n'est pas connue."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Afreximbank lends dfcu Bank €30M for Uganda export finance",
+    "date": "2026-11-24",
+    "web": "https://dealroom.co/news/175381-afreximbank-lends-dfcu-bank-30m-for-uganda-export-finance/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Ouganda",
+   "Afreximbank",
+   "Financement du commerce"
+  ],
+  "entities": [
+   "Afreximbank",
+   "dfcu Bank",
+   "Humphrey Nwugo",
+   "Charles Mudiwa"
+  ],
+  "cover": {
+   "big": "30 M€",
+   "small": "dfcu · Afreximbank"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une ligne renouvelable ?",
+    "a": "Une ligne de crédit dont les montants remboursés peuvent être empruntés à nouveau pendant la durée du contrat."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Afreximbank ouvre 30 M€ à dfcu Bank (Ouganda).",
+     "Signature le 24 novembre à Kampala.",
+     "Première ligne de ce type pour une banque ougandaise."
+    ],
+    "why": "Un soutien aux exportateurs ougandais, au détail financier non public.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Afreximbank a accordé à dfcu Bank une ligne de crédit renouvelable à court terme de 30 millions d'euros, signée le 24 novembre 2026 à Kampala. dfcu reprêtera aux entreprises ougandaises de la chaîne d'exportation pour le fonds de roulement et les investissements.",
+       "Les secteurs visés sont l'agro-industrie, l'industrie, le commerce, les infrastructures, l'énergie, les services financiers, l'hôtellerie et la logistique. Afreximbank présente cette ligne comme la première de ce type accordée à une banque ougandaise.",
+       "Selon la Banque d'Ouganda, le crédit au secteur privé a progressé de 16,1 % sur un an en juin 2026 ; elle met en garde contre l'effet d'éviction des emprunts publics."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Taux, durée et conditions d'éligibilité ne sont pas publiés.",
+     "La part des fonds qui atteindra effectivement les entreprises n'est pas connue."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Afreximbank lends dfcu Bank €30M for Uganda export finance",
+      "url": "https://dealroom.co/news/175381-afreximbank-lends-dfcu-bank-30m-for-uganda-export-finance/",
+      "date": "2026-11-24"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "airtel-money-cotee-a-londres-7-md-de-valorisation-un-titre-leg-20261123",
+  "category": "capital",
+  "kind": "actu",
+  "score": 64,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-23",
+  "event_date": "2026-10-09",
+  "event_label": "9 octobre 2026",
+  "title": "Airtel Money cotée à Londres : 7 Md$ de valorisation, un titre légèrement sous le prix d'introduction",
+  "dek": "Vente secondaire de 270 millions d'actions ; Airtel Africa garde la majorité. L'analyse de Dealroom date du 23 novembre.",
+  "brief": "Airtel Money est cotée à la Bourse de Londres depuis le 9 octobre 2026 à 1,96 £ l'action, soit environ 5,3 Md£ de valorisation.",
+  "body": [
+   {
+    "h": null,
+    "p": "Airtel Money s'est cotée à la Bourse de Londres le 9 octobre 2026 (code AMC.L) au prix de 1,96 £ par action, ce qui valorise la société à environ 5,3 milliards de livres (7 Md$). L'opération est une vente secondaire de 270 millions d'actions existantes : aucun capital nouveau n'est allé à la société. Airtel Africa détenait 77,85 % avant l'introduction et garde la majorité."
+   },
+   {
+    "h": null,
+    "p": "Airtel Money compte environ 53 millions d'utilisateurs actifs mensuels dans 13 pays africains. Elle a été lancée en 2011 et a réalisé 1,346 Md$ de chiffre d'affaires sur l'exercice clos en mars 2026. Les actions ont ouvert légèrement sous le prix d'offre, malgré une offre plusieurs fois sursouscrite."
+   }
+  ],
+  "figures": [
+   {
+    "v": "≈ 7 Md$",
+    "l": "valorisation",
+    "n": "≈ 5,3 Md£"
+   },
+   {
+    "v": "≈ 53 M",
+    "l": "utilisateurs actifs mensuels",
+    "n": "13 pays"
+   },
+   {
+    "v": "1,346 Md$",
+    "l": "chiffre d'affaires",
+    "n": "exercice clos en mars 2026"
+   }
+  ],
+  "moka_context": "Le « flottant » est la part du capital librement négociable en Bourse (ici environ 17,5 %).",
+  "why": "Une des plus grosses introductions londoniennes depuis longtemps, mais sans argent frais pour l'entreprise : les vendeurs encaissent. Le titre n'a pas décollé au début.",
+  "unknowns": [
+   "Le bénéfice et les marges ne sont pas indiqués.",
+   "Le cours de clôture du premier jour et le niveau exact de sursouscription ne sont pas connus.",
+   "Cette synthèse date de Dealroom (23 novembre) pour un événement du 9 octobre ; elle recoupe un article Moka antérieur sur les premiers résultats d'Airtel Money."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Airtel Money's $7B London IPO is City's biggest in years",
+    "date": "2026-11-23",
+    "web": "https://dealroom.co/news/174993-airtel-money-s-7b-london-ipo-is-city-s-biggest-in-years/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Introduction en Bourse",
+   "Mobile money",
+   "Londres"
+  ],
+  "entities": [
+   "Airtel Money",
+   "Airtel Africa",
+   "Bourse de Londres"
+  ],
+  "cover": {
+   "big": "7 Md$",
+   "small": "Airtel Money"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'une vente secondaire ?",
+    "a": "Les actionnaires existants vendent leurs actions au public. La société ne reçoit aucun argent, contrairement à une émission d'actions nouvelles."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Airtel Money cotée à Londres à 1,96 £ (≈ 7 Md$).",
+     "270 M d'actions vendues par les actionnaires, rien pour la société.",
+     "Ouverture légèrement sous le prix d'offre."
+    ],
+    "why": "Une grosse cotation sans levée de capital pour l'entreprise.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Airtel Money s'est cotée à la Bourse de Londres le 9 octobre 2026 (code AMC.L) au prix de 1,96 £ par action, ce qui valorise la société à environ 5,3 milliards de livres (7 Md$). L'opération est une vente secondaire de 270 millions d'actions existantes : aucun capital nouveau n'est allé à la société. Airtel Africa détenait 77,85 % avant l'introduction et garde la majorité.",
+       "Airtel Money compte environ 53 millions d'utilisateurs actifs mensuels dans 13 pays africains. Elle a été lancée en 2011 et a réalisé 1,346 Md$ de chiffre d'affaires sur l'exercice clos en mars 2026. Les actions ont ouvert légèrement sous le prix d'offre, malgré une offre plusieurs fois sursouscrite."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le bénéfice et les marges ne sont pas indiqués.",
+     "Le cours de clôture du premier jour et le niveau exact de sursouscription ne sont pas connus.",
+     "Cette synthèse date de Dealroom (23 novembre) pour un événement du 9 octobre ; elle recoupe un article Moka antérieur sur les premiers résultats d'Airtel Money."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Airtel Money's $7B London IPO is City's biggest in years",
+      "url": "https://dealroom.co/news/174993-airtel-money-s-7b-london-ipo-is-city-s-biggest-in-years/",
+      "date": "2026-11-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "nvidia-reintegre-jensen-huang-comme-directeur-general-l-action-20261123",
+  "category": "tech",
+  "kind": "actu",
+  "score": 72,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-23",
+  "event_date": "2026-11-23",
+  "event_label": "23 novembre 2026",
+  "title": "Nvidia réintègre Jensen Huang comme directeur général, l'action bondit de plus de 30 %",
+  "dek": "Revirement du conseil moins de deux semaines après la démission. Une enquête indépendante reste en cours.",
+  "brief": "Le conseil de Nvidia, à l'unanimité, rappelle son cofondateur ; Colette Kress redevient directrice financière après l'intérim.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le conseil d'administration de Nvidia a réintégré à l'unanimité Jensen Huang comme directeur général, moins de deux semaines après avoir accepté sa démission. Le titre a ouvert en hausse de plus de 30 % lundi, soit environ 900 Md$ de valeur si le mouvement tient. La crise avait fait perdre plus de 2 500 Md$ de capitalisation depuis octobre."
+   },
+   {
+    "h": null,
+    "p": "Colette Kress, qui assurait l'intérim, reste directrice financière. Le chiffre d'affaires du troisième trimestre fiscal était de 115,8 Md$ (+103 % sur un an). Le président Trump a déclaré avoir fait pression sur le conseil ; le ministre de la Justice Todd Blanche a dit que l'État « ne dispose pas de preuves » d'un acte illégal de Jensen Huang. Une pétition pour son retour a dépassé 200 000 signatures."
+   },
+   {
+    "h": null,
+    "p": "Ce revirement contredit l'annonce du 17 novembre, où la présidente du conseil excluait son retour."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 30 %",
+    "l": "hausse de l'action à l'ouverture",
+    "n": "≈ 900 Md$ de valeur"
+   },
+   {
+    "v": "> 2 500 Md$",
+    "l": "valeur perdue depuis octobre",
+    "n": "avant le rebond"
+   },
+   {
+    "v": "200 000",
+    "l": "signatures de la pétition",
+    "n": "« Bring Jensen back »"
+   }
+  ],
+  "moka_context": "Une capitalisation boursière est la valeur totale des actions d'une entreprise : 900 Md$ représentent la hausse du total, pas de l'argent encaissé par Nvidia.",
+  "why": "Les marchés ont récompensé le retour du fondateur, mais l'enquête indépendante n'est pas terminée et les faits reprochés ne sont pas publics.",
+  "unknowns": [
+   "Les circonstances précises reprochées à Jensen Huang ne sont pas publiques.",
+   "Les conclusions de l'enquête indépendante sont attendues.",
+   "On ne sait pas qui le conseil a consulté sur la sécurité nationale."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Nvidia reinstates Huang as CEO, stock jumps 30% in reversal",
+    "date": "2026-11-23",
+    "web": "https://dealroom.co/news/175036-nvidia-reinstates-huang-as-ceo-stock-jumps-30-in-reversal/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Nvidia",
+   "Gouvernance",
+   "IA"
+  ],
+  "entities": [
+   "Nvidia",
+   "Jensen Huang",
+   "Colette Kress",
+   "Todd Blanche"
+  ],
+  "cover": {
+   "big": "+30 %",
+   "small": "Nvidia"
+  },
+  "explain": [
+   {
+    "q": "Pourquoi l'action bondit-elle autant ?",
+    "a": "Nvidia est une pièce centrale du marché de l'IA : les investisseurs ont valorisé le retour d'un dirigeant jugé irremplaçable."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Le conseil de Nvidia réintègre Jensen Huang comme directeur général.",
+     "L'action ouvre en hausse de plus de 30 %.",
+     "Une enquête indépendante reste en cours."
+    ],
+    "why": "Un revirement spectaculaire qui laisse des questions de gouvernance ouvertes.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Le conseil d'administration de Nvidia a réintégré à l'unanimité Jensen Huang comme directeur général, moins de deux semaines après avoir accepté sa démission. Le titre a ouvert en hausse de plus de 30 % lundi, soit environ 900 Md$ de valeur si le mouvement tient. La crise avait fait perdre plus de 2 500 Md$ de capitalisation depuis octobre.",
+       "Colette Kress, qui assurait l'intérim, reste directrice financière. Le chiffre d'affaires du troisième trimestre fiscal était de 115,8 Md$ (+103 % sur un an). Le président Trump a déclaré avoir fait pression sur le conseil ; le ministre de la Justice Todd Blanche a dit que l'État « ne dispose pas de preuves » d'un acte illégal de Jensen Huang. Une pétition pour son retour a dépassé 200 000 signatures.",
+       "Ce revirement contredit l'annonce du 17 novembre, où la présidente du conseil excluait son retour."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Les circonstances précises reprochées à Jensen Huang ne sont pas publiques.",
+     "Les conclusions de l'enquête indépendante sont attendues.",
+     "On ne sait pas qui le conseil a consulté sur la sécurité nationale."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Nvidia reinstates Huang as CEO, stock jumps 30% in reversal",
+      "url": "https://dealroom.co/news/175036-nvidia-reinstates-huang-as-ceo-stock-jumps-30-in-reversal/",
+      "date": "2026-11-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "la-bce-alerte-sur-plus-de-4-000-md-d-engagements-hors-bilan-de-20261123",
+  "category": "monde",
+  "kind": "actu",
+  "score": 68,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-23",
+  "event_date": "2026-11-23",
+  "event_label": "23 novembre 2026",
+  "title": "La BCE alerte sur plus de 4 000 Md$ d'engagements hors bilan des géants de la tech liés à l'IA",
+  "dek": "Son rapport de stabilité financière évoque des échos des bulles internet et des subprimes, sans parler de bulle.",
+  "brief": "Dans sa revue semestrielle publiée le 18 novembre, la Banque centrale européenne relève des engagements hors bilan largement supérieurs aux dettes figurant aux bilans.",
+  "body": [
+   {
+    "h": null,
+    "p": "Dans sa Revue de stabilité financière du 18 novembre, la BCE estime que les grandes entreprises technologiques détenaient plus de 4 000 milliards de dollars d'engagements hors bilan au deuxième trimestre 2026, « bien au-delà » de leurs dettes au bilan. L'échantillon comprend Alphabet, Amazon, Meta, Microsoft, Nvidia, Oracle, Broadcom et Anthropic."
+   },
+   {
+    "h": null,
+    "p": "La veille, la Réserve fédérale avait chiffré plus de 3 000 Md$ pour sept grandes entreprises ; les deux comptes portent sur des entreprises et des méthodes différentes. La BCE s'inquiète des accords circulaires entre fournisseurs de cloud, laboratoires d'IA et fabricants de puces, et d'émissions obligataires qui pourraient évincer d'autres emprunteurs, mais voit peu de signes d'éviction à ce stade. Elle signale des vulnérabilités sans déclarer de bulle."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 4 000 Md$",
+    "l": "engagements hors bilan",
+    "n": "grandes entreprises tech, T2 2026"
+   },
+   {
+    "v": "> 3 000 Md$",
+    "l": "chiffre de la Fed la veille",
+    "n": "sept entreprises"
+   },
+   {
+    "v": "8",
+    "l": "entreprises de l'échantillon BCE cités",
+    "n": "dont Anthropic"
+   }
+  ],
+  "moka_context": "La Revue de stabilité financière est publiée deux fois par an et recense les risques pour le système financier de la zone euro.",
+  "why": "Deux banques centrales alertent sur l'endettement lié à l'IA. Les chiffres ne sont pas comparables entre eux.",
+  "unknowns": [
+   "La méthode de la BCE et la répartition par entreprise ne sont pas détaillées.",
+   "La date de la mesure de la Fed n'est pas précisée.",
+   "L'auteur de la synthèse n'est pas indiqué."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : ECB flags $4T of hidden AI debt, warns of dotcom and subprime echoes",
+    "date": "2026-11-23",
+    "web": "https://dealroom.co/news/174911-ecb-flags-4t-of-hidden-ai-debt-warns-of-dotcom-and-subprime-echoes/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "BCE",
+   "IA",
+   "Stabilité financière"
+  ],
+  "entities": [
+   "BCE",
+   "Réserve fédérale",
+   "Alphabet",
+   "Amazon",
+   "Meta",
+   "Microsoft",
+   "Nvidia",
+   "Oracle",
+   "Broadcom",
+   "Anthropic"
+  ],
+  "cover": {
+   "big": "4 000 Md$",
+   "small": "BCE · IA"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un engagement hors bilan ?",
+    "a": "Un engagement financier qui n'apparaît pas comme dette au bilan, par exemple un contrat de location de centres de données ou un achat futur de puces."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "La BCE chiffre à plus de 4 000 Md$ les engagements hors bilan des géants tech.",
+     "Elle craint des accords circulaires dans l'IA.",
+     "Elle n'évoque pas de bulle."
+    ],
+    "why": "Un signal de vigilance des banques centrales sur le financement de l'IA.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Dans sa Revue de stabilité financière du 18 novembre, la BCE estime que les grandes entreprises technologiques détenaient plus de 4 000 milliards de dollars d'engagements hors bilan au deuxième trimestre 2026, « bien au-delà » de leurs dettes au bilan. L'échantillon comprend Alphabet, Amazon, Meta, Microsoft, Nvidia, Oracle, Broadcom et Anthropic.",
+       "La veille, la Réserve fédérale avait chiffré plus de 3 000 Md$ pour sept grandes entreprises ; les deux comptes portent sur des entreprises et des méthodes différentes. La BCE s'inquiète des accords circulaires entre fournisseurs de cloud, laboratoires d'IA et fabricants de puces, et d'émissions obligataires qui pourraient évincer d'autres emprunteurs, mais voit peu de signes d'éviction à ce stade. Elle signale des vulnérabilités sans déclarer de bulle."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "La méthode de la BCE et la répartition par entreprise ne sont pas détaillées.",
+     "La date de la mesure de la Fed n'est pas précisée.",
+     "L'auteur de la synthèse n'est pas indiqué."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : ECB flags $4T of hidden AI debt, warns of dotcom and subprime echoes",
+      "url": "https://dealroom.co/news/174911-ecb-flags-4t-of-hidden-ai-debt-warns-of-dotcom-and-subprime-echoes/",
+      "date": "2026-11-23"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "cell-c-rachete-melon-mobile-et-renforce-sa-place-sur-le-marche-20261125",
+  "category": "tech",
+  "kind": "actu",
+  "score": 56,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-25",
+  "event_date": "2026-11-25",
+  "event_label": "25 novembre 2026",
+  "title": "Cell C rachète Melon Mobile et renforce sa place sur le marché sud-africain des MVNO",
+  "dek": "Cell C héberge 5,71 millions de lignes MVNO, soit environ 80 à 85 % du marché selon ses estimations.",
+  "brief": "L'opérateur, coté à la JSE depuis novembre 2025, acquiert Melon Group ; Melon continue d'opérer comme entité distincte sous sa direction actuelle.",
+  "body": [
+   {
+    "h": null,
+    "p": "Cell C a racheté Melon Group, propriétaire de Melon Mobile, annoncé en novembre 2026. Le prix n'est pas communiqué. Melon, fondé en 2022 par Calvin Collett (ancien directeur de Supersonic), a démarré sur le réseau de MTN en avril 2023 et revendique plus de 100 000 clients."
+   },
+   {
+    "h": null,
+    "p": "Cell C, coté à la JSE depuis novembre 2025, héberge 5,71 millions de lignes MVNO et estime représenter 80 à 85 % du marché ; les experts évaluent à 4,4 millions les cartes SIM virtuelles actives en 2025. L'annonce suit de deux semaines celle de MTN indiquant qu'elle et Cell C ne s'étaient pas entendus sur « certaines questions »."
+   }
+  ],
+  "figures": [
+   {
+    "v": "5,71 M",
+    "l": "lignes MVNO hébergées par Cell C",
+    "n": "80–85 % du marché"
+   },
+   {
+    "v": "100 000+",
+    "l": "clients de Melon",
+    "n": "depuis avril 2023"
+   },
+   {
+    "v": "2022",
+    "l": "fondation de Melon",
+    "n": "Calvin Collett"
+   }
+  ],
+  "moka_context": "Un MVNO ne possède pas d'antennes ; il loue l'accès au réseau d'un grand opérateur.",
+  "why": "Cell C consolide les opérateurs virtuels (MVNO) qui utilisent son réseau, au moment où ses relations avec MTN sont tendues.",
+  "unknowns": [
+   "Le prix et les conditions ne sont pas communiqués.",
+   "Les « certaines questions » en désaccord avec MTN ne sont pas précisées."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Cell C buys Melon Mobile to deepen its grip on South Africa's MVNO market",
+    "date": "2026-11-25",
+    "web": "https://dealroom.co/news/175872-cell-c-buys-melon-mobile-to-deepen-its-grip-on-south-africa-s-mvno-marke/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Télécoms",
+   "Afrique du Sud",
+   "MVNO"
+  ],
+  "entities": [
+   "Cell C",
+   "Melon Mobile",
+   "MTN",
+   "Calvin Collett"
+  ],
+  "cover": {
+   "big": "5,71 M",
+   "small": "Cell C · MVNO"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un MVNO ?",
+    "a": "Un opérateur virtuel : il vend des forfaits sous sa marque mais utilise le réseau d'un opérateur existant."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Cell C rachète Melon Mobile (Afrique du Sud).",
+     "Cell C héberge 5,71 M de lignes MVNO.",
+     "Prix non communiqué."
+    ],
+    "why": "Une consolidation sur un marché dominé par Cell C.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Cell C a racheté Melon Group, propriétaire de Melon Mobile, annoncé en novembre 2026. Le prix n'est pas communiqué. Melon, fondé en 2022 par Calvin Collett (ancien directeur de Supersonic), a démarré sur le réseau de MTN en avril 2023 et revendique plus de 100 000 clients.",
+       "Cell C, coté à la JSE depuis novembre 2025, héberge 5,71 millions de lignes MVNO et estime représenter 80 à 85 % du marché ; les experts évaluent à 4,4 millions les cartes SIM virtuelles actives en 2025. L'annonce suit de deux semaines celle de MTN indiquant qu'elle et Cell C ne s'étaient pas entendus sur « certaines questions »."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le prix et les conditions ne sont pas communiqués.",
+     "Les « certaines questions » en désaccord avec MTN ne sont pas précisées."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Cell C buys Melon Mobile to deepen its grip on South Africa's MVNO market",
+      "url": "https://dealroom.co/news/175872-cell-c-buys-melon-mobile-to-deepen-its-grip-on-south-africa-s-mvno-marke/",
+      "date": "2026-11-25"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "le-fonds-talanton-momentum-depasse-23-m-et-releve-sa-taille-ci-20261127",
+  "category": "capital",
+  "kind": "actu",
+  "score": 58,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-27",
+  "event_date": "2026-11-27",
+  "event_label": "27 novembre 2026",
+  "title": "Le fonds Talanton Momentum dépasse 23 M$ et relève sa taille cible à 25 M$",
+  "dek": "Fonds de capital-croissance pour l'Afrique subsaharienne ; clôture finale le 14 janvier 2027.",
+  "brief": "Talanton Advisors annonce plus de 23 M$ d'engagements pour son fonds, contre 20 M$ visés au départ.",
+  "body": [
+   {
+    "h": null,
+    "p": "Le Talanton Momentum Fund, géré par Talanton Advisors, a recueilli plus de 23 M$ d'engagements pour un objectif initial de 20 M$ ; la taille du fonds est relevée à 25 M$. La clôture finale est fixée au 14 janvier 2027, sans nouveaux engagements après cette date."
+   },
+   {
+    "h": null,
+    "p": "Le fonds investit dans des entreprises établies créatrices d'emplois en Afrique subsaharienne. Il compte cinq investissements, dont le fournisseur de solaire hors réseau d.light et ARC Ride, ainsi que des industriels. Les termes : horizon de dix ans, période d'investissement de trois ans, rendement préférentiel de 8 %, frais de gestion de 2 %, ticket minimum de 100 000 $."
+   },
+   {
+    "h": null,
+    "p": "L'association APEVCA a recensé 2,1 Md$ de clôtures finales au troisième trimestre 2026, en hausse de 40 % sur un an."
+   }
+  ],
+  "figures": [
+   {
+    "v": "> 23 M$",
+    "l": "engagements",
+    "n": "cible initiale 20 M$"
+   },
+   {
+    "v": "8 %",
+    "l": "rendement préférentiel",
+    "n": "frais de gestion 2 %"
+   },
+   {
+    "v": "2,1 Md$",
+    "l": "clôtures finales au T3 2026",
+    "n": "+40 % sur un an (APEVCA)"
+   }
+  ],
+  "moka_context": "Le capital-croissance finance des entreprises déjà établies qui veulent grandir, plus tard que le capital-risque.",
+  "why": "Un petit fonds qui relève sa cible : la demande dépasse l'offre, mais les investisseurs ne sont pas nommés.",
+  "unknowns": [
+   "L'identité des investisseurs, les valorisations et les rendements ne sont pas publiés.",
+   "Les deux ou trois investissements supplémentaires prévus ne sont pas nommés."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Talanton's African growth fund hits $23M, expands target to $25M",
+    "date": "2026-11-27",
+    "web": "https://dealroom.co/news/176350-talanton-s-african-growth-fund-hits-23m-expands-target-to-25m/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Capital-croissance",
+   "Afrique subsaharienne",
+   "Fonds"
+  ],
+  "entities": [
+   "Talanton Advisors",
+   "d.light",
+   "ARC Ride",
+   "APEVCA"
+  ],
+  "cover": {
+   "big": "23 M$",
+   "small": "Talanton"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un rendement préférentiel ?",
+    "a": "Un rendement minimal (ici 8 %) que les investisseurs doivent recevoir avant que le gestionnaire ne touche sa part des profits."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Talanton Momentum dépasse 23 M$ d'engagements.",
+     "Taille relevée à 25 M$, clôture finale le 14 janvier 2027.",
+     "Rendement préférentiel de 8 %, frais de 2 %."
+    ],
+    "why": "La demande de capital-croissance africain dépasse l'objectif initial.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Le Talanton Momentum Fund, géré par Talanton Advisors, a recueilli plus de 23 M$ d'engagements pour un objectif initial de 20 M$ ; la taille du fonds est relevée à 25 M$. La clôture finale est fixée au 14 janvier 2027, sans nouveaux engagements après cette date.",
+       "Le fonds investit dans des entreprises établies créatrices d'emplois en Afrique subsaharienne. Il compte cinq investissements, dont le fournisseur de solaire hors réseau d.light et ARC Ride, ainsi que des industriels. Les termes : horizon de dix ans, période d'investissement de trois ans, rendement préférentiel de 8 %, frais de gestion de 2 %, ticket minimum de 100 000 $.",
+       "L'association APEVCA a recensé 2,1 Md$ de clôtures finales au troisième trimestre 2026, en hausse de 40 % sur un an."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "L'identité des investisseurs, les valorisations et les rendements ne sont pas publiés.",
+     "Les deux ou trois investissements supplémentaires prévus ne sont pas nommés."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Talanton's African growth fund hits $23M, expands target to $25M",
+      "url": "https://dealroom.co/news/176350-talanton-s-african-growth-fund-hits-23m-expands-target-to-25m/",
+      "date": "2026-11-27"
+     }
+    ],
+    "note": "Décryptage d'environ 3 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ },
+ {
+  "id": "sahel-capital-accorde-3-m-a-kuapa-kokoo-pour-acheter-le-cacao-20261126",
+  "category": "afrique-vc",
+  "kind": "actu",
+  "score": 54,
+  "origin": "claude-session",
+  "collected_at": "2026-12-26T11:00:00.000Z",
+  "published_date": "2026-11-26",
+  "event_date": "2026-11-26",
+  "event_label": "26 novembre 2026",
+  "title": "Sahel Capital accorde 3 M$ à Kuapa Kokoo pour acheter le cacao des producteurs ghanéens",
+  "dek": "Un prêt en cedis sur la campagne 2026/2027 ; troisième facilité du fonds SEFAA à la coopérative.",
+  "brief": "Kuapa Kokoo Limited, société d'achat de cacao détenue à 99,4 % par un syndicat de plus de 100 000 producteurs, reçoit un crédit de fonds de roulement.",
+  "body": [
+   {
+    "h": null,
+    "p": "Sahel Capital a approuvé, via son fonds SEFAA, une facilité de fonds de roulement de 3 M$ en cedis pour Kuapa Kokoo Limited (KKL), destinée à l'achat et au négoce du cacao pour la campagne 2026/2027."
+   },
+   {
+    "h": null,
+    "p": "KKL, créée en 1993, est détenue à 99,4 % par le syndicat Kuapa Kokoo Farmers' Union et compte plus de 100 000 producteurs certifiés dans six régions. C'est la troisième facilité de SEFAA à KKL ; les deux premières ont été intégralement remboursées. Le Cocobod passe d'emprunts syndiqués à l'étranger à un programme national prévu de 16,3 Md GHS."
+   }
+  ],
+  "figures": [
+   {
+    "v": "3 M$",
+    "l": "facilité en cedis",
+    "n": "SEFAA · Sahel Capital"
+   },
+   {
+    "v": "100 000+",
+    "l": "producteurs certifiés",
+    "n": "six régions"
+   },
+   {
+    "v": "3e",
+    "l": "facilité du fonds à KKL",
+    "n": "deux précédentes remboursées"
+   }
+  ],
+  "moka_context": "Le Cocobod est l'organisme public ghanéen qui encadre le secteur du cacao.",
+  "why": "Un financement local de fonds de roulement pour une coopérative, au moment où le circuit de financement du cacao se réoriente vers le marché intérieur.",
+  "unknowns": [
+   "Le taux, la durée, les garanties et la date d'approbation ne sont pas indiqués."
+  ],
+  "verification": "rapporte",
+  "sources": [
+   {
+    "name": "Dealroom News : Ghana's Kuapa Kokoo lands $3M loan to buy cocoa from farmers",
+    "date": "2026-11-26",
+    "web": "https://dealroom.co/news/176323-ghana-s-kuapa-kokoo-lands-3m-loan-to-buy-cocoa-from-farmers/",
+    "web_label": "Article d'origine",
+    "pub": 1
+   }
+  ],
+  "related": [],
+  "tags": [
+   "Ghana",
+   "Cacao",
+   "Dette"
+  ],
+  "entities": [
+   "Kuapa Kokoo",
+   "Sahel Capital",
+   "SEFAA",
+   "Cocobod"
+  ],
+  "cover": {
+   "big": "3 M$",
+   "small": "Kuapa Kokoo"
+  },
+  "explain": [
+   {
+    "q": "Qu'est-ce qu'un fonds de roulement ?",
+    "a": "L'argent dont une entreprise a besoin pour acheter ses matières premières avant de les revendre."
+   }
+  ],
+  "timeline": [],
+  "chart": null,
+  "items": [],
+  "disclosure": null,
+  "formats": {
+   "express": {
+    "points": [
+     "Sahel Capital prête 3 M$ en cedis à Kuapa Kokoo.",
+     "Campagne cacao 2026/2027.",
+     "Troisième facilité du fonds SEFAA à KKL."
+    ],
+    "why": "Un crédit de campagne pour une coopérative cacaoyère.",
+    "figures": [
+     0,
+     1,
+     2
+    ]
+   },
+   "approfondir": {
+    "status": "ok",
+    "sections": [
+     {
+      "h": "Ce qui a été annoncé",
+      "refs": [
+       "s1"
+      ],
+      "p": [
+       "Sahel Capital a approuvé, via son fonds SEFAA, une facilité de fonds de roulement de 3 M$ en cedis pour Kuapa Kokoo Limited (KKL), destinée à l'achat et au négoce du cacao pour la campagne 2026/2027.",
+       "KKL, créée en 1993, est détenue à 99,4 % par le syndicat Kuapa Kokoo Farmers' Union et compte plus de 100 000 producteurs certifiés dans six régions. C'est la troisième facilité de SEFAA à KKL ; les deux premières ont été intégralement remboursées. Le Cocobod passe d'emprunts syndiqués à l'étranger à un programme national prévu de 16,3 Md GHS."
+      ]
+     }
+    ],
+    "limits": [
+     "Source unique (Dealroom News) ; l'article d'origine cité n'a pas été consulté.",
+     "Le taux, la durée, les garanties et la date d'approbation ne sont pas indiqués."
+    ],
+    "sources": [
+     {
+      "id": "s1",
+      "name": "Dealroom News : Ghana's Kuapa Kokoo lands $3M loan to buy cocoa from farmers",
+      "url": "https://dealroom.co/news/176323-ghana-s-kuapa-kokoo-lands-3m-loan-to-buy-cocoa-from-farmers/",
+      "date": "2026-11-26"
+     }
+    ],
+    "note": "Décryptage d'environ 2 minutes de lecture, établi à partir de 1 source."
+   }
+  }
+ }
+]
