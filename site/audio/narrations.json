@@ -29,6 +29,21 @@
    }
   }
  },
+ "afg-bank-cameroun-obtient-un-pret-syndique-de-65-m-pour-les-pm-20261224": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 903670,
+    "chars": 1051,
+    "credits": 420,
+    "engine": "elevenlabs",
+    "file": "comprendre-0c15163d49.mp3",
+    "hash": "0c15163d49",
+    "model": "eleven_v4",
+    "seconds": 56,
+    "voice": "Patrick"
+   }
+  }
+ },
  "afrique-bilan-2026": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -201,6 +216,36 @@
    }
   }
  },
+ "auto-hall-maroc-leve-300-m-mad-lors-de-sa-premiere-emission-ob-20261223": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 916209,
+    "chars": 1078,
+    "credits": 431,
+    "engine": "elevenlabs",
+    "file": "comprendre-5be1b65326.mp3",
+    "hash": "5be1b65326",
+    "model": "eleven_v4",
+    "seconds": 57,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "banque-misr-signe-un-pret-de-500-m-a-cinq-ans-avec-l-africa-fi-20261222": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 857277,
+    "chars": 999,
+    "credits": 400,
+    "engine": "elevenlabs",
+    "file": "comprendre-987f348646.mp3",
+    "hash": "987f348646",
+    "model": "eleven_v4",
+    "seconds": 54,
+    "voice": "Patrick"
+   }
+  }
+ },
  "base-qui-samincit": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -212,6 +257,21 @@
     "hash": "2a78068366",
     "model": "eleven_v4",
     "seconds": 78,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "bii-prete-100-m-a-etg-pour-les-intrants-agricoles-dans-32-pays-20261214": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 1031566,
+    "chars": 1202,
+    "credits": 481,
+    "engine": "elevenlabs",
+    "file": "comprendre-dd61f2fcac.mp3",
+    "hash": "dd61f2fcac",
+    "model": "eleven_v4",
+    "seconds": 64,
     "voice": "Patrick"
    }
   }
@@ -242,6 +302,36 @@
     "hash": "6542ce8b85",
     "model": "eleven_v4",
     "seconds": 63,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "coca-cola-finalise-la-vente-de-75-de-ccba-a-coca-cola-hbc-pour-20261130": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 965110,
+    "chars": 1133,
+    "credits": 453,
+    "engine": "elevenlabs",
+    "file": "comprendre-9f63e70dfd.mp3",
+    "hash": "9f63e70dfd",
+    "model": "eleven_v4",
+    "seconds": 60,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "coris-bank-international-cote-d-ivoire-boucle-son-ipo-a-la-brv-20261130": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 934181,
+    "chars": 1100,
+    "credits": 440,
+    "engine": "elevenlabs",
+    "file": "comprendre-5ce9606482.mp3",
+    "hash": "5ce9606482",
+    "model": "eleven_v4",
+    "seconds": 58,
     "voice": "Patrick"
    }
   }
@@ -287,6 +377,21 @@
     "hash": "b34b315714",
     "model": "eleven_v4",
     "seconds": 68,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "epharm-leve-10-m-pour-racheter-90-de-l-usine-pharmaceutique-et-20261221": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 816317,
+    "chars": 993,
+    "credits": 397,
+    "engine": "elevenlabs",
+    "file": "comprendre-533235200a.mp3",
+    "hash": "533235200a",
+    "model": "eleven_v4",
+    "seconds": 51,
     "voice": "Patrick"
    }
   }
@@ -388,6 +493,21 @@
    }
   }
  },
+ "gemcorp-lance-avec-le-fonds-souverain-angolais-fsdea-un-fonds-20261218": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 886952,
+    "chars": 1034,
+    "credits": 414,
+    "engine": "elevenlabs",
+    "file": "comprendre-57040f0269.mp3",
+    "hash": "57040f0269",
+    "model": "eleven_v4",
+    "seconds": 55,
+    "voice": "Patrick"
+   }
+  }
+ },
  "hardware-sans-chine": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -399,6 +519,21 @@
     "hash": "711da205ca",
     "model": "eleven_v4",
     "seconds": 67,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "homeport-leve-40-md-ngn-en-billets-de-tresorerie-91-de-la-dett-20261222": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 829274,
+    "chars": 959,
+    "credits": 384,
+    "engine": "elevenlabs",
+    "file": "comprendre-647baf431f.mp3",
+    "hash": "647baf431f",
+    "model": "eleven_v4",
+    "seconds": 52,
     "voice": "Patrick"
    }
   }
@@ -489,6 +624,21 @@
    }
   }
  },
+ "l-ethiopie-ouvre-son-ecosysteme-de-startups-aux-fondateurs-et-20261224": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 955915,
+    "chars": 1127,
+    "credits": 451,
+    "engine": "elevenlabs",
+    "file": "comprendre-442d8e0ad9.mp3",
+    "hash": "442d8e0ad9",
+    "model": "eleven_v4",
+    "seconds": 60,
+    "voice": "Patrick"
+   }
+  }
+ },
  "l-ifc-annonce-plus-de-500-millions-de-dollars-de-projets-a-l-africa-financial-summit-20261116": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -519,6 +669,21 @@
    }
   }
  },
+ "la-banque-egyptienne-saib-leve-5-md-egp-lors-de-sa-premiere-em-20261220": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 793329,
+    "chars": 933,
+    "credits": 373,
+    "engine": "elevenlabs",
+    "file": "comprendre-66c27675e8.mp3",
+    "hash": "66c27675e8",
+    "model": "eleven_v4",
+    "seconds": 50,
+    "voice": "Patrick"
+   }
+  }
+ },
  "la-bei-envisage-85-m-dans-le-fonds-virunga-africa-fund-ii-d-20261018": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -534,6 +699,51 @@
    }
   }
  },
+ "la-berd-accorde-20-m-a-cbi-benin-pour-le-financement-du-commer-20261218": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 876503,
+    "chars": 998,
+    "credits": 399,
+    "engine": "elevenlabs",
+    "file": "comprendre-9c28c1e5e3.mp3",
+    "hash": "9c28c1e5e3",
+    "model": "eleven_v4",
+    "seconds": 55,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-berd-ancre-le-fonds-helios-investors-v-750-m-avec-jusqu-a-7-20261214": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 911194,
+    "chars": 1036,
+    "credits": 414,
+    "engine": "elevenlabs",
+    "file": "comprendre-ce7da3b14a.mp3",
+    "hash": "ce7da3b14a",
+    "model": "eleven_v4",
+    "seconds": 57,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-berd-prete-jusqu-a-15-m-tnd-a-daam-tunisie-pour-financer-le-20261217": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 875249,
+    "chars": 1031,
+    "credits": 412,
+    "engine": "elevenlabs",
+    "file": "comprendre-4de95e3c85.mp3",
+    "hash": "4de95e3c85",
+    "model": "eleven_v4",
+    "seconds": 55,
+    "voice": "Patrick"
+   }
+  }
+ },
  "la-fed-releve-ses-taux-de-0-25-point-a-4-004-25-et-prevoit-d-20261209": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -545,6 +755,21 @@
     "hash": "8f01e5536f",
     "model": "eleven_v4",
     "seconds": 62,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "la-nbe-cloture-plus-de-480-m-de-dette-syndiquee-aupres-d-insti-20261223": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 813809,
+    "chars": 947,
+    "credits": 379,
+    "engine": "elevenlabs",
+    "file": "comprendre-ff2dc53cdb.mp3",
+    "hash": "ff2dc53cdb",
+    "model": "eleven_v4",
+    "seconds": 51,
     "voice": "Patrick"
    }
   }
@@ -755,6 +980,21 @@
     "hash": "6a35b6b531",
     "model": "eleven_v4",
     "seconds": 76,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "misr-life-insurance-leve-9-6-md-egp-en-bourse-du-caire-avec-un-20261223": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 967618,
+    "chars": 1118,
+    "credits": 447,
+    "engine": "elevenlabs",
+    "file": "comprendre-42b45b7699.mp3",
+    "hash": "42b45b7699",
+    "model": "eleven_v4",
+    "seconds": 60,
     "voice": "Patrick"
    }
   }
@@ -980,6 +1220,21 @@
    }
   }
  },
+ "s-p-global-prend-le-controle-d-agusto-co-agence-de-notation-pa-20261214": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 861038,
+    "chars": 987,
+    "credits": 395,
+    "engine": "elevenlabs",
+    "file": "comprendre-f69b3a00e6.mp3",
+    "hash": "f69b3a00e6",
+    "model": "eleven_v4",
+    "seconds": 54,
+    "voice": "Patrick"
+   }
+  }
+ },
  "sagard-boucle-a-520-millions-d-euros-son-fonds-de-fonds-dedi-20261105": {
   "el:sHDOgYycy7bpotWEX7uh": {
    "comprendre": {
@@ -1017,6 +1272,21 @@
     "hash": "2c426fd075",
     "model": "eleven_v4",
     "seconds": 89,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "shelter-afrique-approuve-30-m-pour-financer-1-560-logements-au-20261220": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 769087,
+    "chars": 880,
+    "credits": 352,
+    "engine": "elevenlabs",
+    "file": "comprendre-0c3b89dca5.mp3",
+    "hash": "0c3b89dca5",
+    "model": "eleven_v4",
+    "seconds": 48,
     "voice": "Patrick"
    }
   }
@@ -1092,6 +1362,36 @@
     "hash": "11c408325b",
     "model": "eleven_v4",
     "seconds": 56,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "watec-fait-ses-debuts-a-casablanca-40-902-investisseurs-et-une-20261224": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 983918,
+    "chars": 1227,
+    "credits": 491,
+    "engine": "elevenlabs",
+    "file": "comprendre-32a8fb9a22.mp3",
+    "hash": "32a8fb9a22",
+    "model": "eleven_v4",
+    "seconds": 61,
+    "voice": "Patrick"
+   }
+  }
+ },
+ "west-china-cement-finalise-le-rachat-d-afrisam-afrique-du-sud-20261204": {
+  "el:sHDOgYycy7bpotWEX7uh": {
+   "comprendre": {
+    "bytes": 776611,
+    "chars": 878,
+    "credits": 351,
+    "engine": "elevenlabs",
+    "file": "comprendre-549100d4e0.mp3",
+    "hash": "549100d4e0",
+    "model": "eleven_v4",
+    "seconds": 49,
     "voice": "Patrick"
    }
   }

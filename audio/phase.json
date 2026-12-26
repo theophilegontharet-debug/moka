@@ -5,7 +5,8 @@
   2,
   3,
   4,
-  5
+  5,
+  6
  ],
  "fichiers": [
   {
@@ -615,10 +616,178 @@
    "fichier": "mnt-halan-lance-son-introduction-en-bourse-au-caire-20-du-ca-20261001/comprendre-14f01941d6.mp3",
    "chars": 1114,
    "credits": 446
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "watec-fait-ses-debuts-a-casablanca-40-902-investisseurs-et-une-20261224/comprendre-32a8fb9a22.mp3",
+   "chars": 1227,
+   "credits": 491
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "afg-bank-cameroun-obtient-un-pret-syndique-de-65-m-pour-les-pm-20261224/comprendre-0c15163d49.mp3",
+   "chars": 1051,
+   "credits": 420
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "l-ethiopie-ouvre-son-ecosysteme-de-startups-aux-fondateurs-et-20261224/comprendre-442d8e0ad9.mp3",
+   "chars": 1127,
+   "credits": 451
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "misr-life-insurance-leve-9-6-md-egp-en-bourse-du-caire-avec-un-20261223/comprendre-42b45b7699.mp3",
+   "chars": 1118,
+   "credits": 447
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-nbe-cloture-plus-de-480-m-de-dette-syndiquee-aupres-d-insti-20261223/comprendre-ff2dc53cdb.mp3",
+   "chars": 947,
+   "credits": 379
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "auto-hall-maroc-leve-300-m-mad-lors-de-sa-premiere-emission-ob-20261223/comprendre-5be1b65326.mp3",
+   "chars": 1078,
+   "credits": 431
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "banque-misr-signe-un-pret-de-500-m-a-cinq-ans-avec-l-africa-fi-20261222/comprendre-987f348646.mp3",
+   "chars": 999,
+   "credits": 400
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "homeport-leve-40-md-ngn-en-billets-de-tresorerie-91-de-la-dett-20261222/comprendre-647baf431f.mp3",
+   "chars": 959,
+   "credits": 384
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "epharm-leve-10-m-pour-racheter-90-de-l-usine-pharmaceutique-et-20261221/comprendre-533235200a.mp3",
+   "chars": 993,
+   "credits": 397
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-banque-egyptienne-saib-leve-5-md-egp-lors-de-sa-premiere-em-20261220/comprendre-66c27675e8.mp3",
+   "chars": 933,
+   "credits": 373
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "shelter-afrique-approuve-30-m-pour-financer-1-560-logements-au-20261220/comprendre-0c3b89dca5.mp3",
+   "chars": 880,
+   "credits": 352
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "gemcorp-lance-avec-le-fonds-souverain-angolais-fsdea-un-fonds-20261218/comprendre-57040f0269.mp3",
+   "chars": 1034,
+   "credits": 414
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-berd-accorde-20-m-a-cbi-benin-pour-le-financement-du-commer-20261218/comprendre-9c28c1e5e3.mp3",
+   "chars": 998,
+   "credits": 399
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-berd-prete-jusqu-a-15-m-tnd-a-daam-tunisie-pour-financer-le-20261217/comprendre-4de95e3c85.mp3",
+   "chars": 1031,
+   "credits": 412
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "la-berd-ancre-le-fonds-helios-investors-v-750-m-avec-jusqu-a-7-20261214/comprendre-ce7da3b14a.mp3",
+   "chars": 1036,
+   "credits": 414
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "s-p-global-prend-le-controle-d-agusto-co-agence-de-notation-pa-20261214/comprendre-f69b3a00e6.mp3",
+   "chars": 987,
+   "credits": 395
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "bii-prete-100-m-a-etg-pour-les-intrants-agricoles-dans-32-pays-20261214/comprendre-dd61f2fcac.mp3",
+   "chars": 1202,
+   "credits": 481
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "bii-prete-100-m-a-etg-pour-les-intrants-agricoles-dans-32-pays-20261214/comprendre-dd61f2fcac.mp3",
+   "chars": 1202,
+   "credits": 481
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "west-china-cement-finalise-le-rachat-d-afrisam-afrique-du-sud-20261204/comprendre-549100d4e0.mp3",
+   "chars": 878,
+   "credits": 351
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "coca-cola-finalise-la-vente-de-75-de-ccba-a-coca-cola-hbc-pour-20261130/comprendre-9f63e70dfd.mp3",
+   "chars": 1133,
+   "credits": 453
+  },
+  {
+   "demande": 6,
+   "voix": "el:sHDOgYycy7bpotWEX7uh",
+   "modele": "eleven_v4",
+   "fichier": "coris-bank-international-cote-d-ivoire-boucle-son-ipo-a-la-brv-20261130/comprendre-5ce9606482.mp3",
+   "chars": 1100,
+   "credits": 440
   }
  ],
  "cycle": {
-  "utilises": 16542,
+  "utilises": 25753,
   "limite": 43950,
   "renouvellement_unix": 1799409107
  }
