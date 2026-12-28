@@ -23,7 +23,7 @@ E = os.environ.get
 
 def jget(url, headers=None):
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=40) as r: return json.load(r)
+    with urllib.request.urlopen(req, timeout=20) as r: return json.load(r)
 
 def bget(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r: return r.read()
@@ -104,7 +104,9 @@ def main():
             d = json.loads(f.read_text()); arts.update({x["id"]: x for x in (d if isinstance(d, list) else d.get("articles", []))})
     todo = [a for i, a in arts.items() if i not in P and (len(sys.argv) < 2 or sys.argv[1] == i)]
     review = json.loads((root / "data/photos-a-verifier.json").read_text()) if (root / "data/photos-a-verifier.json").exists() else []
+    t0 = time.time(); budget = float(E("ENRICH_MAX_SECONDS") or 0)
     for a in todo:
+        if budget and time.time() - t0 > budget: print("temps imparti atteint : le reste sera traité au prochain passage"); break
         need = words(a["title"] + " " + " ".join(a.get("tags") or []))
         done = False
         for q, kind in queries(a):

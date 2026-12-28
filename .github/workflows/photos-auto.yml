@@ -32,6 +32,7 @@ jobs:
           OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
           OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
           FLICKR_API_KEY: ${{ secrets.FLICKR_API_KEY }}
+          ENRICH_MAX_SECONDS: "840"
         run: python3 tools/images/enrich.py
       - name: Reconstruire et publier
         run: |
