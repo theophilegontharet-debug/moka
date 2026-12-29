@@ -132,7 +132,7 @@ for m, es in _mois.items(): (_hot / f"{m}.json").write_text(json.dumps({e["id"]:
 print("hot :", len(_eds), "éditions,", len(_mois), "mois")
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")
-version = hashlib.sha1((blob + "".join(f.read_text() for f in sorted((root / "data/quiz").glob("*.json"))) + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]
+version = hashlib.sha1((blob + "".join(f.read_text() for f in sorted((root / "data/quiz").glob("*.json"))) + "".join(f.read_text() for f in sorted((root / "data/hot").glob("*.json"))) + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]
 
 adapter = """<script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
