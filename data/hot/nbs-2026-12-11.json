@@ -1,0 +1,120 @@
+{
+ "id": "nbs-2026-12-11",
+ "date": "2026-12-11",
+ "objet": "Macron lance un business",
+ "emoji": "🇫🇷",
+ "special": null,
+ "note": "",
+ "sujets": [
+  {
+   "n": "1",
+   "titre": "Catastrophe : on ne peut plus insulter Claude",
+   "type": "analyse",
+   "paras": [
+    "Depuis novembre, Claude peut [couper lui-même une conversation](https://www.anthropic.com/news/2026-usage-policy-update) avec un utilisateur au comportement « abusif ou cruel, persistant et injustifié ». Anthropic étudie depuis 2025 le [« bien-être »](https://www.anthropic.com/research/exploring-model-welfare) de ses modèles. NBS y voit un impact économique : une suspension d'accès pourrait paralyser une start-up qui dépend entièrement de Claude.",
+    "Pari de NBS : tout un business de conformité va se développer (les audits de gouvernance IA coûtent déjà entre [5 000 et 25 000 $](https://idharma.us/insights/how-much-does-an-ai-audit-cost)) avec filtres anti-insulte, consultants en éthique IA, avocats et assurances spécialisés, puis des labels « AI-friendly » et des formations pour apprendre aux salariés à bien parler aux bots."
+   ]
+  },
+  {
+   "n": "2",
+   "titre": "Les surprises ont la cote",
+   "type": "donnee",
+   "paras": [
+    "Aux États-Unis, les « blind boxes » pèsent [7 Md$ (+70 % en un an)](https://www.circana.com/post/the-thrill-of-the-unknown-is-reshaping-consumer-s) et les cartes à collectionner en pochette-surprise 5,4 Md$, dont 3,1 Md$ pour les seuls Pokémon. Explication possible : une dose de dopamine pas trop chère. [71 % des consommateurs](https://www.capgemini.com/fr-fr/perspectives/publications/ce-qui-compte-pour-l) s'offrent de petits plaisirs pour supporter le stress financier, et [83 %](https://www.goodnewsnetwork.org/americans-are-thankful-for-little-joys-more-th) les jugent importants en période d'incertitude.",
+    "Le concept dépasse les jouets : Emi Jay a vendu tout son stock de [boîtes mystères de barrettes à 40 $](https://www.modernretail.co/marketing/blind-boxes-are-here-to-stay-and-brands-) et Walmart vend des [coffrets surprises à 5 $](https://www.tiktok.com/@itsalexissimone/video/7582704007743819038). Qui dit surprise dit déception : un business de revente et d'échange apparaît, comme l'appli [swap-iit](https://swap-iit.com/) (échange de doublons pour 2,99 €)."
+   ]
+  },
+  {
+   "n": "4",
+   "titre": "Le nouveau business de Macron",
+   "type": "hypothese",
+   "paras": [
+    "Emmanuel Macron envisagerait de devenir [entrepreneur dans la tech](https://www.aol.com/articles/macron-plans-macron-corp-tech-170611000.html) après son départ de l'Élysée en mai 2027, hors de France : une entreprise, un incubateur de start-up et une fondation internationale inspirée de celles d'Obama, que d'anciens de Renaissance surnomment « Macron Corp ». Aucun lancement officiel à ce stade.",
+    "Remarques (légères) de NBS : ce serait cocasse après des années à défendre la souveraineté de partir lancer une start-up à San Francisco ; il mise sur un « Palantir européen » et sur la plus grosse levée seed de l'histoire de France s'il joue la carte tech + VC. Ce sont des paris, pas des informations."
+   ]
+  },
+  {
+   "n": "5",
+   "titre": "Les investisseurs se ruent sur le sport féminin",
+   "type": "donnee",
+   "paras": [
+    "Le sport féminin devrait attirer [3 Md$ de sponsoring cette année](https://www.moneycontrol.com/sports/women-s-sports-set-for-3-billion-of-sponso). Quinze grandes équipes de football féminin ont généré 158 M€ de revenus en 2024-2025, [+35 % en un an](https://www.deloitte.com/uk/en/services/financial-advisory/analysis/deloitte-f) (Arsenal 25,6 M€, +43 % ; Manchester City 12,9 M€, +63 %). Les valorisations atteignent environ 13 fois les revenus, contre 1 à 2 fois parfois pour des clubs masculins européens ; Chelsea Women a été valorisé 200 M£ avec le cofondateur de Reddit parmi les investisseurs.",
+    "Pour NBS, ces clubs ne décolleront pas sans 1) des équipes commerciales dédiées (aujourd'hui elles dépendent d'un club qui gère aussi les hommes) et 2) un vrai attachement : connaître les joueuses, suivre les rivalités, avoir quelque chose à raconter après le match."
+   ]
+  },
+  {
+   "n": "6",
+   "titre": "Le scam des revenus des boîtes IA",
+   "type": "analyse",
+   "paras": [
+    "On connaît les entreprises qui multiplient un jour de revenus par 365 pour afficher un ARR. Autre souci : si une entreprise encaisse 100 € et en reverse 90 au fournisseur d'IA, son chiffre d'affaires est-il de 100 € ou de 10 € ? Cela dépend du modèle : si elle vend son propre produit et en assume la responsabilité (un logiciel de SAV avec IA), les 100 € comptent, les 90 € étant un coût comme l'hébergement ; si elle n'est qu'intermédiaire, seule la commission de 10 € compte, selon le [principe comptable IFRS 15](https://www.ifrs.org/content/dam/ifrs/meetings/2024/february/iasb/ap6b-ifrs-15) (un agent immobilier ne compte pas le prix de la maison, Airbnb pas le volume de sa plateforme).",
+    "Avec les revendeurs d'IA, la frontière est moins nette : deux boîtes aux revenus similaires sur le papier peuvent avoir des situations radicalement différentes, et si les investisseurs les valorisent chacune dix fois son chiffre d'affaires, l'écart devient énorme. Leçon : regarder ce qu'on mesure vraiment."
+   ]
+  }
+ ],
+ "partenaires": [
+  {
+   "apres": "2",
+   "nom": "Ramify",
+   "texte": "20 minutes gratuites pour réduire son impôt 2026"
+  },
+  {
+   "apres": "5",
+   "nom": "Enky",
+   "texte": "offre de 300 € pour tester un nouveau placement"
+  }
+ ],
+ "breves": [
+  {
+   "e": "🇫🇷",
+   "t": "**Publicis écrase la concurrence** au [classement COMvergence](https://comvergence.net/wp-content/uploads/2026/11/COMvergence_Q1-Q3_2026_NBB_) avec 7,18 Md$ de budgets gagnés ou conservés sur neuf mois (de l'argent à gérer pour les marques, pas du chiffre d'affaires)."
+  },
+  {
+   "e": "🇦🇺",
+   "t": "**L'interdiction des réseaux sociaux aux moins de 16 ans en Australie échoue** : [81,5 % des 10-15 ans y étaient en mars](https://www.bloomberg.com/news/articles/2026-12-08/australia-s-failed-ban-on-k), contre 85,9 % avant l'interdiction (fausses dates de naissance, comptes empruntés)."
+  },
+  {
+   "e": "💵",
+   "t": "**Jensen Huang passe à 1 $ de salaire annuel**, sans bonus en espèces jusqu'à fin de l'exercice 2028 ni nouvelles actions en mars 2027, selon le [document SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-202612). Sa démission lui avait fait perdre des actions non acquises valant jusqu'à 189 M$."
+  }
+ ],
+ "pepites": [
+  {
+   "e": "🎤",
+   "t": "Un nouveau marché à plus de 5 Md€ [vient de s'ouvrir](https://youtu.be/N6c9oioosiY)."
+  },
+  {
+   "e": "👍",
+   "t": "Gojiberry lève 4 M€ pour [la prospection B2B par IA](https://x.com/bymaddyness/status/2130936538213011798)."
+  },
+  {
+   "e": "💵",
+   "t": "Guillaume Moubeche [empoche 55 M$](https://x.com/bymaddyness/status/2131067736054804610)."
+  },
+  {
+   "e": "😨",
+   "t": "[Flippant](https://x.com/L_ThinkTank/status/2130914157553918059)."
+  },
+  {
+   "e": "💰",
+   "t": "La remplaçante de Jensen Huang a obtenu 35,25 M$ : [20,25 M$ pour onze jours d'intérim](https://x.com/KobeissiLetter/status/2130795878952669187) plus 15 M$ pour la fidéliser."
+  },
+  {
+   "e": "🇫🇷",
+   "t": "La France [lance un programme de missiles balistiques](https://x.com/bfmbusiness/status/2130692941156913196) d'une portée de 2 500 km."
+  },
+  {
+   "e": "👍",
+   "t": "Trafic Google et IA : [SoRank](https://www.sorank.com/fr?via=nbs) (partenaire)."
+  }
+ ],
+ "sondage": {
+  "q": "Résultat de la veille — Lisnard président ?",
+  "res": "oui à 61,14 %."
+ },
+ "non_recupere": [
+  "images et mise en forme",
+  "liens des encarts partenaires",
+  "boutons de vote du sondage"
+ ]
+}
