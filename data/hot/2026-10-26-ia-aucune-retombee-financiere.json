@@ -1,0 +1,22 @@
+{
+ "id": "2026-10-26-ia-aucune-retombee-financiere",
+ "date": "2026-10-26",
+ "objet": "L'IA ne servirait à rien en fin de compte",
+ "emoji": "🧮",
+ "titre": "« Zéro retombée financière » : l'IA est-elle rentable hors des géants ?",
+ "type": "analyse",
+ "pourquoi": "Un contrepoint chiffré : gagner du temps n'est pas gagner de l'argent, et les gains de productivité peuvent se perdre en baisse de prix.",
+ "cats": [
+  "finance",
+  "tech",
+  "business"
+ ],
+ "paras": [
+  "« Zéro retombée financière » pour les entreprises américaines hors des géants technologiques : c'est le constat provocateur de Torsten Slok, économiste en chef du gestionnaire d'actifs Apollo, dans [une note du 24 octobre](https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector).",
+  "## Son raisonnement",
+  "Il regarde les 493 entreprises du S&P 500 qui ne sont pas Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia ou Tesla. Leurs marges et leur chiffre d'affaires par salarié stagnent : les gains promis par l'IA n'apparaissent pas clairement dans leurs comptes.",
+  "## « Mais je gagne du temps »",
+  "Gagner du temps ne suffit pas à gagner de l'argent. Un salarié peut rédiger un document en dix minutes plutôt qu'en une heure, mais si l'entreprise ne vend pas plus, ne réduit pas ses coûts et ne réaffecte pas ce temps utilement, le bénéfice reste limité. Et même quand une entreprise devient plus productive, elle ne garde pas forcément l'économie : si toutes les agences produisent une campagne plus vite, leurs clients peuvent exiger des prix plus bas. L'IA améliore alors le service sans faire monter les marges."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

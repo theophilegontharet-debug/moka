@@ -1,0 +1,22 @@
+{
+ "id": "2026-11-20-delaware-ia-societes-autonomes",
+ "date": "2026-11-20",
+ "objet": "Les IA peuvent maintenant créer des boîtes",
+ "emoji": "🤖",
+ "titre": "Delaware : une société peut-elle être gérée par une IA ?",
+ "type": "fait",
+ "pourquoi": "Un statut d'entreprise confiée à une IA pose de vraies questions de responsabilité, de contrôle et de ce que signifie entreprendre.",
+ "cats": [
+  "societe",
+  "tech",
+  "business"
+ ],
+ "paras": [
+  "Le Delaware, État américain où sont immatriculées de nombreuses grandes sociétés, veut créer un statut d'« Artificial Intelligence Company » (AIC) : une société dont la gestion quotidienne serait confiée à une IA.",
+  "## Un exemple concret",
+  "Une boutique en ligne gérée par une IA qui commande les produits, paie les fournisseurs et vend aux clients au nom de la société. Un fournisseur non payé [pourrait poursuivre l'entreprise](https://spotlightdelaware.org/wp-content/uploads/2026/06/HB-re-Artificial-Intelligence-Regulatory-Sandbox-Company-1.pdf) pour obtenir son argent. Et si l'IA fait des dégâts ? La personne qui finance l'AIC bénéficierait en général d'une responsabilité limitée, avec des exceptions.",
+  "## Deux réflexions de NBS",
+  "1. Les entrepreneurs deviendraient des investisseurs qui misent sur plusieurs agents, chacun créant une entreprise différente. L'entrepreneuriat ressemblerait de plus en plus à un jeu vidéo de gestion : répartir les ressources, déployer ses troupes, attaquer au bon moment.\n2. Un nouveau marché pourrait exploser : surveiller ces entreprises, vérifier leurs comptes, contrôler leurs décisions, plafonner leurs dépenses, détecter les fraudes."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

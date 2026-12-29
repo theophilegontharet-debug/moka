@@ -1,0 +1,21 @@
+{
+ "id": "2026-10-28-anthropic-ipo-piege-800-md",
+ "date": "2026-10-28",
+ "objet": "Le piège à 800 Md$ derrière l'introduction en Bourse d'Anthropic",
+ "emoji": "🏗️",
+ "titre": "Anthropic en Bourse : le vrai risque est industriel",
+ "type": "analyse",
+ "pourquoi": "Un cas d'école d'analyse : au-delà des revenus, les engagements de calcul dépendent de la livraison à temps d'une infrastructure.",
+ "cats": [
+  "finance",
+  "tech"
+ ],
+ "paras": [
+  "Anthropic, la société derrière Claude, doit entrer en Bourse en novembre, avec une valorisation visée de 1 500 à 2 000 Md$. Ses comptes s'améliorent spectaculairement : au premier semestre 2026, 16,3 Md$ de revenus contre 1,2 Md$ un an plus tôt, et une perte opérationnelle ramenée de 2,1 Md$ à 693 M$. (Moka est un produit d'Anthropic ; ce passage ne fait que relayer l'analyse de NBS.)",
+  "## Le détail dont on parle peu",
+  "Les [800 Md$ de dépenses futures de calcul](https://youtu.be/ilkjZXwb8dU), en additionnant engagements fermes, montants conditionnels et estimations, dont 161 Md$ liés à Broadcom et 115 Md$ à Google. Même si la demande en IA explose, il faut pouvoir y répondre : Amazon stocke déjà des équipements Nvidia qu'il ne peut pas installer tout de suite, et Goldman Sachs estime que seule la moitié des capacités de centres de données prévues dans les deux prochaines années [arrivera à temps](https://www.goldmansachs.com/insights/articles/us-data-center-power-demand-projected-to-double-by-2027).",
+  "## La conséquence",
+  "Si l'infrastructure ne suit pas, la demande ne sera pas servie, les revenus ne suivront plus les coûts engagés et toute l'entreprise serait fragilisée. NBS en conclut qu'investir, ce n'est pas seulement parier sur le succès de Claude, c'est aussi parier sur la livraison à temps de toute une infrastructure industrielle."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

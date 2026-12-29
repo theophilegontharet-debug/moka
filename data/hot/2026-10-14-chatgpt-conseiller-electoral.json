@@ -1,0 +1,21 @@
+{
+ "id": "2026-10-14-chatgpt-conseiller-electoral",
+ "date": "2026-10-14",
+ "objet": "ChatGPT devient conseiller électoral",
+ "emoji": "🗳️",
+ "titre": "Quand les électeurs interrogent une IA avant de voter",
+ "type": "analyse",
+ "pourquoi": "Les partis vont devoir écrire leurs programmes pour être bien cités par les chatbots : un nouveau terrain de campagne et de manipulation possible.",
+ "cats": [
+  "societe",
+  "tech"
+ ],
+ "paras": [
+  "L'IA commence à peser dans les urnes. Aux municipales de 2026, [16 % des électeurs français interrogés (35 % des moins de 25 ans)](https://www.leparisien.fr/high-tech/municipales-2026-un-francais-sur-six-a-consulte-lia-pour-voter-18-05-2026-R5HZZ2HXBFCQVB56KJ7D3HAKNY.php) ont utilisé une IA pour affiner leur vote. Aux États-Unis, à trois semaines des midterms, [15 % des électeurs](https://www.npr.org/2026/10/05/nx-s1-5977852/ai-chatbots-midterm-election) envisageaient de consulter un chatbot sur les candidats.",
+  "## Ce que les partis vont faire",
+  "Ils chercheront à remonter dans les réponses de ChatGPT, Gemini ou Perplexity, en rédigeant des programmes « AI-friendly » : fini les envolées lyriques, place aux structures épurées, aux chiffres et aux mots-clés. NBS s'attend à l'apparition d'agences de communication politique spécialisées, chargées d'auditer les réponses des chatbots pour vérifier que le programme est bien cité. Des outils existent déjà, comme [CampSight ou Caucus AI](https://www.nytimes.com/2026/07/19/us/politics/chatbots-political-campaigns.html).",
+  "## Le risque",
+  "Un chatbot pourrait devenir une machine à orienter les votes. Il oriente déjà les achats : un client envoyé sur un site marchand par une IA est 60 % plus susceptible d'acheter. Il pourrait de la même façon cibler votre profil et vous diriger vers l'offre politique qui vous « correspond » le plus. C'est l'hypothèse de NBS, pas un constat."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

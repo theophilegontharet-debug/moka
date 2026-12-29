@@ -22,7 +22,7 @@ try:
             pg.screenshot(path="/tmp/hot-accueil-%s.png"%nom,full_page=True)
             pg.click(".hot-card[href='#hot-r-finance']"); pg.wait_for_selector(".hot-ed",timeout=5000)
             ids=pg.evaluate("()=>[...document.querySelectorAll('.hot-ed')].map(e=>e.dataset.id)")
-            v(nom+" : rubrique Finance, du plus récent au plus ancien",len(ids)==6 and ids==sorted(ids,reverse=True))
+            v(nom+" : rubrique Finance, du plus récent au plus ancien",len(ids)>=10 and ids==sorted(ids,reverse=True))
             v(nom+" : retour vers l'accueil Hot",pg.locator("a.hot-back[href='#hot']").first.is_visible())
             opts=pg.evaluate("()=>[...document.querySelectorAll('#hotMois option')].map(o=>o.value).filter(Boolean)")
             v(nom+" : saut par mois dans la rubrique",set(opts)=={i[:7] for i in ids})

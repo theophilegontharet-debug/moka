@@ -25,3 +25,11 @@ Validation seule : `python3 tools/hot/valider.py`.
 ## Périmètre actuel
 Sélection du 1er octobre au 29 décembre 2026. Les éditions plus anciennes (depuis mai) ne seront explorées
 que pour repêcher quelques sujets exceptionnels.
+
+## Rubriques (décembre 2026)
+
+- L'accueil `#hot` affiche six grandes cartes avec photo ; `#hot-r-<rubrique>` affiche les sujets d'une rubrique (du plus récent au plus ancien) avec le saut par mois ; `#hot-<id>` ouvre un sujet dans sa première rubrique.
+- Rubriques : `societe` (Société & monde), `afrique`, `finance`, `business`, `tech`, `travail`. Un sujet porte un tableau `cats` (au moins une) ; il apparaît dans chacune.
+- Photos et crédits : `data/hot/rubriques.json` (photos d'illustration réutilisées depuis `photos/`, jamais liées à un événement).
+- Format de lecture : texte réécrit par Moka, longueur proche du sujet NBS d'origine ; `## ` = intertitre, listes `1. ` , `**gras**`, `_italique_`. Les paris et hypothèses de NBS sont signalés comme tels.
+- Sélection exigeante : 46 sujets « incontournables » ; les anciens textes sont conservés dans `data/hot/_anciens/` (non publiés).

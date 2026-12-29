@@ -1,0 +1,21 @@
+{
+ "id": "2026-10-09-hotels-appartiennent-aux-gouvernements",
+ "date": "2026-10-09",
+ "objet": "Votre hôtel appartient peut-être à un gouvernement",
+ "emoji": "🏨",
+ "titre": "Qui possède vraiment votre hôtel ? Souvent, un État",
+ "type": "fait",
+ "pourquoi": "Un exercice de lecture de la propriété réelle : derrière des marques « françaises », une chaîne de holdings qui remonte à une municipalité chinoise.",
+ "cats": [
+  "societe",
+  "finance"
+ ],
+ "paras": [
+  "Beaucoup d'hôtels n'appartiennent ni à des actionnaires cotés, ni à des propriétaires privés, ni à des fonds privés, mais [à des gouvernements](https://x.com/levelsio/status/2107599403972198690).",
+  "## L'exemple du Ballu",
+  "L'hôtel parisien Le Ballu semble français, et il appartient à Hotels & Preference, chaîne internationale française sur le papier. Celle-ci appartient au Louvre Hotels Group, qui paraît français lui aussi. Mais le Louvre Hotels Group appartient à Jin Jiang International, rattaché à la municipalité de Shanghai. Le conseil local de Shanghai possède ainsi 539 hôtels dans le monde, parmi lesquels Radisson, Park Plaza, Vienna House, Golden Tulip, Campanile ou Kyriad : un lien documenté par la [Commission européenne](https://ec.europa.eu/competition/mergers/cases/decisions/m9099_265_3.pdf).",
+  "## D'autres propriétaires publics",
+  "Parmi les autres grands propriétaires publics figurent le gouvernement de [Dubaï](https://icd.gov.ae/other/), Brunei et le Qatar. NBS écarte l'hypothèse des hôtels utilisés comme postes d'écoute pour des services de renseignement, mais trouve intéressant de chercher si les hôtels possédés à l'étranger correspondent aux destinations touristiques les plus populaires du pays propriétaire : un État gagnerait alors de l'argent sur le tourisme des autres. C'est une piste de réflexion, pas un résultat."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

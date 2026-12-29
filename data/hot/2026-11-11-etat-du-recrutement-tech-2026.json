@@ -1,0 +1,20 @@
+{
+ "id": "2026-11-11-etat-du-recrutement-tech-2026",
+ "date": "2026-11-11",
+ "objet": "Voici l'état du recrutement de la tech en 2026",
+ "emoji": "🧰",
+ "titre": "Tech : quels métiers reculent, lesquels montent",
+ "type": "donnee",
+ "pourquoi": "Des repères concrets pour une carrière : mobile, design et recherche utilisateur reculent, produit et ingénieurs déployés progressent.",
+ "cats": [
+  "travail",
+  "tech"
+ ],
+ "paras": [
+  "## Ce qui baisse",
+  "Les recrutements de développeurs mobiles et front-end [s'effondrent](https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late), divisés par deux depuis le pic de 2022. Les designers produit décrochent (-28 % sur un an), et la deuxième compétence de design la plus recherchée est [Claude](https://x.com/lennysan/status/2120259172902256711). Les recrutements de spécialistes de la recherche utilisateur ont chuté de 66 % depuis 2022.",
+  "## Ce qui monte",
+  "1. **Les responsables produit** : leurs offres [progressent de 56 %](https://x.com/lennysan/status/2120233740026974287) depuis début 2023. À l'ère de l'IA, créer n'importe quoi est si simple que les entreprises ont besoin d'une vraie priorisation.\n2. **Les « forward deployed engineers »**, qui vont chez les clients appliquer l'IA : leurs offres sont [multipliées par 4,6 en un an](https://x.com/lennysan/status/2120244660123902315).\n3. **Les recruteurs tech eux-mêmes** : +300 % d'offres depuis mi-2023, ce qui peut annoncer de futures embauches (interprétation de NBS)."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

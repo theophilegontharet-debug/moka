@@ -1,0 +1,21 @@
+{
+ "id": "2026-11-13-b2a-vendre-aux-agents",
+ "date": "2026-11-13",
+ "objet": "Bienvenue dans l'ère du B2A",
+ "emoji": "🛒",
+ "titre": "B2A : vendre aux agents IA, pas aux humains",
+ "type": "analyse",
+ "pourquoi": "Après le B2B et le B2C, le business-to-agent : quand l'acheteur est une IA, la manière de vendre change.",
+ "cats": [
+  "business",
+  "tech"
+ ],
+ "paras": [
+  "Après le B2B et le B2C, voici le « business-to-agent ». En un mot : commencez vite à vendre aux agents IA.",
+  "## Des agents déjà partout",
+  "1. Ils génèrent 54 % du trafic web (contre 42 % en 2021) et plus de la moitié des nouveaux articles publiés en ligne.\n2. Selon Shopify, le trafic issu de l'IA a été multiplié par 8 en un an au premier trimestre 2026, et les commandes issues de recherches assistées par IA par près de 13.\n3. Supabase annonçait en juin que plus de 60 % de ses nouvelles bases de données étaient créées par des outils d'IA.\n4. Chez Vercel, les mises en ligne déclenchées par des agents ont été multipliées par [28 en douze mois](https://vercel.com/blog/vercel-ship-2026-recap).\n5. Le trafic des navigateurs agents a été multiplié par 8 entre août et octobre 2026.",
+  "## La bataille de « l'agent roi »",
+  "NBS prévoit une guerre féroce pour savoir qui sera l'agent roi. Si nous confions nos achats, nos voyages et nos abonnements au même assistant, il aura un rapport de force considérable sur toutes les autres entreprises, car il pourra orienter d'énormes flux de capitaux. C'est une projection, pas un fait."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

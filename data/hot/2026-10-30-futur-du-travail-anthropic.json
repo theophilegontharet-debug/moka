@@ -1,0 +1,19 @@
+{
+ "id": "2026-10-30-futur-du-travail-anthropic",
+ "date": "2026-10-30",
+ "objet": "À quoi va ressembler le futur du travail ?",
+ "emoji": "🧑‍💻",
+ "titre": "Ce que l'IA fait déjà au travail, vu de l'intérieur d'Anthropic",
+ "type": "etude",
+ "pourquoi": "Un laboratoire d'IA mesure sur ses propres équipes ce que l'IA change : production, juniors, absorption, réunions.",
+ "cats": [
+  "travail",
+  "tech"
+ ],
+ "paras": [
+  "Anthropic, le créateur de Claude, a [publié une étude sur sa propre transformation](https://www.anthropic.com/research/employment-at-anthropic). En août, ses agents cumulaient six fois plus d'heures d'activité que ses salariés, alors que l'entreprise a triplé ses effectifs en un an. (Moka est un produit d'Anthropic ; ce passage relaie le résumé de NBS.)",
+  "## Quatre constats",
+  "1. **La production explose.** En six mois, les ingénieurs ont multiplié par cinq le nombre de modifications de code livrées, les juristes traitent davantage de contrats, les commerciaux concluent davantage de ventes.\n2. **Les débutants disparaissent.** La part des juniors dans les recrutements techniques est passée de 27 % à 9 %.\n3. **Le nouveau problème est d'absorber ce que produisent les machines.** Même dans les fonctions non techniques, tout lire prendrait plus de la moitié de la semaine. Pour ne pas être submergés, les salariés créent des tableaux de bord et des agents qui contrôlent d'autres agents. Organiser et superviser l'IA représente désormais 22 % des sessions avec Claude, contre 10 % auparavant.\n4. **Les réunions augmentent** : +20 % de temps pour le salarié médian, +16 % chez les contributeurs techniques individuels. Les décisions et la coordination restent humaines."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

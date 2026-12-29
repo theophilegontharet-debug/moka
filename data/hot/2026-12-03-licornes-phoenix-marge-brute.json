@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-03-licornes-phoenix-marge-brute",
+ "date": "2026-12-03",
+ "objet": "Les licornes ne font plus rêver",
+ "emoji": "🔥",
+ "titre": "Des licornes aux « phoenix » : l'IA a changé le critère des investisseurs",
+ "type": "analyse",
+ "pourquoi": "Le critère du capital-risque passe de la valorisation à la marge brute, parce que l'IA rapporte beaucoup moins que le logiciel classique.",
+ "cats": [
+  "finance",
+  "business",
+  "tech"
+ ],
+ "paras": [
+  "Les investisseurs ne cherchent plus des « licornes » (valorisées plus d'1 Md$) mais des « phoenix » : des start-up qui font au moins [100 M$ de marge brute par an](https://www.businessinsider.com/ai-startups-phoenix-gross-profit-benchmark-2026-12), idéalement pendant au moins un an.",
+  "## Pourquoi ce changement",
+  "Les entreprises d'IA peuvent générer d'énormes revenus, mais chaque requête leur coûte de la puissance de calcul (l'inférence). Elles sont donc bien moins rentables que le logiciel traditionnel : environ 25 % de marge brute, contre 75 %.",
+  "Le milliard ne veut d'ailleurs plus dire grand-chose : il y a près de 1 700 licornes dans le monde, dont 40 % dans l'IA. Et ces entreprises peuvent mourir aussi vite qu'elles décollent. Character.AI, plateforme de chatbots valorisée 1 Md$ en 2023, [s'est déclarée en faillite en octobre](https://www.boursorama.com/bourse/actualites/character-ai-se-declare-en-faillite-et-va-ceder-certains-actifs-a-disney-pour-20-millions-de-dollars-2d8b45eae9ab994bd23a6ded03decc28).",
+  "## La piste Bending Spoons",
+  "Dans une période où le cash devient roi, le modèle de Bending Spoons devient séduisant, selon NBS : les clients financent déjà une partie du business, et chaque économie peut augmenter les profits sans qu'il faille trouver un nouvel utilisateur."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}
