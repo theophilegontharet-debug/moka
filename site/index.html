@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=7d49ddd18b" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=18a7f8d742" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -493,6 +493,45 @@ button.chip{font-family:inherit;cursor:pointer}
 .narr .na{margin:6px 0 0; font-size:12.5px; color:var(--accent-strong)}
 .player .skip{height:28px; padding:0 10px; border-radius:var(--r-pill); background:var(--soft); color:var(--accent-strong); font-weight:700; font-size:12px; font-variant-numeric:tabular-nums}
 body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 130px)}
+
+/* ---------- Hot (éditions de The Next Big Sh*t) : espace séparé ---------- */
+:root{--hot:#C2410C; --hot-soft:#FFF1E8; --hot-line:#F6C9AE}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){--hot:#FF9A62; --hot-soft:#2E1A10; --hot-line:#5A3420} }
+.hotpill{margin-left:auto; display:inline-flex; align-items:center; gap:6px; padding:7px 13px; border-radius:var(--r-pill); font-weight:700; font-size:var(--t-sm); color:var(--hot); background:var(--hot-soft); border:1px solid var(--hot-line)}
+.hotpill[aria-current="page"]{background:var(--hot); color:#fff; border-color:var(--hot)}
+@media (min-width:900px){ .hotpill{margin-left:12px} .appbar .topnav{margin-left:0} }
+.appbar-date{margin-left:auto}
+.hot{--accent:var(--hot)}
+.hot-head{background:var(--hot-soft); border:1px solid var(--hot-line); border-radius:18px; padding:16px 18px; margin:6px 0 14px}
+.hot-head h1{margin:0 0 4px; color:var(--hot); font-size:26px}
+.hot-head p{margin:0; color:var(--muted); font-size:var(--t-sm); line-height:1.5}
+.hot-tools{display:flex; gap:8px; align-items:center; margin:0 0 12px; flex-wrap:wrap}
+.hot-tools select{font:inherit; padding:8px 10px; border-radius:10px; border:1px solid var(--hot-line); background:var(--surface); color:var(--text)}
+.hot-ed{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--hot); border-radius:14px; margin:0 0 10px; overflow:hidden}
+.hot-ed>summary{list-style:none; cursor:pointer; padding:13px 15px}
+.hot-ed>summary::-webkit-details-marker{display:none}
+.hot-ed .d{font-size:var(--t-sm); color:var(--hot); font-weight:700; text-transform:capitalize}
+.hot-ed .o{font-size:17px; font-weight:700; color:var(--title); margin:2px 0 6px; line-height:1.3}
+.hot-ed .sp{display:inline-block; font-size:11px; background:var(--hot-soft); color:var(--hot); border-radius:6px; padding:1px 7px; margin-left:6px; font-weight:700}
+.hot-ed ol{margin:0; padding-left:20px; color:var(--muted); font-size:var(--t-sm); line-height:1.55}
+.hot-ed[open]>summary ol{display:none}
+.hot-body{padding:2px 16px 16px}
+.hot-note{font-size:var(--t-sm); color:var(--muted); margin:0 0 12px}
+.hot-s{padding:14px 0; border-top:1px solid var(--line)}
+.hot-s h3{margin:0 0 6px; font-size:19px; line-height:1.3; color:var(--title)}
+.hot-s .n{color:var(--hot); font-weight:800; margin-right:6px}
+.hot-s p{margin:0 0 10px; line-height:1.65}
+.hot-s a,.hot-b a{color:var(--hot); text-decoration:underline; text-underline-offset:2px; word-break:break-word}
+.hot-tag{display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:6px; margin:0 6px 8px 0; background:var(--soft); color:var(--muted)}
+.hot-tag.pari,.hot-tag.hypothese{background:var(--hot-soft); color:var(--hot); border:1px solid var(--hot-line)}
+.hot-tag.fait,.hot-tag.donnee,.hot-tag.etude{background:var(--soft); color:var(--title)}
+.hot-tag.suite{background:transparent; color:var(--hot); border:1px dashed var(--hot-line); text-decoration:none}
+.hot-p{font-size:12px; color:var(--muted); border:1px dashed var(--line); border-radius:10px; padding:7px 10px; margin:6px 0; line-height:1.45}
+.hot-b h4{margin:14px 0 6px; font-size:var(--t-sm); color:var(--hot); text-transform:uppercase; letter-spacing:.04em}
+.hot-b ul{margin:0; padding:0; list-style:none}
+.hot-b li{padding:7px 0; border-top:1px solid var(--line); line-height:1.55}
+.hot-b li:first-child{border-top:0}
+.hot-more{display:block; width:100%; margin:6px 0 12px; padding:12px; border-radius:12px; border:1px solid var(--hot-line); background:var(--hot-soft); color:var(--hot); font:inherit; font-weight:700; cursor:pointer}
 </style>
 </head>
 <body>
@@ -500,6 +539,7 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
   <div class="wrap">
     <a class="logo" href="#" aria-label="Moka, accueil"><img id="logoImg" alt="" width="38" height="33"><b>Moka</b><small>Votre brief quotidien</small></a>
     <span class="appbar-date" id="appDate"></span>
+    <a class="hotpill" href="#hot" data-tab="hot" aria-label="Hot, éditions The Next Big Sh*t">🔥 Hot</a>
     <nav class="topnav" aria-label="Navigation principale">
       <a href="#" data-tab="home"><svg class="ico" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>À la une</a>
       <a href="#rubriques" data-tab="cats"><svg class="ico" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>Rubriques</a>
@@ -527,10 +567,10 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 <script src="sync.js"></script>
 <script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
-window.MOKA_STANDALONE = true; window.MOKA_V = "7d49ddd18b";
+window.MOKA_STANDALONE = true; window.MOKA_V = "18a7f8d742";
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=7d49ddd18b").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=18a7f8d742").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -879,6 +919,41 @@ async function viewQuiz(){
   $app.querySelectorAll(".q-opt").forEach(b=>b.onclick=()=>{ if(Q.choisi!=null) return; Q.choisi=q.o[+b.dataset.k]; Q.rep[Q.i]=Q.choisi; QP.noter(q.id,Q.choisi===q.b); viewQuiz(); const n=$app.querySelector("#qNext"); if(n) n.focus(); });
   const nx=$app.querySelector("#qNext"); if(nx) nx.onclick=()=>{ Q.i++; Q.choisi=null; viewQuiz(); window.scrollTo(0,0); };
 }
+/* ---------- Hot : éditions de The Next Big Sh*t reçues par e-mail ---------- */
+const HOT_PAGE=15;
+const hotTxt=t=>esc(t).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>').replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+const hotJour=iso=>new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(iso+"T12:00:00Z"));
+const hotMois=m=>{ const t=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(m+"-15T12:00:00Z")); return t.charAt(0).toUpperCase()+t.slice(1); };
+const HOT_TYPES={fait:"Fait",donnee:"Donnée",etude:"Étude",analyse:"Analyse NBS",pari:"Pari de NBS",hypothese:"Hypothèse de NBS"};
+async function hotJson(u){ const r=await fetch(u+(window.MOKA_V?"?v="+window.MOKA_V:"")); if(!r.ok) throw 0; return r.json(); }
+async function hotMoisCharge(m){ S.hot.cache=S.hot.cache||{}; if(!S.hot.cache[m]) S.hot.cache[m]=await hotJson("data/hot/"+m+".json"); return S.hot.cache[m]; }
+function hotEdition(e,idx){
+  const pos=(n)=>e.partenaires.filter(p=>String(p.apres)===String(n)).map(p=>`<aside class="hot-p">Partenaire · <b>${esc(p.nom)}</b>${p.texte?" — "+esc(p.texte):""}${p.u?` <a href="${esc(p.u)}" target="_blank" rel="noopener noreferrer">↗</a>`:""}</aside>`).join("");
+  const suiteLbl=su=>{ const t=(S.hot.index.editions.find(x=>x.id===su.edition)||{}).date; return t?`Suite de l'édition du ${new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",timeZone:"UTC"}).format(new Date(t+"T12:00:00Z"))}${su.sujet?" (sujet "+esc(su.sujet)+")":""}`:"Suite d'une édition précédente"; };
+  return `<div class="hot-body">${e.note?`<p class="hot-note">${hotTxt(e.note)}</p>`:""}${pos(0)}${e.sujets.map(s=>`<section class="hot-s"><h3><span class="n">#${esc(String(s.n))}</span>${esc(s.titre)}</h3><span class="hot-tag ${esc(s.type)}">${HOT_TYPES[s.type]||""}</span>${s.suite?`<a class="hot-tag suite" href="#hot-${esc(s.suite.edition)}">↩ ${suiteLbl(s.suite)}</a>`:""}${s.paras.map(p=>`<p>${hotTxt(p)}</p>`).join("")}</section>${pos(s.n)}`).join("")}
+  <div class="hot-b">${(e.breves||[]).length?`<h4>3 actus en bref</h4><ul>${e.breves.map(b=>`<li>${b.e?esc(b.e)+" ":""}${hotTxt(b.t)}</li>`).join("")}</ul>`:""}${(e.pepites||[]).length?`<h4>Liens pépites du jour</h4><ul>${e.pepites.map(b=>`<li>${b.e?esc(b.e)+" ":""}${hotTxt(b.t)}</li>`).join("")}</ul>`:""}${e.sondage?`<h4>Sondage</h4><ul><li>${hotTxt(e.sondage.q)} <b>${hotTxt(e.sondage.res||"")}</b></li></ul>`:""}</div>
+  ${(e.non_recupere||[]).length?`<p class="hot-note" style="margin-top:12px">Non repris dans Moka : ${esc(e.non_recupere.join(", "))}.</p>`:""}</div>`;
+}
+async function viewHot(arg){
+  setNav("hot"); S.hot=S.hot||{limit:HOT_PAGE};
+  $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Chargement des éditions…</p></div></div>`+footer();
+  try{ if(!S.hot.index) S.hot.index=await hotJson("data/hot/index.json"); }catch(e){ $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Les éditions ne sont pas disponibles pour le moment. Réessayez dans un instant.</p></div></div>`+footer(); return; }
+  const ed=S.hot.index.editions, ciblee=arg&&arg.startsWith("nbs-")?ed.findIndex(x=>x.id===arg):-1;
+  if(ciblee>=S.hot.limit) S.hot.limit=ciblee+1;
+  const vus=ed.slice(0,S.hot.limit), reste=ed.length-vus.length;
+  const moisOpt=S.hot.index.mois.map(m=>`<option value="${m.m}">${hotMois(m.m)} (${m.n})</option>`).join("");
+  $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Les éditions de <b>The Next Big Sh*t</b> que vous recevez par e-mail, dans leur ordre d'origine. Moka les réécrit en gardant leurs chiffres, exemples et liens ; l'original reste celui de NBS, et les pubs sont discrètes. Ce n'est pas une rubrique de Moka.</p></div>
+   <div class="hot-tools"><label for="hotMois" style="font-size:var(--t-sm);color:var(--muted)">Aller à</label><select id="hotMois" aria-label="Aller à un mois"><option value="">Un mois…</option>${moisOpt}</select><span style="font-size:var(--t-sm);color:var(--muted)">${ed.length} éditions</span></div>
+   <div id="hotList">${vus.map(e=>`<details class="hot-ed" id="hot-${e.id}" data-id="${e.id}"><summary><div class="d">${esc(hotJour(e.date))}</div><div class="o">${esc(e.emoji||"")} ${esc(e.objet)}${e.special?`<span class="sp">${esc(e.special)}</span>`:""}</div><ol>${e.sujets.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></summary><div class="hot-slot"></div></details>`).join("")}</div>
+   ${reste>0?`<button class="hot-more" id="hotMore" type="button">Éditions précédentes (${Math.min(HOT_PAGE,reste)} de plus · ${reste} restantes)</button>`:""}</div>`+footer();
+  const ouvrir=async d=>{ const slot=d.querySelector(".hot-slot"); if(slot.dataset.ok) return; const id=d.dataset.id, m=id.slice(4,11); slot.innerHTML=`<div class="hot-body"><p class="hot-note">Chargement…</p></div>`; try{ const data=await hotMoisCharge(m); slot.innerHTML=hotEdition(data[id],ed); slot.dataset.ok=1; }catch(e){ slot.innerHTML=`<div class="hot-body"><p class="hot-note">Édition indisponible pour le moment.</p></div>`; } };
+  $app.querySelectorAll(".hot-ed").forEach(d=>d.addEventListener("toggle",()=>{ if(d.open) ouvrir(d); }));
+  const mb=$app.querySelector("#hotMore"); if(mb) mb.onclick=()=>{ S.hot.limit+=HOT_PAGE; const y=window.scrollY; viewHot("").then(()=>window.scrollTo({top:y})); };
+  $app.querySelector("#hotMois").onchange=ev=>{ const m=ev.target.value; if(!m) return; const k=ed.findIndex(x=>x.date.startsWith(m)); if(k>=S.hot.limit) S.hot.limit=k+1; viewHot("").then(()=>{ const t=document.getElementById("hot-"+ed[k].id); if(t){ t.open=true; t.scrollIntoView({block:"start"}); } }); };
+  const cible=ciblee>=0?document.getElementById("hot-"+arg):(!arg?$app.querySelector(".hot-ed"):null);
+  if(cible){ cible.open=true; if(ciblee>=0) cible.scrollIntoView({block:"start"}); }
+}
+
 function viewSaved(){
   setNav("saved"); if(!S.loaded) return;
   const list=S.articles.filter(a=>S.saved.has(a.id)).sort(byScore);
@@ -1294,6 +1369,7 @@ function route(){
   if(h==="saved") return viewSaved();
   if(h==="lus") return viewLus();
   if(h==="quiz") return viewQuiz();
+  if(h==="hot"||h.startsWith("hot-")) return viewHot(h.slice(4));
   if(h==="sources") return viewSources();
   if(h==="rappels"||h==="notifications") return viewRappels();
   return viewHome();

@@ -116,6 +116,20 @@ _sans = sorted(_ids - set(quiz))
 if _sans: print(f"ATTENTION : {len(_sans)} article(s) sans question de quiz :", ", ".join(x[:40] for x in _sans[:8]))
 (site / "data/quiz.json").write_text(json.dumps(quiz, ensure_ascii=False, separators=(",", ":")))
 print("quiz :", sum(len(v) for v in quiz.values()), "questions sur", len(quiz), "articles")
+
+# ---------- Hot : éditions NBS (data/hot/*.json) -> site/data/hot/index.json + un fichier par mois ----------
+_v = subprocess.run([_sys.executable, str(root / "tools/hot/valider.py")], capture_output=True, text=True)
+if _v.returncode: print(_v.stdout + _v.stderr); raise SystemExit("éditions Hot invalides : corriger data/hot/*.json")
+_eds = sorted((json.loads(f.read_text()) for f in (D / "hot").glob("nbs-*.json")), key=lambda e: e["date"], reverse=True)
+_hot = site / "data/hot"; _hot.mkdir(parents=True, exist_ok=True)
+for f in _hot.glob("*.json"): f.unlink()
+_mois = {}
+for e in _eds: _mois.setdefault(e["date"][:7], []).append(e)
+for m, es in _mois.items(): (_hot / f"{m}.json").write_text(json.dumps({e["id"]: e for e in es}, ensure_ascii=False, separators=(",", ":")))
+(_hot / "index.json").write_text(json.dumps({"editions": [{"id": e["id"], "date": e["date"], "objet": e["objet"], "emoji": e.get("emoji", ""), "special": e.get("special"),
+    "sujets": [s["titre"] for s in e["sujets"]], "breves": len(e.get("breves", [])), "pepites": len(e.get("pepites", []))} for e in _eds],
+    "mois": [{"m": m, "n": len(es)} for m, es in _mois.items()]}, ensure_ascii=False, separators=(",", ":")))
+print("hot :", len(_eds), "éditions,", len(_mois), "mois")
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")
 version = hashlib.sha1((blob + "".join(f.read_text() for f in sorted((root / "data/quiz").glob("*.json"))) + (root / "app/index.html").read_text() + (root / "app/sw.js").read_text() + (root / "app/sync.js").read_text()).encode()).hexdigest()[:10]

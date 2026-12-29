@@ -1,0 +1,115 @@
+{
+ "id": "nbs-2026-12-16",
+ "date": "2026-12-16",
+ "objet": "La GenZ disparaît",
+ "emoji": "🤔",
+ "special": null,
+ "note": "La semaine du 21 décembre, NBS fait une pause ; retour le 28.",
+ "sujets": [
+  {
+   "n": "1",
+   "titre": "Les banques se frottent les mains de l'effondrement du bitcoin",
+   "type": "analyse",
+   "paras": [
+    "Le bitcoin a perdu près de 60 % de sa valeur depuis son sommet d'octobre, tombant à [44 000 $](https://www.emarketer.com/content/bitcoin-crash-gives-banks-gen-z-teaching-moment). La Gen Z était en première ligne : dès 2023, 55 % des investisseurs américains de cette génération [détenaient des cryptos](https://finrafoundation.org/sites/finrafoundation/files/2024-10/Gen-Z-and-Investing.pdf), contre 41 % des actions en direct.",
+    "Selon NBS, les banques sont les grandes gagnantes. 1) La Gen Z risque d'avoir un gros besoin de stabilité : livrets, fonds en euros et placements garantis pourraient soudain paraître plus séduisants. 2) Le métier de conseiller bancaire pourrait retrouver ses lettres de noblesse : quand tout monte, difficile de justifier les frais de celui qui recommande de diversifier ; quand le bitcoin perd 60 %, son travail devient visible."
+   ]
+  },
+  {
+   "n": "2",
+   "titre": "Les fausses start-up cartonnent",
+   "type": "fait",
+   "paras": [
+    "[Cirrus Sleep](https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/), start-up d'oreillers dont les 15 salariés frôlent le burn-out, n'existe pas, mais elle a [plus de 1 100 fichiers](https://www.turing.com/blog/ceo-bench-frontier-agents-real-company-work), de la compta aux conversations Slack. C'est un terrain d'entraînement pour agents IA : on en lâche un dedans avec le travail d'un directeur financier (analyser les comptes, repérer une anomalie) et des experts le notent.",
+    "Tout un marché s'est monté pour fabriquer ces fausses entreprises et les vendre aux géants de l'IA : Bespoke Labs a levé [40 M$](https://bespokelabs.ai/blog/bespoke-labs-raises-40m-to-build-environments-that-enable-reliable-agents), Mercor a construit [33 faux bureaux](https://huggingface.co/datasets/mercor/apex-agents) de banquiers, consultants et avocats, et AGI Inc a cloné Amazon en [« Omnizon »](https://github.com/agi-inc/agisdk). Anthropic aurait envisagé de dépenser [plus de 1 Md$](https://epoch.ai/gradient-updates/state-of-rl-envs) en un an pour de telles start-up d'entraînement.",
+    "NBS s'attend à des agents formés à un monde où personne ne tombe malade : chez Cirrus Sleep, un seul salarié s'est absenté en un an (3 jours), alors qu'en France [1 salarié sur 3](https://www.echangesassurances.org/actualites/barometre-absenteisme-malakoff-humanis-2026) a eu au moins un arrêt en 2025."
+   ]
+  },
+  {
+   "n": "4",
+   "titre": "La Gen Z passe en mode privé",
+   "type": "analyse",
+   "paras": [
+    "Seuls 5 % des utilisateurs [publient sur leur fil](https://www.opb.org/article/2024/04/19/grid-zero-hide-feed-instagram/), alors que 33 % envoient des messages privés tous les jours. Raisons : la peur d'être cringe ([1 jeune sur 3](https://abc7ny.com/post/1-3-gen-kids-feel-like-have-perfect/15122721/) supprime un post sans assez de likes) ou de se saboter (40 % des jeunes actifs pensent que d'anciennes publications peuvent leur coûter un emploi).",
+    "Conséquences selon NBS : 1) les jeunes sont là mais en mode furtif : [30 % ont un « finsta »](https://www.globalsecuritymag.fr/93-des-jeunes-de-la-generation-Z,20211115,118240), un faux compte partagé avec [un groupe très restreint](https://www.the-editorialist.com/insights/formats-engagement/dark-social-le-pouvoir-invisible-des-conversations-privees/), et même Léna Situations a [un compte Insta caché](https://www.instagram.com/wtfislenadoing/). 2) Les marques vont galérer à analyser les consommateurs ; la start-up Legend ([2,5 M$ levés](https://dealroom.co/news/180969-hollywood-vets-back-ai-fan-data-startup-legend-with-2-5m/)) propose d'utiliser l'IA sur des communautés de niche comme Reddit. 3) C'est un jeu du chat et de la souris : la Gen Z inventera de nouveaux codes (émojis à double sens, mots écrits avec une faute, photos sans contexte)."
+   ]
+  },
+  {
+   "n": "5",
+   "titre": "Nouvel investissement : les PDG moches",
+   "type": "fait",
+   "paras": [
+    "Tuttle Capital a déposé [un fonds baptisé DORK](https://www.sec.gov/Archives/edgar/data/0001771146/000177114626002468/etfot-tuttlecapitalnoglamo.htm) (« ringard »), avec les 25 grands patrons américains les moins « glamour », lancement prévu [fin février 2027](https://protos.com/etf-sponsor-trolls-jensen-huang-with-unfkable-ceo-index/). Une IA les note sur quatre critères : beauté, vues de leur page en ligne, salaire face aux autres dirigeants et part de « je » plutôt que « nous » dans leurs discours.",
+    "L'idée est de fuir les PDG stars : quand tout repose sur un patron, son moindre écart coûte cher. Nvidia a [perdu 24 %](https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal) en 11 jours quand Jensen Huang a démissionné, et [700 salariés sur 770](https://www.npr.org/2023/11/20/1214281184/hundreds-of-openai-workers-threaten-to-leave-over-ceo-sam-altmans-firing) d'OpenAI ont menacé de partir quand Sam Altman a été viré en 2023. Les PDG primés par la presse font [environ 4 % de moins par an](https://sloanreview.mit.edu/article/the-superstar-ceo-curse) que leurs pairs anonymes.",
+    "Pari de NBS : le fonds échouera, comme [l'Inverse Cramer ETF](https://protos.com/etf-sponsor-trolls-jensen-huang-with-unfkable-ceo-index/) (fermé moins d'un an après son lancement), mais l'idée d'un patron discret pourrait devenir un argument pour attirer les investisseurs."
+   ]
+  },
+  {
+   "n": "6",
+   "titre": "Un Tinder pour se trouver une famille",
+   "type": "fait",
+   "paras": [
+    "On swipait pour l'amour, les amis, un emploi ; désormais aussi pour se constituer une famille, avec [Kindro](https://technical.ly/entrepreneurship/fargo-sisters-turn-story-into-chosen-family-app-kindro/), qui met en relation des personnes susceptibles de devenir proches comme des membres de la famille.",
+    "Le besoin existe : les recherches « How to make friends as an adult » ont [bondi de 110 % en mars 2024](https://www.linkedin.com/posts/luma-s-hamade_google-googletrends-activity-7181060668995911680-S80n), 80 % des gens jugent leur famille choisie aussi importante que leur famille biologique ([Ipsos](https://www.ipsos.com/sites/default/files/ct/publication/documents/2025-11/WTF-Family-Topline-12.3.2025.pdf)) et en France [32 % de la population](https://www.fondationdefrance.org/images/pdf/2026/etudes-solitudes/solitudes-2025.pdf) est isolée ou proche de l'isolement.",
+    "Lecture de NBS : le vrai besoin caché est d'appartenir à un groupe, après des décennies à défaire la famille nucléaire, les religions et le sentiment patriotique. D'où l'essor des micro-communautés."
+   ]
+  }
+ ],
+ "partenaires": [
+  {
+   "apres": "2",
+   "nom": "Welya",
+   "texte": "webinaires"
+  },
+  {
+   "apres": "5",
+   "nom": "Tantiem",
+   "texte": "investissement immobilier sans acheter d'appartement"
+  }
+ ],
+ "breves": [
+  {
+   "e": "🇫🇷",
+   "t": "**La dette va coûter plus cher que l'école.** En 2027, la France devrait consacrer [71,9 Md€ aux seuls intérêts de sa dette](https://www.senat.fr/fileadmin/Commissions/Finances/2026-2027/PLF_2027/NP/NP_EFE_PLF_2027.pdf), contre 61,6 Md€ en 2026, soit plus que l'enseignement scolaire (65,5 Md€) ou la défense (63,4 Md€, hors pensions). KBRA, Moody's, Fitch et S&P envisagent toutes de dégrader la note française."
+  },
+  {
+   "e": "📈",
+   "t": "**Wall Street recommande massivement d'acheter Anthropic** : au moins 19 établissements, avec des objectifs de cours de 148 à 185 $ contre moins de 122 $ vendredi (21 à 52 % de potentiel). Hic : [303 millions d'actions](https://www.axios.com/2026/12/14/anthropic-wall-street-analyst) pourraient être revendues dès aujourd'hui par les actionnaires historiques."
+  },
+  {
+   "e": "🇫🇷",
+   "t": "**Rodolphe Saadé (CMA CGM) entre au capital de Doctolib** à titre personnel, [deux mois après Nvidia](https://www.leparisien.fr/economie/doctolib-rodolphe-saade-patron-de-larmateur-cma-cgm-entre-au-capital-du-site-de-rendez-vous-medicaux-en-ligne-15-12-2026-KYOA6KSIKFHIXM4XT7P2VAK4VY.php)."
+  }
+ ],
+ "pepites": [
+  {
+   "e": "🎤",
+   "t": "Se mettre au plus vite à [l'UGC farm](https://youtu.be/avIq0hs5fDk)."
+  },
+  {
+   "e": "😱",
+   "t": "Les SaaS se font détruire, [quelle que soit leur taille](https://x.com/MackGrenfell/status/2132787444814680464)."
+  },
+  {
+   "e": "👎",
+   "t": "[Les billets les plus laids](https://x.com/Europarl_EN/status/2132523439625851005) vus par NBS."
+  },
+  {
+   "e": "👍",
+   "t": "Un propos qui [n'a pas totalement tort](https://x.com/OlivierBabeau/status/2132784019171336263)."
+  },
+  {
+   "e": "🏚️",
+   "t": "Le business des logements atypiques : [7 projets, tous leurs chiffres](https://pages.immoinsolite.pro/plaquette-projets-2026) (partenaire)."
+  }
+ ],
+ "sondage": {
+  "q": "Résultat de la veille — Sam Altman va-t-il se faire virer en 2027 ?",
+  "res": "oui à 64,09 %."
+ },
+ "non_recupere": [
+  "images et mise en forme",
+  "liens des encarts partenaires",
+  "boutons de vote du sondage"
+ ]
+}
