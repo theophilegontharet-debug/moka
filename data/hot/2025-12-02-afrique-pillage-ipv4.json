@@ -1,0 +1,25 @@
+{
+ "id": "2025-12-02-afrique-pillage-ipv4",
+ "date": "2025-12-02",
+ "objet": "Les IA se lancent dans l'espace",
+ "emoji": "🌍",
+ "titre": "L'internet africain, une rente pour un entrepreneur chinois",
+ "type": "fait",
+ "pourquoi": "Un actif invisible, les adresses IPv4, devient une rente : comment la rareté d'une ressource numérique peut créer une dépendance.",
+ "cats": [
+  "afrique",
+  "tech",
+  "finance"
+ ],
+ "paras": [
+  "Lu Heng, un entrepreneur chinois, détient [6,2 millions d'adresses IPv4 africaines](https://www.wsj.com/business/telecom/africa-ip-addresses-china-3e543b9d), estimées à environ 500 M$. Il les loue à des clients du monde entier. Pendant ce temps, des opérateurs africains n'en ont presque plus.",
+  "## Une ressource qui s'épuise",
+  "Chaque appareil connecté a besoin d'une adresse IP. Les ingénieurs en ont prévu 4,3 milliards dans les années 1980, un chiffre qui semblait énorme. Smartphones, objets connectés et cloud ont tout absorbé. Les géants du cloud (Amazon, Google, Microsoft), les hébergeurs et les opérateurs en réclament toujours plus. Une adresse vaut environ 50 $ et se loue entre 5 et 10 % de sa valeur par an.",
+  "## Pourquoi l'Afrique",
+  "Le numérique s'y est développé plus tard, donc une partie des adresses attribuées n'était pas encore utilisée. Lu Heng a récupéré ces adresses dormantes et les loue à ceux qui en manquent : le modèle est aussi simple que lucratif.",
+  "## Le coût pour le continent",
+  "Les opérateurs africains, eux, n'ont presque plus d'adresses ; certains n'en ont rien reçu depuis 2020. Sans adresse, pas de nouveaux abonnés : le réseau grandit moins vite, coûte plus cher, et des régions restent déconnectées. Certains parlent de « pillage numérique ».",
+  "La sortie existe, c'est IPv6, qui offre un stock quasi illimité. Mais migrer oblige à reconfigurer serveurs, applications, routeurs et réseaux : c'est long et coûteux, ce qui explique que la moitié du monde dépende encore d'IPv4. Tant que l'Afrique n'a pas basculé, une partie de son accès à internet reste donc aux mains d'un acteur étranger."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#FDF9F4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A120D" media="(prefers-color-scheme: dark)">
 <meta name="description" content="Moka, votre brief quotidien : startups africaines, private equity, énergie et tech.">
-<link rel="preload" href="data/articles.json?v=119ebc5b5e" as="fetch" crossorigin>
+<link rel="preload" href="data/articles.json?v=7fa0fe30b8" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -538,6 +538,15 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 .hot-ed[open]>summary .hot-why{display:none}
 .hot-src{display:inline-block; font-weight:700; color:var(--hot)}
 .hot-ed{scroll-margin-top:70px}
+.hot-chips{display:flex; gap:8px; overflow-x:auto; padding:2px 0 10px; margin:0 0 4px; -webkit-overflow-scrolling:touch; scrollbar-width:none}
+.hot-chips::-webkit-scrollbar{display:none}
+.hot-chip{flex:0 0 auto; font:inherit; font-size:var(--t-sm); font-weight:700; padding:8px 13px; border-radius:var(--r-pill); border:1px solid var(--hot-line); background:var(--surface); color:var(--text); cursor:pointer; white-space:nowrap}
+.hot-chip span{font-weight:600; color:var(--muted); margin-left:2px}
+.hot-chip.on{background:var(--hot); border-color:var(--hot); color:#fff}
+.hot-chip.on span{color:#fff; opacity:.85}
+.hot-h{margin:16px 0 6px; font-size:var(--t-sm); color:var(--hot); text-transform:uppercase; letter-spacing:.04em}
+.hot-ol{margin:0 0 10px; padding-left:22px; line-height:1.65}
+.hot-ol li{margin:0 0 6px}
 </style>
 </head>
 <body>
@@ -573,10 +582,10 @@ body.has-player{padding-bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom
 <script src="sync.js"></script>
 <script>
 /* Moka autonome : remplace window.claude (Claude Artifacts) par une lecture de fichiers statiques. */
-window.MOKA_STANDALONE = true; window.MOKA_V = "119ebc5b5e";
+window.MOKA_STANDALONE = true; window.MOKA_V = "7fa0fe30b8";
 window.claude = { use: async (name) => {
   if (name !== "db") return null;            // pas d'utilisateur, de Gmail, de rédaction ni d'upload
-  const load = fetch("data/articles.json?v=119ebc5b5e").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
+  const load = fetch("data/articles.json?v=7fa0fe30b8").then(r => { if (!r.ok) throw {code: "http_" + r.status}; return r.json(); });
   const none = { exists: false, data: () => undefined };
   return {
     collection: () => ({ onSnapshot: (ok, ko) => { load.then(list => ok({ docs: list.map(a => ({ id: a.id, exists: true, data: () => a })), metadata: { fromCache: false } })).catch(e => ko && ko(e)); return () => {}; } }),
@@ -926,28 +935,44 @@ async function viewQuiz(){
   const nx=$app.querySelector("#qNext"); if(nx) nx.onclick=()=>{ Q.i++; Q.choisi=null; viewQuiz(); window.scrollTo(0,0); };
 }
 /* ---------- Hot : sélection de sujets de The Next Big Sh*t (reçus par e-mail), espace séparé ---------- */
-const hotTxt=t=>esc(t).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>').replace(/_([^_]+)_/g,"<i>$1</i>");
+const hotTxt=t=>{ const L=[]; let s=String(t).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,(m,l,u)=>{ L.push([l,u]); return "\u0001"+(L.length-1)+"\u0002"; });
+  s=esc(s).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/(^|[\s(])_([^_]+)_(?=[\s).,;:!?]|$)/g,"$1<i>$2</i>");
+  return s.replace(/\u0001(\d+)\u0002/g,(m,i)=>`<a href="${esc(L[i][1])}" target="_blank" rel="noopener noreferrer">${esc(L[i][0])}</a>`); };
+const hotPara=p=>{ if(/^## /.test(p)) return `<h4 class="hot-h">${hotTxt(p.slice(3))}</h4>`; const ls=p.split("\n"); if(ls.length>1&&ls.every(l=>/^\d+\. /.test(l)||/^\s*$/.test(l))) return `<ol class="hot-ol">${ls.filter(l=>l.trim()).map(l=>`<li>${hotTxt(l.replace(/^\d+\. /,""))}</li>`).join("")}</ol>`; const m=p.match(/^([\s\S]*?)\n((?:\d+\. [^\n]*\n?)+)$/); if(m) return `<p>${hotTxt(m[1])}</p><ol class="hot-ol">${m[2].trim().split("\n").map(l=>`<li>${hotTxt(l.replace(/^\d+\. /,""))}</li>`).join("")}</ol>`; return `<p>${hotTxt(p).replace(/\n/g,"<br>")}</p>`; };
+const HOT_CATS=[["societe","Société"],["politique","Politique & monde"],["afrique","Afrique"],["finance","Finance & investissement"],["travail","Travail & carrière"],["business","Business"],["tech","Tech & IA"]];
+const hotCatNom=Object.fromEntries(HOT_CATS);
 const hotJourCourt=iso=>new Intl.DateTimeFormat("fr-FR",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}).format(new Date(iso+"T12:00:00Z"));
 const hotMois=m=>{ const t=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(m+"-15T12:00:00Z")); return t.charAt(0).toUpperCase()+t.slice(1); };
 const HOT_TYPES={fait:"Fait",donnee:"Donnée",etude:"Étude",analyse:"Analyse de NBS",pari:"Pari de NBS",hypothese:"Hypothèse de NBS"};
 async function hotJson(u){ const r=await fetch(u+(window.MOKA_V?"?v="+window.MOKA_V:"")); if(!r.ok) throw 0; return r.json(); }
 function hotCorps(s){
   const nbs=/\/p\//.test(s.url);
-  return `<div class="hot-body">${s.paras.map(p=>`<p>${hotTxt(p)}</p>`).join("")}<p class="hot-note">Texte réécrit par Moka à partir de l'édition « ${esc(s.objet)} » de The Next Big Sh*t du ${esc(hotJourCourt(s.date))}. Ce qui relève d'un pari ou d'une hypothèse est indiqué comme tel.</p><p><a class="hot-src" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${nbs?"Lire ce sujet sur NBS":"Archive de NBS"} ↗</a></p></div>`;
+  return `<div class="hot-body">${s.paras.map(hotPara).join("")}<p class="hot-note">Texte réécrit par Moka à partir de l'édition « ${esc(s.objet)} » de The Next Big Sh*t du ${esc(hotJourCourt(s.date))}. Ce qui relève d'un pari ou d'une hypothèse est indiqué comme tel.</p><p><a class="hot-src" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${nbs?"Lire ce sujet sur NBS":"Archive de NBS"} ↗</a></p></div>`;
 }
 async function viewHot(arg){
   setNav("hot");
   $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Chargement…</p></div></div>`+footer();
   try{ if(!S.hotData) S.hotData=await hotJson("data/hot/sujets.json"); }catch(e){ $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Les sujets ne sont pas disponibles pour le moment. Réessayez dans un instant.</p></div></div>`+footer(); return; }
-  const D=S.hotData, ss=D.sujets;
-  const parMois={}; ss.forEach(x=>(parMois[x.date.slice(0,7)]=parMois[x.date.slice(0,7)]||[]).push(x));
-  const moisOpt=D.mois.map(m=>`<option value="${m.m}">${hotMois(m.m)} (${m.n})</option>`).join("");
-  $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1><p>Une sélection des sujets les plus marquants de <b>The Next Big Sh*t</b> reçus par e-mail : un nouveau business, un changement de comportement, un usage concret de l'IA, une stratégie surprenante. Ce n'est pas une copie des éditions : chaque sujet est expliqué par Moka, avec son lien d'origine. Sélection depuis octobre 2026.</p></div>
-   <div class="hot-tools"><label for="hotMois" style="font-size:var(--t-sm);color:var(--muted)">Aller à</label><select id="hotMois" aria-label="Aller à un mois"><option value="">Un mois…</option>${moisOpt}</select><span style="font-size:var(--t-sm);color:var(--muted)">${ss.length} sujets</span></div>
-   ${Object.keys(parMois).map(m=>`<h2 class="hot-mois" id="hotm-${m}">${hotMois(m)}</h2>${parMois[m].map(x=>`<details class="hot-ed" id="hot-${x.id}" data-id="${x.id}"><summary><div class="d">${esc(hotJourCourt(x.date))} · <span class="o">${esc(x.emoji||"")} ${esc(x.objet)}</span></div><div class="t">${esc(x.titre)}</div><div class="hot-why">${hotTxt(x.pourquoi)}</div><span class="hot-tag ${esc(x.type)}">${HOT_TYPES[x.type]||""}</span></summary><div class="hot-slot"></div></details>`).join("")}`).join("")}</div>`+footer();
-  const par=Object.fromEntries(ss.map(x=>[x.id,x]));
+  const D=S.hotData, all=D.sujets, par=Object.fromEntries(all.map(x=>[x.id,x]));
+  if(arg&&par[arg]&&S.hotCat&&S.hotCat!=="tout"&&!(par[arg].cats||[]).includes(S.hotCat)) S.hotCat="tout";
+  const cat=()=>S.hotCat||"tout";
+  const filtre=()=>all.filter(x=>cat()==="tout"||(x.cats||[]).includes(cat()));
+  const nCat=c=>c==="tout"?all.length:all.filter(x=>(x.cats||[]).includes(c)).length;
+  const puces=[["tout","Tout"]].concat(HOT_CATS).filter(([c])=>nCat(c)>0).map(([c,n])=>`<button type="button" class="hot-chip${cat()===c?" on":""}" data-c="${c}" aria-pressed="${cat()===c}">${esc(n)} <span>${nCat(c)}</span></button>`).join("");
+  $app.innerHTML=`<div class="hot"><div class="hot-head"><h1>🔥 Hot</h1></div>
+   <div class="hot-chips" id="hotChips" role="group" aria-label="Catégories">${puces}</div>
+   <div class="hot-tools"><label for="hotMois" style="font-size:var(--t-sm);color:var(--muted)">Aller à</label><select id="hotMois" aria-label="Aller à un mois"></select><span id="hotN" style="font-size:var(--t-sm);color:var(--muted)"></span></div>
+   <div id="hotListe"></div></div>`+footer();
   const ouvrir=d=>{ const slot=d.querySelector(".hot-slot"); if(!slot.dataset.ok){ slot.innerHTML=hotCorps(par[d.dataset.id]); slot.dataset.ok=1; } };
-  $app.querySelectorAll(".hot-ed").forEach(d=>d.addEventListener("toggle",()=>{ if(d.open) ouvrir(d); }));
+  const liste=()=>{
+    const ss=filtre(), parMois={}; ss.forEach(x=>(parMois[x.date.slice(0,7)]=parMois[x.date.slice(0,7)]||[]).push(x));
+    $app.querySelector("#hotMois").innerHTML=`<option value="">Un mois…</option>`+Object.keys(parMois).map(m=>`<option value="${m}">${hotMois(m)} (${parMois[m].length})</option>`).join("");
+    $app.querySelector("#hotN").textContent=ss.length+(ss.length>1?" sujets":" sujet");
+    $app.querySelector("#hotListe").innerHTML=ss.length?Object.keys(parMois).map(m=>`<h2 class="hot-mois" id="hotm-${m}">${hotMois(m)}</h2>${parMois[m].map(x=>`<details class="hot-ed" id="hot-${x.id}" data-id="${x.id}"><summary><div class="d">${esc(hotJourCourt(x.date))}</div><div class="t">${esc(x.emoji||"")} ${esc(x.titre)}</div><div class="hot-why">${hotTxt(x.pourquoi)}</div><span class="hot-tag ${esc(x.type)}">${HOT_TYPES[x.type]||""}</span>${(x.cats||[]).map(c=>`<span class="hot-tag">${esc(hotCatNom[c]||c)}</span>`).join("")}</summary><div class="hot-slot"></div></details>`).join("")}`).join(""):`<p class="hot-note">Aucun sujet dans cette catégorie.</p>`;
+    $app.querySelectorAll(".hot-ed").forEach(d=>d.addEventListener("toggle",()=>{ if(d.open) ouvrir(d); }));
+  };
+  liste();
+  $app.querySelectorAll(".hot-chip").forEach(b=>b.onclick=()=>{ S.hotCat=b.dataset.c; $app.querySelectorAll(".hot-chip").forEach(x=>{ const on=x.dataset.c===S.hotCat; x.classList.toggle("on",on); x.setAttribute("aria-pressed",on); }); liste(); });
   $app.querySelector("#hotMois").onchange=ev=>{ const t=document.getElementById("hotm-"+ev.target.value); if(t) t.scrollIntoView({block:"start"}); };
   const cible=arg&&par[arg]?document.getElementById("hot-"+arg):null;
   if(cible){ cible.open=true; cible.scrollIntoView({block:"start"}); }

@@ -1,0 +1,67 @@
+import sys; sys.path.insert(0, "..")
+from outil import *
+# Catégories : societe politique afrique finance travail business tech
+ecrire("2026-12-18", "drahi-empire-americain", "Spécial Noël", "📉", "Drahi rend les clés de son empire américain", "fait",
+ "Un LBO en cascade qui s'effondre : ce qu'il reste à l'actionnaire quand la dette dépasse ce que l'entreprise peut rembourser.", [
+ "En 2015, Patrick Drahi partait à l'assaut des États-Unis. Onze ans plus tard, [selon Les Échos](https://www.lesechos.fr/tech-medias/hightech/patrick-drahi-contraint-dabandonner-son-empire-americain-des-telecoms-2268447), le milliardaire français est contraint de laisser à ses créanciers l'essentiel de ce qu'il y a construit.",
+ "Sa méthode n'a jamais varié :\n1. emprunter massivement pour acheter ;\n2. réduire les coûts de la société rachetée ;\n3. rembourser la dette avec les profits que cette société dégage.",
+ "Le schéma tient tant que les profits suivent la dette. À force d'empiler les emprunts, ce n'est plus le cas : Optimum Communications (ex-Altice USA) vient de se placer sous protection de la loi sur les faillites. Le plan de restructuration efface près de 18 Md$ de dettes, soit 70 % du total, et ramène l'endettement à 7,4 Md$.",
+ "Le prix de cet allègement est la perte du contrôle. Les créanciers récupèrent 95,55 % du capital ; Drahi ne garde que 1,8 %, contre 40 % auparavant."],
+ cats=("finance",))
+ecrire("2025-12-02", "afrique-pillage-ipv4", "Les IA se lancent dans l'espace", "🌍", "L'internet africain, une rente pour un entrepreneur chinois", "fait",
+ "Un actif invisible, les adresses IPv4, devient une rente : comment la rareté d'une ressource numérique peut créer une dépendance.", [
+ "Lu Heng, un entrepreneur chinois, détient [6,2 millions d'adresses IPv4 africaines](https://www.wsj.com/business/telecom/africa-ip-addresses-china-3e543b9d), estimées à environ 500 M$. Il les loue à des clients du monde entier. Pendant ce temps, des opérateurs africains n'en ont presque plus.",
+ "## Une ressource qui s'épuise",
+ "Chaque appareil connecté a besoin d'une adresse IP. Les ingénieurs en ont prévu 4,3 milliards dans les années 1980, un chiffre qui semblait énorme. Smartphones, objets connectés et cloud ont tout absorbé. Les géants du cloud (Amazon, Google, Microsoft), les hébergeurs et les opérateurs en réclament toujours plus. Une adresse vaut environ 50 $ et se loue entre 5 et 10 % de sa valeur par an.",
+ "## Pourquoi l'Afrique",
+ "Le numérique s'y est développé plus tard, donc une partie des adresses attribuées n'était pas encore utilisée. Lu Heng a récupéré ces adresses dormantes et les loue à ceux qui en manquent : le modèle est aussi simple que lucratif.",
+ "## Le coût pour le continent",
+ "Les opérateurs africains, eux, n'ont presque plus d'adresses ; certains n'en ont rien reçu depuis 2020. Sans adresse, pas de nouveaux abonnés : le réseau grandit moins vite, coûte plus cher, et des régions restent déconnectées. Certains parlent de « pillage numérique ».",
+ "La sortie existe, c'est IPv6, qui offre un stock quasi illimité. Mais migrer oblige à reconfigurer serveurs, applications, routeurs et réseaux : c'est long et coûteux, ce qui explique que la moitié du monde dépende encore d'IPv4. Tant que l'Afrique n'a pas basculé, une partie de son accès à internet reste donc aux mains d'un acteur étranger."],
+ cats=("afrique","tech","finance"))
+ecrire("2026-12-02", "genz-sexiste", "Les prix de l'IA s'effondrent", "🙄", "La Gen Z française est la moins convaincue que les femmes savent diriger", "donnee",
+ "Contre le cliché de la génération la plus égalitaire : une fracture mesurée, un coût économique, et deux marchés qui s'en nourrissent.", [
+ "On répète que la Gen Z est plus féministe que ses aînés. Les chiffres de l'[Index de Reykjavík](https://www.reykjavikglobal.com/reykjavikindex), qui mesure la perception du leadership féminin et masculin, disent autre chose : en France, les 18-34 ans obtiennent 63/100, contre 77/100 pour les 55-65 ans. C'est l'écart le plus fort du G7 : les jeunes sont moins convaincus que les femmes sont aussi aptes à diriger que les hommes.",
+ "_Précision de Moka : l'indice mesure des perceptions déclarées dans des enquêtes, pas des comportements._",
+ "Ces préjugés ont un coût. Ils peuvent peser sur les recrutements et les promotions, et la sous-exploitation des talents féminins coûterait [150 Md€ à la France](https://www.strategie-plan.gouv.fr/publications/cout-economique-discriminations) selon France Stratégie.",
+ "## Deux marchés opposés",
+ "Cette polarisation alimente aussi deux business :\n1. **Rassurer les femmes** avec des réseaux exclusivement féminins : [AllBright](https://allbrighteverywoman.com/), [Les Premières](https://www.lespremieres.com/le-reseau), [Chief](https://chief.com/) (jusqu'à 17 000 $ par an pour du réseau et du coaching), ou une formation de l'ESSEC à [15 000 €](https://www.essec.edu/fr/programme/executive-certificate-women-board-ready/).\n2. **Exploiter la peur du déclassement des hommes**, comme [Wake Up Warrior](https://app.wakeupwarrior.com/welcome), qui s'adresse aux patrons craignant de perdre leur tranchant, avec des coachings jusqu'à 100 000 $ par an."],
+ cats=("societe","travail","business"))
+ecrire("2026-10-20", "informa-rachete-clarion", "Nouveau pays", "🤝", "Informa s'offre Clarion : la consolidation des salons professionnels", "fait",
+ "Un rachat à 3 Md$ (11,1 fois l'EBITDA) dans un secteur discret : l'exemple d'une consolidation entre le n°1 et le n°3 d'un marché.", [
+ "Dans un secteur dont on parle peu, une grosse opération : Informa, premier organisateur mondial de salons professionnels, prévoit de racheter le troisième, Clarion, à Blackstone, [pour 3 Md$](https://www.investegate.co.uk/announcement/rns/informa--inf/growth-focus-international-expansion/9807667). Le prix représente 11,1 fois l'EBITDA attendu en 2027.",
+ "## Un vrai business",
+ "Les dix principales marques d'Informa dégagent ensemble plus de 1,2 Md$ de revenus : CPHI dépasse 220 M$ dans la pharmacie, LIONS 145 M$ dans le marketing, Money20/20 125 M$ dans la finance. Avec Clarion, Informa ajoute plus de 100 marques, notamment dans l'électronique, la défense, l'énergie et les jeux d'argent.",
+ "NBS se dit très optimiste sur ces événements (c'est son avis, pas un fait) : avec l'IA, beaucoup de professionnels s'attendent à voir leur métier changer en profondeur, et cette inquiétude pourrait créer un besoin vital de se retrouver et de se rassurer en personne."],
+ cats=("finance","business"))
+ecrire("2026-12-14", "retour-du-piston", "Le retour du piston", "🤝", "Le retour du piston : l'IA fait exploser les candidatures", "analyse",
+ "Quand tout le monde postule avec l'IA, le CV compte moins et le réseau redevient la vraie porte d'entrée.", [
+ "On pensait que l'IA supprimait les postes juniors. [Une autre explication émerge](https://arjunramani.substack.com/p/welcome-to-the-red-queen-economy) : c'est le canal de recrutement qui change, les employeurs se tournant davantage vers les recommandations et les recruteurs.",
+ "## Trop de candidatures",
+ "Avec l'IA, les candidatures par offre ont presque triplé en quelques années. Aux États-Unis, 40 % des nouvelles descriptions d'expériences sur LinkedIn seraient générées par IA, et 75 % des recruteurs interrogés trouvent plus difficile de repérer les bonnes personnes. Résultat : la part des embauches issues d'une candidature en ligne est passée de [72 % à 59 % entre 2023 et 2026](https://www.fastcompany.com/91657189/the-entry-level-job-market-is-abysmal-this-is-making-it-even-worse).",
+ "## Les réseaux en profitent",
+ "NBS dit parier sur les réseaux professionnels (c'est son pari) : [Pavilion](https://www.joinpavilion.com/) revendique 10 000 membres, 200 événements par an et facture son adhésion Executive 2 700 $ par an ; [Refer.me](https://refer.me/) met en relation les candidats avec des salariés pouvant les recommander et annonce 14 200 recommandations.",
+ "Dernière idée : l'IA déplace la valeur d'un cran. En publicité, de « produire la campagne » vers « atteindre le bon acheteur » ; dans les médias, de « publier » vers « être cru ». À chacun de se demander où elle s'est déplacée dans son secteur."],
+ slug_nbs="recrutement-ia-cooptation-reseaux-professionnels", cats=("travail","business"))
+ecrire("2026-10-06", "milliards-vers-afrique", "Tibo Inshape entre en bourse", "🌍", "Pétrole, engrais, data centers : les capitaux affluent en Afrique", "analyse",
+ "L'Afrique importe encore l'essentiel de ce qu'elle produit à partir de ses propres ressources : de quoi comprendre où vont les investissements industriels.", [
+ "La guerre au Moyen-Orient pousse à chercher d'autres fournisseurs de pétrole, d'engrais et de minerais, car dépendre d'une seule région coûte cher quand les livraisons sont perturbées. L'Afrique en profite déjà.",
+ "Côté chinois, 33,5 Md$ d'engagements au premier semestre 2026 dans les nouvelles routes de la soie, [un record](https://greenfdc.org/chinas-investment-and-construction-engagement-in-the-belt-and-road-initiative-bri-2026-h1/). Côté français, TotalEnergies et ses partenaires prévoient [10 Md$ en Angola sur cinq ans](https://www.rigzone.com/news/wire/totalenergies_plans_10b_in_angola_oil_investments-12-sep-2026-184596-article/?rss=true).",
+ "## Une demande qui existe déjà",
+ "Le continent a les ressources mais importe beaucoup de produits transformés : 30 Md$ par an de produits pétroliers raffinés, et [80 % des engrais](https://www.afdb.org/en/news-and-events/african-governments-need-take-urgent-action-fertiliser-shortages-92779) utilisés en Afrique subsaharienne viennent de l'étranger. Construire des usines répondrait à un besoin déjà là.",
+ "Le numérique réclame aussi ses infrastructures : les besoins en data centers pourraient passer de 0,4 à 1,5-2,2 gigawatts d'ici 2030, soit [10 à 20 Md$ pour les seuls bâtiments](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/building-data-centers-for-africas-unique-market-dynamics). Encore faut-il une alimentation électrique fiable."],
+ cats=("afrique","finance"))
+ecrire("2026-12-10", "lisnard-polymarket", "Spécial présidentielle", "🗳️", "Lisnard devant Le Pen sur Polymarket : que vaut vraiment ce signal ?", "analyse",
+ "Un mode d'emploi pour lire un marché de prédiction : le volume affiché ne dit presque rien des paris réellement ouverts.", [
+ "David Lisnard passe devant Marine Le Pen sur Polymarket : 37,8 % de chances de victoire à la présidentielle, contre 37,6 % pour Le Pen et 12,5 % pour Mélenchon. Avant d'y voir un signal, NBS invite à regarder trois points.",
+ "1. **Le volume est trompeur.** Polymarket affiche 198 M$ échangés, mais les positions encore ouvertes ne représentent que 5,7 M$, réparties sur 9 594 comptes. En comparaison, la présidentielle américaine de 2024 avait cumulé 3,6 Md$ d'échanges, avec 200 M$ de paris encore ouverts juste avant le vote.\n2. **L'argent est concentré.** Les dix premiers comptes détiennent 35,7 % de ces positions, les vingt premiers 44,1 %. [Un seul](https://fr.linkedin.com/posts/gregoryraymondpress_enqu%C3%AAte-lisnard-vire-en-t%C3%AAte-sur-polymarket-activity-7536056171082846210-ofoV) engage près de 746 000 $, soit 13,2 % du total.\n3. **Ces parieurs ne sont pas les électeurs.** Neuf des vingt principaux comptes consacrent au moins 30 % de leur activité à la politique américaine ou aux élections étrangères. Deux ont échangé 87,7 M$ et 64,5 M$ sur la plateforme, et la présidentielle française pèse moins de 1 % de leur activité.",
+ "Un marché aussi mince peut donc basculer avec quelques gros paris."],
+ cats=("politique","finance"))
+ecrire("2026-12-16", "fausses-start-up-agents", "Les fausses start-up cartonnent", "🧪", "Des entreprises fictives pour former les agents IA", "fait",
+ "Un marché inattendu : fabriquer des entreprises qui n'existent pas pour entraîner les agents IA, déjà financé à hauteur de dizaines de millions.", [
+ "[Cirrus Sleep](https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/), start-up d'oreillers dont les 15 salariés frôlent le burn-out, n'existe pas. Elle possède pourtant [plus de 1 100 fichiers](https://www.turing.com/blog/ceo-bench-frontier-agents-real-company-work), de la comptabilité aux conversations Slack.",
+ "## Un terrain d'entraînement",
+ "On y lâche un agent IA avec le travail d'un directeur financier : analyser les comptes, repérer une anomalie. Des experts de la finance notent ensuite son travail. Un marché s'est monté pour fabriquer ces fausses entreprises et les vendre aux géants de l'IA : Bespoke Labs a levé [40 M$](https://bespokelabs.ai/blog/bespoke-labs-raises-40m-to-build-environments-that-enable-reliable-agents), Mercor a construit [33 faux bureaux](https://huggingface.co/datasets/mercor/apex-agents) de banquiers, consultants et avocats, et AGI Inc a cloné Amazon en [« Omnizon »](https://github.com/agi-inc/agisdk). Anthropic aurait même envisagé de dépenser [plus de 1 Md$](https://epoch.ai/gradient-updates/state-of-rl-envs) en un an pour ce type de start-up.",
+ "## Des salariés trop parfaits",
+ "Ces agents apprennent dans un monde où personne n'est jamais malade : dans les documents de Cirrus Sleep, un seul salarié s'est absenté en un an, trois jours. En France, [un salarié sur trois](https://www.echangesassurances.org/actualites/barometre-absenteisme-malakoff-humanis-2026) a eu au moins un arrêt en 2025."],
+ slug_nbs="fausses-start-up-agents-ia-environnements-rl", cats=("tech","business","finance"))

@@ -4,6 +4,7 @@ python3 tools/hot/valider.py fichier    # un fichier (avant ajout)"""
 import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parents[2]
 TYPES = {"fait", "donnee", "pari", "analyse", "hypothese", "etude"}
+CATS = {"societe", "politique", "afrique", "finance", "travail", "business", "tech"}
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 def liens_ok(txt, ou, err):
@@ -20,8 +21,10 @@ def valider(s, err):
     if s.get("type") not in TYPES: err.append(f"{i} : type {s.get('type')!r} inconnu")
     if not str(s.get("url", "")).startswith("https://www.the-nbs.fr/"): err.append(f"{i} : url NBS invalide")
     ps = s.get("paras") or []
-    if len(ps) < 2 or not all(isinstance(p, str) and len(p) > 40 for p in ps): err.append(f"{i} : explication trop courte (≥ 2 paragraphes)")
-    if sum(len(p) for p in ps) < 500: err.append(f"{i} : explication insuffisante (< 500 caractères)")
+    cs = s.get("cats")
+    if not cs or not set(cs) <= CATS: err.append(f"{i} : catégories invalides {cs!r}")
+    if not ps or not all(isinstance(p, str) and len(p) > 10 for p in ps): err.append(f"{i} : paragraphes manquants")
+    if sum(len(p) for p in ps if not p.startswith("## ")) < 450: err.append(f"{i} : explication insuffisante (< 450 caractères)")
     for p in ps: liens_ok(p, i, err)
     liens_ok(s.get("pourquoi", ""), i, err)
 
