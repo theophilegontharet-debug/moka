@@ -1,0 +1,14 @@
+{
+ "id": "2026-10-29-prix-de-lia-s-effondre",
+ "date": "2026-10-29",
+ "objet": "Le prix de l'IA s'effondre",
+ "emoji": "🤯",
+ "titre": "Les prix de l'IA s'effondrent",
+ "type": "analyse",
+ "pourquoi": "Si vous construisez sur l'IA, une question à garder en tête : le prix baisse, mais qui capte vraiment la valeur ?",
+ "paras": [
+  "Le prix payé par les entreprises pour utiliser l'IA atteint 0,59 $ par million de tokens au 23 octobre, soit environ [-35 % depuis fin juin](https://www.axios.com/2026/10/28/ai-open-ai-token-prices). Pour les entreprises, cela signifie plus d'IA pour le même budget. Pour les fournisseurs de modèles, il faut vendre 54 % de volume supplémentaire pour conserver le même chiffre d'affaires.",
+  "Problème : leurs revenus doivent financer des coûts de machines qui [ne baissent pas](https://ramp.com/data/ai-index-oct-2026). NBS se demande donc qui gagne vraiment : pas les modèles, sûrement l'infrastructure (puces Nvidia, raccordements électriques, équipements réseau), et peut-être les entreprises utilisatrices, à condition de conserver l'économie réalisée, ce qui est rarement le cas aujourd'hui."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-11-revenus-ia-brut-ou-commission",
+ "date": "2026-12-11",
+ "objet": "Macron lance un business",
+ "emoji": "🇫🇷",
+ "titre": "Le scam des revenus des boîtes IA",
+ "type": "analyse",
+ "pourquoi": "Une clé de lecture pour juger une entreprise qui revend de l'IA : chiffre d'affaires brut ou commission, la valorisation change du tout au tout.",
+ "paras": [
+  "On connaît les entreprises qui multiplient un jour de revenus par 365 pour afficher un ARR. Autre souci : si une entreprise encaisse 100 € et en reverse 90 au fournisseur d'IA, son chiffre d'affaires est-il de 100 € ou de 10 € ? Cela dépend du modèle : si elle vend son propre produit et en assume la responsabilité (un logiciel de SAV avec IA), les 100 € comptent, les 90 € étant un coût comme l'hébergement ; si elle n'est qu'intermédiaire, seule la commission de 10 € compte, selon le [principe comptable IFRS 15](https://www.ifrs.org/content/dam/ifrs/meetings/2024/february/iasb/ap6b-ifrs-15) (un agent immobilier ne compte pas le prix de la maison, Airbnb pas le volume de sa plateforme).",
+  "Avec les revendeurs d'IA, la frontière est moins nette : deux boîtes aux revenus similaires sur le papier peuvent avoir des situations radicalement différentes, et si les investisseurs les valorisent chacune dix fois son chiffre d'affaires, l'écart devient énorme. Leçon : regarder ce qu'on mesure vraiment."
+ ],
+ "url": "https://www.the-nbs.fr/p/revenus-ia-principal-agent-chiffre-affaires"
+}

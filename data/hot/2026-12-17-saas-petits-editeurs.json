@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-17-saas-petits-editeurs",
+ "date": "2026-12-17",
+ "objet": "Harry Potter explose",
+ "emoji": "💰",
+ "titre": "Bon, là c'est la cata pour les SaaS",
+ "type": "donnee",
+ "pourquoi": "À lire avant de lancer un logiciel : la croissance des petits SaaS s'effondre, seuls les plus gros accélèrent.",
+ "paras": [
+  "La « SaaSpocalypse » se voit dans les chiffres de [croissance annuelle médiane](https://x.com/levelsio/status/2132911055483621612) des logiciels depuis 2023 : sous 300 000 $ de revenus récurrents, de 21,6 % à 2 % ; entre 300 000 et 1 M$, de 29,6 % à 9,7 % ; entre 1 et 3 M$, de 21,6 % à 12,3 % ; entre 3 et 8 M$, de 26,1 % à 14,7 % ; entre 8 et 15 M$, de 23,8 % à 21,7 %. Seuls les SaaS au-dessus de 15 M$ accélèrent, de 25,9 % à 28,9 %.",
+  "À nuancer : une économie qui ralentit peut aussi expliquer la chute, d'autant que les dépenses mensuelles médianes en logiciels ont augmenté de 33 % aux États-Unis, 34 % en Europe et 23 % au Royaume-Uni sur un an. NBS suggère que l'IA fait surtout exploser le nombre de concurrents qui se partagent le gâteau."
+ ],
+ "url": "https://www.the-nbs.fr/p/saas-croissance-petits-editeurs-chartmogul-2026"
+}

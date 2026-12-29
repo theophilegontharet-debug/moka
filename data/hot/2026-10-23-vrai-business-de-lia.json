@@ -1,0 +1,15 @@
+{
+ "id": "2026-10-23-vrai-business-de-lia",
+ "date": "2026-10-23",
+ "objet": "Netflix s'effondre",
+ "emoji": "💰",
+ "titre": "Le vrai business de l'IA : pub, commissions et frais",
+ "type": "analyse",
+ "pourquoi": "Une grille de lecture pour savoir qui gagnera de l'argent avec l'IA grand public : non pas les abonnements, mais la publicité et la commission sur les achats.",
+ "paras": [
+  "NBS avait annoncé que le vrai business de l'IA ne serait pas dans les abonnements mais dans 1) la publicité, 2) les commissions sur achats, 3) des frais par transaction. La publicité est déjà en place dans ChatGPT dans plus de 40 pays, et les commissions arrivent avec Muse, l'assistant de Meta lancé le 8 septembre : [10,9 millions de téléchargements](https://www.emarketer.com/content/meta-muse-draws-millions-of-users-become-daily-ai-destination), un assistant qui organise le quotidien, prépare des voyages et effectue des achats.",
+  "Ce qui compte : [25 % des utilisateurs](https://gloom.sh/stocks/meta/transcripts/q3-2026) de Muse ont déjà eu des usages liés au commerce, pour un montant moyen d'au moins 200 $. Meta envisage de prélever 3 à 5 % sur les achats facilités par Muse.",
+  "Pari de NBS : Anthropic va mourir, OpenAI va survivre grâce au grand public (un milliard d'utilisateurs mensuels), Google sera aux abonnés absents, et le gros business ira chez Meta, X et tous ceux qui contrôlent déjà la relation avec le grand public."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-11-19-podcasts-ia-echec",
+ "date": "2026-11-19",
+ "objet": "Le Netflix LGBTQ cartonne",
+ "emoji": "🏳️‍🌈",
+ "titre": "Échec total pour les podcasts IA",
+ "type": "fait",
+ "pourquoi": "Un contre-exemple instructif : produire du contenu IA en masse ne crée pas d'audience, et le pivot vers les entreprises montre où se trouve le vrai besoin.",
+ "paras": [
+  "Inception AI avait généré plus de 350 000 épisodes sur 15 000 émissions, avec plus de 50 animateurs artificiels, pour 1 $ ou moins par épisode. La société [abandonne ce modèle](https://www.hollywoodreporter.com/business/digital/the-5000-episodes-a-week-ai-podcast-company-pivot-1236754759/) après des réactions négatives et des inquiétudes sur l'exactitude de certains épisodes (certains animateurs IA se présentaient comme médecins ou professionnels de la santé mentale).",
+  "Elle pivote vers les entreprises sous le nom de Liquid Studios : textes transformés en audio, traductions, podcasts convertis en vidéos, pour 10 $ la minute finalisée. Elle annonce environ 24 clients, passe de 8 à 11 salariés mais perd deux cofondateurs.",
+  "NBS juge l'échec prévisible : l'IA n'est pas un outil magique, et si le contenu ne donne pas envie de rester, en produire cent mille de plus ne règle pas le problème."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

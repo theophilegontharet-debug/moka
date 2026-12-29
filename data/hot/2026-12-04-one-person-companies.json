@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-04-one-person-companies",
+ "date": "2026-12-04",
+ "objet": "Bitcoin s'effondre",
+ "emoji": "😱",
+ "titre": "Tout le monde est au chômage… donc tout le monde entreprend",
+ "type": "analyse",
+ "pourquoi": "Les « One Person Companies » (une personne et des agents IA) et les business qu'elles font naître, avec le revers de la médaille : le chômage des jeunes.",
+ "paras": [
+  "L'entrepreneuriat séduit : [+6 % de micro-entreprises](https://www.insee.fr/fr/statistiques/8721354) créées en 2025 en France (un record), et [41 % des micro-entrepreneurs](https://www.lesechos.fr/economie-france/social/lentrepreneuriat-chez-les-jeunes-une-dynamique-croissante-2249571) ont moins de 30 ans. Next level : les « One Person Companies », des entreprises composées d'une personne et de nombreux agents IA, dont la recherche a progressé de 80 % sur Google en un an.",
+  "Le revers : le taux de chômage des 15-24 ans [atteint 21 %](https://www.insee.fr/fr/statistiques/9032359), les embauches en CDI des 21-29 ans reculent d'environ 30 % depuis 2022 dans les secteurs les plus exposés à l'IA générative, les offres de stage et d'alternance baissent de [13 %](https://www.stage.fr/barometre/), et [plus de 18 % des 18-29 ans](https://atlantico.fr/article/decryptage/pauvrete-des-jeunes-derriere-le-doublement-des-chiffres-un-trompe-l-oeil-statistique-Pascal-de-Lima) vivent sous le seuil de pauvreté.",
+  "Trois business que NBS voit naître autour : 1) des coworkings 100 % « OPC », comme [ce qui existe déjà en Chine](https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html) (couchette à 150 €/mois, box de travail, outils IA subventionnés jusqu'à 100 %) ; 2) des humains à louer ponctuellement, comme [RentAHuman](https://rentahuman.ai/), où des agents IA embauchent des humains pour des missions physiques (18 % de commission) ; 3) des banques pour OPC qui automatiseraient la comptabilité, la déclaration à l'Urssaf et le lissage des revenus."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

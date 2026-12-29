@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-16-fausses-start-up-agents",
+ "date": "2026-12-16",
+ "objet": "La GenZ disparaît",
+ "emoji": "🤔",
+ "titre": "Les fausses start-up cartonnent",
+ "type": "fait",
+ "pourquoi": "Un marché inattendu : fabriquer des entreprises entièrement fictives pour entraîner les agents IA, déjà financé à hauteur de dizaines de millions.",
+ "paras": [
+  "[Cirrus Sleep](https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/), start-up d'oreillers dont les 15 salariés frôlent le burn-out, n'existe pas, mais elle a [plus de 1 100 fichiers](https://www.turing.com/blog/ceo-bench-frontier-agents-real-company-work), de la compta aux conversations Slack. C'est un terrain d'entraînement pour agents IA : on en lâche un dedans avec le travail d'un directeur financier (analyser les comptes, repérer une anomalie) et des experts le notent.",
+  "Tout un marché s'est monté pour fabriquer ces fausses entreprises et les vendre aux géants de l'IA : Bespoke Labs a levé [40 M$](https://bespokelabs.ai/blog/bespoke-labs-raises-40m-to-build-environments-that-enable-reliable-agents), Mercor a construit [33 faux bureaux](https://huggingface.co/datasets/mercor/apex-agents) de banquiers, consultants et avocats, et AGI Inc a cloné Amazon en [« Omnizon »](https://github.com/agi-inc/agisdk). Anthropic aurait envisagé de dépenser [plus de 1 Md$](https://epoch.ai/gradient-updates/state-of-rl-envs) en un an pour de telles start-up d'entraînement.",
+  "NBS s'attend à des agents formés à un monde où personne ne tombe malade : chez Cirrus Sleep, un seul salarié s'est absenté en un an (3 jours), alors qu'en France [1 salarié sur 3](https://www.echangesassurances.org/actualites/barometre-absenteisme-malakoff-humanis-2026) a eu au moins un arrêt en 2025."
+ ],
+ "url": "https://www.the-nbs.fr/p/fausses-start-up-agents-ia-environnements-rl"
+}

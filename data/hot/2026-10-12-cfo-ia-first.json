@@ -1,0 +1,15 @@
+{
+ "id": "2026-10-12-cfo-ia-first",
+ "date": "2026-10-12",
+ "objet": "L'emploi s'effondre",
+ "emoji": "😱",
+ "titre": "Le métier de CFO change totalement",
+ "type": "analyse",
+ "pourquoi": "Un exemple précis de métier transformé par l'IA, avec ce qu'il faut savoir faire pour rester utile.",
+ "paras": [
+  "L'IA automatise une grande partie des tâches comptables du directeur financier : les nouveaux outils peuvent [générer 95 % d'un rapport financier](https://a16z.com/you-need-a-new-cfo/) en 30 minutes, et les équipes finance se réduisent (2 % des effectifs d'une entreprise contre 5 % habituellement).",
+  "Les compétences se déplacent : 1) analyser la donnée plutôt que la collecter (le CFO est attendu sur les 5 % restants : interprétation stratégique et recommandations) ; 2) prendre la casquette d'ingénieur, avec des profils hybrides finance-tech capables de coder leurs propres outils de suivi avec Codex ou Claude Code ; 3) les entreprises dirigées par des CFO « AI-first » enregistrent une croissance du chiffre d'affaires [23 % plus forte](https://fr.newsroom.ibm.com/Etude-IBM-A-mesure-que-lIA-se-deploie-a-lechelle-de-lentreprise,-les-directeurs-financiers-jouent-un-role-accru-dans-la-transformation).",
+  "Un bilan par jour plutôt que par mois : la CFO d'OpenAI parle [d'un suivi quasi en temps réel](https://openai.com/fr-FR/index/building-an-ai-native-finance-function/) qui réduit les mauvaises décisions, un produit qui ne marche pas étant repéré à J+1 au lieu de 30 jours."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

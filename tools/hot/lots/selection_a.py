@@ -1,0 +1,20 @@
+import sys, json; sys.path.insert(0, "..")
+from outil import *
+def reuse(date, n, slug, pourquoi, slug_nbs=None):
+    e = json.loads((root / f"data/hot/nbs-{date}.json").read_text())
+    s = next(x for x in e["sujets"] if str(x["n"]) == str(n))
+    ecrire(date, slug, e["objet"], e["emoji"], s["titre"], s["type"], pourquoi, s["paras"], slug_nbs)
+
+reuse("2026-12-29", 2, "agent-ia-commission", "Si votre assistant d'achat touche une commission, il ne travaille pas forcément pour vous : NBS imagine l'inverse, un agent payé sur ce qu'il vous fait économiser.")
+reuse("2026-12-29", 1, "papa-a-louer", "Un changement de comportement (moins de mariages, plus de solitude) qui fait naître une économie de la compagnie de plusieurs milliards.")
+reuse("2026-12-29", 5, "500000-entreprises-a-reprendre", "Utile avant de racheter une entreprise : le chiffre qu'on répète est trompeur, très peu de dossiers sont réellement transmissibles.")
+reuse("2026-12-28", 1, "peur-de-lia", "Trois business concrets naissent de la peur de l'IA (temps sans écran, anti-IA, peur d'être dépassé), avec des chiffres.", "la-peur-de-l-ia-va-exploser")
+reuse("2026-12-28", 6, "vibe-coding-spectacle", "Le produit n'est plus ce qu'on construit mais le fait de le construire en direct : une idée de format à retenir pour créer une audience.", "le-vibe-coding-va-devenir-un-divertissement")
+reuse("2026-12-17", 2, "freecash-intermediaire", "Un modèle d'intermédiaire simple et rentable (1 Md$ par an, sans lever d'argent) qui montre comment monter une marketplace.", "freecash-almedia-milliard-revenus-modele-economique")
+reuse("2026-12-17", 4, "ia-perte-de-competences", "Ce que l'usage intensif de l'IA fait à nos compétences, et comment entreprises et particuliers commencent à s'en protéger.", "ia-apprentissage-perte-competences-etudes")
+reuse("2026-12-17", 6, "saas-petits-editeurs", "À lire avant de lancer un logiciel : la croissance des petits SaaS s'effondre, seuls les plus gros accélèrent.", "saas-croissance-petits-editeurs-chartmogul-2026")
+reuse("2026-12-16", 2, "fausses-start-up-agents", "Un marché inattendu : fabriquer des entreprises entièrement fictives pour entraîner les agents IA, déjà financé à hauteur de dizaines de millions.", "fausses-start-up-agents-ia-environnements-rl")
+reuse("2026-12-16", 4, "gen-z-mode-prive", "Un changement de comportement qui brouille le marketing : peu de gens publient encore en public, la vie sociale passe en privé.", "gen-z-reseaux-sociaux-messages-prives-communautes")
+reuse("2026-12-15", 6, "steam-jeux-solo", "Des jeux conçus par une ou deux personnes rapportent des dizaines de millions : un marché ouvert à qui veut créer en solo.", "steam-jeux-independants-how-to-fish-revenus")
+reuse("2026-12-14", 1, "retour-du-piston", "L'IA fait exploser les candidatures et affaiblit le CV : le réseau et la recommandation redeviennent la vraie porte d'entrée.", "recrutement-ia-cooptation-reseaux-professionnels")
+reuse("2026-12-11", 6, "revenus-ia-brut-ou-commission", "Une clé de lecture pour juger une entreprise qui revend de l'IA : chiffre d'affaires brut ou commission, la valorisation change du tout au tout.", "revenus-ia-principal-agent-chiffre-affaires")

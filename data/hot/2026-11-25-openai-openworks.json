@@ -1,0 +1,14 @@
+{
+ "id": "2026-11-25-openai-openworks",
+ "date": "2026-11-25",
+ "objet": "La testostérone explose",
+ "emoji": "😱",
+ "titre": "OpenAI paie des gens pour installer l'IA chez les commerçants",
+ "type": "analyse",
+ "pourquoi": "Un métier de terrain qui apparaît (installer l'IA dans les commerces locaux, jusqu'à 8 000 $/mois) et une stratégie de distribution à copier.",
+ "paras": [
+  "Via [OpenWorks](https://openai.com/openworks/), OpenAI va payer des intervenants sélectionnés, jusqu'à 8 000 $ par mois, pour installer l'IA dans les commerces de leur quartier. Pour le commerçant, c'est [totalement gratuit](https://help.openai.com/en/articles/20001724-how-to-apply-to-openworks-and-follow-up-on-your-application) (c'est le fournisseur du logiciel qui règle la facture) et il reçoit en bonus trois mois de ChatGPT Business.",
+  "Trois réflexions de NBS : 1) cela rappelle la stratégie de Salesforce, qui s'appuie sur des [partenaires](https://www.salesforce.com/partners/) pour adapter ses outils aux entreprises ; 2) cela peut tuer les freelances non adoubés par OpenAI, car pourquoi un commerçant paierait-il un indépendant quand un partenaire sélectionné intervient gratuitement ? 3) c'est une façon de s'imposer chez tous les professionnels en crowdsourçant l'implémentation. La guerre des IA est une guerre de pénétration (seuls 2 % des ménages américains paient pour une IA) et de fidélité : un commerçant branché à ChatGPT ne changera guère d'IA au gré des modèles."
+ ],
+ "url": "https://www.the-nbs.fr/p/nouvelle-strategie-pour-openai"
+}

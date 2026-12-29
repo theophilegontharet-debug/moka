@@ -1,4 +1,4 @@
-"""Test navigateur : espace Hot. Lancer : python3 tools/test-hot.py"""
+"""Test navigateur : espace Hot (sélection de sujets). Lancer : python3 tools/test-hot.py"""
 import subprocess, time, os
 from playwright.sync_api import sync_playwright
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),".."))
@@ -14,15 +14,19 @@ try:
             pg.goto("http://127.0.0.1:8792/#"); pg.wait_for_selector(".hotpill",timeout=20000)
             v(nom+" : entrée Hot visible",pg.locator(".hotpill").is_visible())
             pg.click(".hotpill"); pg.wait_for_selector(".hot-ed",timeout=10000)
-            dates=pg.evaluate("()=>[...document.querySelectorAll('.hot-ed')].map(e=>e.id)")
-            v(nom+" : plus récent en haut",dates==sorted(dates,reverse=True) and len(dates)>=2)
-            v(nom+" : première édition ouverte",pg.locator(".hot-ed").first.get_attribute("open") is not None)
-            pg.wait_for_selector(".hot-ed .hot-s",timeout=5000)
-            v(nom+" : sujets + brèves + pépites",pg.locator(".hot-ed").first.locator(".hot-s").count()>=4 and "actus en bref" in pg.locator(".hot-ed").first.inner_text().lower() and "pépites" in pg.locator(".hot-ed").first.inner_text().lower())
-            v(nom+" : liens externes sécurisés",pg.locator(".hot-ed a[target=_blank]:not([rel*=noopener])").count()==0 and pg.locator(".hot-ed .hot-s a").count()>3)
-            v(nom+" : puce Suite",pg.locator(".hot-tag.suite").count()>=1)
-            pg.locator(".hot-ed").nth(1).locator("summary").click(); pg.wait_for_selector(".hot-ed:nth-child(2) .hot-s",timeout=5000)
-            v(nom+" : 2e édition s'ouvre",True)
+            ids=pg.evaluate("()=>[...document.querySelectorAll('.hot-ed')].map(e=>e.dataset.id)")
+            v(nom+" : sujets du plus récent au plus ancien",ids==sorted(ids,reverse=True) and len(ids)>=40)
+            v(nom+" : titres de mois",pg.locator(".hot-mois").count()==3 and "cembre" in pg.locator(".hot-mois").first.inner_text().lower())
+            v(nom+" : « pourquoi » visible sans ouvrir",len(pg.locator(".hot-ed .hot-why").first.inner_text())>40)
+            pg.locator(".hot-ed summary").nth(2).click(); pg.wait_for_selector(".hot-ed[open] .hot-body",timeout=5000)
+            corps=pg.locator(".hot-ed[open] .hot-body").first
+            v(nom+" : explication substantielle",len(corps.inner_text())>600)
+            v(nom+" : lien NBS d'origine",pg.locator(".hot-ed[open] a.hot-src[href^='https://www.the-nbs.fr/']").count()==1)
+            v(nom+" : liens externes sécurisés",pg.locator(".hot-ed[open] a[target=_blank]:not([rel*=noopener])").count()==0)
+            pg.select_option("#hotMois","2026-11"); time.sleep(.4)
+            v(nom+" : saut par mois",pg.evaluate("()=>document.getElementById('hotm-2026-11').getBoundingClientRect().top")<300)
+            pg.goto("http://127.0.0.1:8792/#hot-2026-10-30-futur-du-travail-anthropic"); time.sleep(1.2)
+            v(nom+" : lien direct vers un sujet",pg.locator(".hot-ed[open]").first.get_attribute("data-id")=="2026-10-30-futur-du-travail-anthropic")
             pg.screenshot(path="/tmp/hot-%s.png"%nom)
             v(nom+" : aucune erreur JS",not errs)
             c.close()

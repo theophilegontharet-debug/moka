@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-ia-perte-de-competences",
+ "date": "2026-12-17",
+ "objet": "Harry Potter explose",
+ "emoji": "💰",
+ "titre": "L'IA nous rend (vraiment) débiles",
+ "type": "donnee",
+ "pourquoi": "Ce que l'usage intensif de l'IA fait à nos compétences, et comment entreprises et particuliers commencent à s'en protéger.",
+ "paras": [
+  "13 % des utilisateurs de Claude [estiment que l'IA a affaibli leurs compétences ou les a rendus dépendants](https://www.anthropic.com/research/wellbeing-ai-use), et 25 % des 18-24 ans signalent une perte de compétence. Dans [une autre expérience](https://pubmed.ncbi.nlm.nih.gov/40560616/), des lycéens qui utilisent l'IA réussissent 17 % moins bien que les autres quand on leur retire l'outil.",
+  "Côté entreprise : les développeurs aidés par l'IA font [17 % moins bien](https://www.anthropic.com/research/AI-assistance-coding-skills) à un test de compréhension de leur propre code ; seuls [14 % des salariés](https://www.pwc.com/gx/en/news-room/press-releases/2026/companies-risk-losing-ai-savvy-employees.html) maîtrisent l'IA tout en gardant des compétences rares. Les entreprises vont donc investir dans l'entraînement : une banque indienne propose déjà [des sessions sans IA](https://www.bcg.com/publications/2026/when-everyone-uses-ai-companies-risk-critical-skills), une société américaine des hackathons de trois jours sans chatbot.",
+  "Pari de NBS côté perso : le [« brainmaxxing »](https://bigthink.com/starts-with-a-bang/brainmaxxing-road-less-traveled-age-ai/) (+5 000 % de recherches sur Google Trends en un an) va exploser, avec des applis comme [Deepstash](https://deepstash.com/) (microlearning) ou [Anki](https://apps.ankiweb.net/)."
+ ],
+ "url": "https://www.the-nbs.fr/p/ia-apprentissage-perte-competences-etudes"
+}

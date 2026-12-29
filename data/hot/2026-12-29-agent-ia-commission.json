@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-agent-ia-commission",
+ "date": "2026-12-29",
+ "objet": "Crise du mariage",
+ "emoji": "💔",
+ "titre": "Est-ce que votre agent IA travaille vraiment pour vous ?",
+ "type": "hypothese",
+ "pourquoi": "Si votre assistant d'achat touche une commission, il ne travaille pas forcément pour vous : NBS imagine l'inverse, un agent payé sur ce qu'il vous fait économiser.",
+ "paras": [
+  "Suite de la veille, où NBS annonçait une baisse des prix portée par les agents d'achat. Autre hypothèse : si l'agent sait que vous avez de l'argent et gagne une commission sur chaque transaction (c'est le plan de Muse, l'assistant de Meta, [selon The Atlantic](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/)), il peut vous orienter vers plus cher.",
+  "Deux données : les clients qui utilisent l'assistant IA d'une enseigne [achètent 23 % d'articles en plus](https://www.salesforce.com/news/stories/ai-first-holiday/) par commande, pour un panier supérieur de 8 %. Et sur [325 000 tests](https://www.heinz.cmu.edu/media/2026/October/some-ai-agents-use-personal-information-to-upsell-wealthier-individuals), 8 IA sur 13 ont toujours proposé des options plus chères aux profils fictifs les plus aisés, à demande identique.",
+  "NBS imagine en réponse des agents concurrents payés « à la commission sur ce qu'ils vous font économiser ». Aux États-Unis, [Billshark](https://www.billshark.com/support) renégocie déjà vos factures et garde 40 % des économies."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-03-licornes-phoenix",
+ "date": "2026-12-03",
+ "objet": "Instagram tue l'IA",
+ "emoji": "🤯",
+ "titre": "Les licornes ne font plus rêver",
+ "type": "analyse",
+ "pourquoi": "Un nouvel objectif pour une start-up IA : la marge brute plutôt que la valorisation, parce que chaque requête coûte de la puissance de calcul.",
+ "paras": [
+  "Les investisseurs cherchent désormais des « phoenix » plutôt que des licornes : des start-up qui font au moins [100 M$ de marge brute par an](https://www.businessinsider.com/ai-startups-phoenix-gross-profit-benchmark-2026-12), idéalement tenus pendant un an. Raison : une entreprise d'IA peut générer d'énormes revenus, mais chaque requête lui coûte de la puissance de calcul (l'inférence), d'où une marge de l'ordre de 25 % contre 75 % pour un logiciel classique.",
+  "Le milliard ne veut plus rien dire : il y a près de 1 700 licornes dans le monde, dont 40 % dans l'IA, et elles peuvent mourir aussi vite qu'elles décollent. Character.AI valait 1 Md$ en 2023 et [a déposé le bilan en octobre](https://www.boursorama.com/bourse/actualites/character-ai-se-declare-en-faillite-et-va-ceder-certains-actifs-a-disney-pour-20-millions-de-dollars-2d8b45eae9ab994bd23a6ded03decc28), cédant certains actifs à Disney pour 20 M$.",
+  "NBS en conclut que Bending Spoons a peut-être tout compris : si l'on entre dans une période où « cash is king », racheter des logiciels dont les clients financent déjà une partie du business devient séduisant, car chaque économie augmente le profit sans nouvel utilisateur."
+ ],
+ "url": "https://www.the-nbs.fr/p/startups-ia-phoenix-marge-brute"
+}

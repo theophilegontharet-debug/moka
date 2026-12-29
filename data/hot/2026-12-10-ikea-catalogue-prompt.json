@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-10-ikea-catalogue-prompt",
+ "date": "2026-12-10",
+ "objet": "Lisnard décolle",
+ "emoji": "🚀",
+ "titre": "Ikea embrasse l'IA",
+ "type": "fait",
+ "pourquoi": "Un usage concret et grand public de l'IA par une marque : le catalogue devient un prompt qui aménage votre propre salon.",
+ "paras": [
+  "Ikea a transformé son catalogue [en un prompt](https://www.zawya.com/en/press-release/companies-news/ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unlocking-endless-inspiration-for-every-home-2660535). Au lieu de montrer des pièces déjà aménagées, la feuille se pose au sol de votre salon : ses dimensions connues aident l'IA à estimer celles de la pièce. Vous photographiez, envoyez la photo à une IA génératrice d'images avec les instructions préparées par Ikea, et vous recevez des propositions d'aménagement adaptées à votre espace, vos goûts et votre budget, avec la liste des produits, leurs prix et les liens d'achat.",
+  "NBS y voit une réponse au besoin de personnalisation : [73 % des consommateurs](https://www.hardis-group.com/blog/retail-data-tendances/) veulent être traités comme des êtres uniques, [83 %](https://www.fevad.com/les-chiffres-bienvenue-dans-lere-de-lultra-personnalisation-de-lexperience-client/) acceptent de partager leurs données pour cela, et la personnalisation à grande échelle peut augmenter le chiffre d'affaires [jusqu'à 15 %](https://kpmg.com/fr/fr/insights/consommation/hyperpersonnalisation-e-commerce-experience-client.html).",
+  "Pari de NBS : le prompt va devenir le nouveau contenu de marque. On peut imaginer des offices de tourisme qui génèrent des itinéraires sur mesure, ou des marques alimentaires qui proposent des recettes d'après le contenu de votre frigo et vos objectifs."
+ ],
+ "url": "https://www.the-nbs.fr/p/ikea-catalogue-prompt-ia-personnalisation"
+}

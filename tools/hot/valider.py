@@ -1,5 +1,5 @@
-"""Valide les éditions Hot (data/hot/*.json). Sortie 1 si une règle est violée.
-python3 tools/hot/valider.py            # toutes les éditions
+"""Valide les sujets Hot (data/hot/*.json). Sortie 1 si une règle est violée.
+python3 tools/hot/valider.py            # tous
 python3 tools/hot/valider.py fichier    # un fichier (avant ajout)"""
 import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parents[2]
@@ -10,48 +10,32 @@ def liens_ok(txt, ou, err):
     for _, u in LINK.findall(txt):
         if not u.startswith("https://"): err.append(f"{ou} : lien non https « {u[:60]} »")
     if re.search(r"\]\((?!https://)", txt): err.append(f"{ou} : lien mal formé")
+    if re.search(r"\[[^\]]+\](?!\()", txt): err.append(f"{ou} : crochets sans lien")
 
-def valider(e, err):
-    i = e.get("id", "?")
-    if not re.fullmatch(r"nbs-\d{4}-\d\d-\d\d", i) or i != "nbs-" + e.get("date", ""): err.append(f"{i} : id/date incohérents")
-    for k in ("objet", "sujets"):
-        if not e.get(k): err.append(f"{i} : {k} manquant")
-    ns = set()
-    for s in e.get("sujets", []):
-        ns.add(str(s.get("n")))
-        if s.get("type") not in TYPES: err.append(f"{i} #{s.get('n')} : type {s.get('type')!r} inconnu")
-        if not s.get("titre"): err.append(f"{i} #{s.get('n')} : titre manquant")
-        if not s.get("paras") or not all(isinstance(p, str) and len(p) > 20 for p in s["paras"]): err.append(f"{i} #{s.get('n')} : paragraphes manquants ou trop courts")
-        for p in s.get("paras", []): liens_ok(p, f"{i} #{s.get('n')}", err)
-        if len(ns) != len(e["sujets"]) and False: pass
-    if len(ns) != len(e.get("sujets", [])): err.append(f"{i} : numéros de sujets en double")
-    for p in e.get("partenaires", []):
-        if str(p.get("apres")) not in ns | {"0"}: err.append(f"{i} : partenaire placé après un sujet inexistant ({p.get('apres')})")
-        if p.get("u") and not p["u"].startswith("https://"): err.append(f"{i} : lien partenaire non https")
-    for k in ("breves", "pepites"):
-        for x in e.get(k, []):
-            if not x.get("t"): err.append(f"{i} : {k} vide")
-            liens_ok(x.get("t", ""), f"{i} {k}", err)
-    for s in e.get("sujets", []):
-        su = s.get("suite")
-        if su and not re.fullmatch(r"nbs-\d{4}-\d\d-\d\d", su.get("edition", "")): err.append(f"{i} #{s['n']} : suite invalide")
+def valider(s, err):
+    i = s.get("id", "?")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d-[a-z0-9-]+", i) or not i.startswith(s.get("date", "?") + "-"): err.append(f"{i} : id/date incohérents")
+    for k in ("objet", "titre", "pourquoi", "url"):
+        if not s.get(k): err.append(f"{i} : {k} manquant")
+    if s.get("type") not in TYPES: err.append(f"{i} : type {s.get('type')!r} inconnu")
+    if not str(s.get("url", "")).startswith("https://www.the-nbs.fr/"): err.append(f"{i} : url NBS invalide")
+    ps = s.get("paras") or []
+    if len(ps) < 2 or not all(isinstance(p, str) and len(p) > 40 for p in ps): err.append(f"{i} : explication trop courte (≥ 2 paragraphes)")
+    if sum(len(p) for p in ps) < 500: err.append(f"{i} : explication insuffisante (< 500 caractères)")
+    for p in ps: liens_ok(p, i, err)
+    liens_ok(s.get("pourquoi", ""), i, err)
 
 def charger(chemins):
-    err, eds = [], []
+    err, ss = [], []
     for f in chemins:
-        try: e = json.loads(pathlib.Path(f).read_text()); eds.append(e); valider(e, err)
+        try: s = json.loads(pathlib.Path(f).read_text()); ss.append(s); valider(s, err)
         except Exception as x: err.append(f"{f} : {x}")
-    ids = [e.get("id") for e in eds]
-    for d in {x for x in ids if ids.count(x) > 1}: err.append(f"{d} : édition en double")
-    known = set(ids)
-    for e in eds:
-        for s in e.get("sujets", []):
-            su = s.get("suite")
-            if su and su["edition"] not in known and not (root / "data/hot" / (su["edition"] + ".json")).exists(): err.append(f"{e['id']} #{s['n']} : la suite pointe vers une édition absente ({su['edition']})")
-    return eds, err
+    ids = [s.get("id") for s in ss]
+    for d in {x for x in ids if ids.count(x) > 1}: err.append(f"{d} : sujet en double")
+    return ss, err
 
 if __name__ == "__main__":
-    ch = sys.argv[1:] or sorted(str(p) for p in (root / "data/hot").glob("nbs-*.json"))
-    eds, err = charger(ch)
+    ch = sys.argv[1:] or sorted(str(p) for p in (root / "data/hot").glob("2*.json"))
+    ss, err = charger(ch)
     for x in err: print("✗", x)
-    print(f"{len(eds)} édition(s), {len(err)} erreur(s)"); sys.exit(1 if err else 0)
+    print(f"{len(ss)} sujet(s), {len(err)} erreur(s)"); sys.exit(1 if err else 0)

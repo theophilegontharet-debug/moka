@@ -1,14 +1,27 @@
-# Hot — éditions de The Next Big Sh*t (NBS)
+# Hot : sélection manuelle de sujets « The Next Big Sh*t »
 
-Espace séparé de Moka (entrée « 🔥 Hot » dans la barre du haut), alimenté **à la main** à partir des éditions NBS reçues par e-mail. Aucune collecte automatique (la collecte Gmail de Moka reste désactivée).
+Hot est un espace séparé de Moka. Il ne copie pas les éditions : il garde les **sujets** qui apportent une idée forte
+(nouveau business, changement de comportement, usage concret de l'IA, stratégie surprenante, tendance qui change
+la façon de travailler). Aucun quota par édition : zéro ou plusieurs sujets. On écarte les actualités importantes
+mais sans idée nouvelle, les annonces à date proche et les doublons avec les articles de Moka.
 
-## Ajouter une édition (sans doublon)
-1. Lire l'édition dans Gmail (libellé NBS).
-2. Écrire `data/hot/nbs-AAAA-MM-JJ.json` **avec ses propres mots** (le dépôt est public : pas de copie des textes de NBS), en gardant chiffres, exemples et liens `[texte](https://…)`. Modèle : voir un fichier existant ou `tools/hot/outil.py` (S, P, B, E).
-3. `python3 tools/hot/ajouter.py fichier.json` (refuse un id déjà présent ; `--remplacer` pour corriger), ou `python3 tools/hot/valider.py` après écriture directe.
-4. `python3 tools/build_site.py`, `python3 tools/test-hot.py`, commit, push.
+L'ajout reste **manuel** (la collecte Gmail automatique de Moka reste désactivée). Le dépôt est public :
+chaque sujet est **réécrit avec nos mots** (chiffres, exemples, liens conservés), jamais copié tel quel,
+et on n'y met ni adresse e-mail ni lien Gmail.
 
-Types de sujets : `fait`, `donnee`, `etude`, `analyse`, `pari`, `hypothese` (les paris et hypothèses de NBS sont signalés comme tels). `suite` relie un sujet à une édition précédente.
+## Ajouter un sujet
+1. Lire l'édition dans Gmail (expéditeur `luc@the-nbs.fr`).
+2. Écrire un fichier JSON (ou un petit script avec `tools/hot/outil.py`, fonction `ecrire`) :
+   `date`, `slug`, `objet` (objet de l'édition), `emoji`, `titre`, `type`
+   (`fait`, `donnee`, `etude`, `analyse`, `pari`, `hypothese`), `pourquoi` (une phrase),
+   `paras` (≥ 2 paragraphes, ≥ 500 caractères ; liens `[texte](https://…)`), `slug_nbs`
+   (page du sujet sur the-nbs.fr/p/…, sinon lien d'archive).
+3. `python3 tools/hot/ajouter.py fichier.json` (valide puis copie dans `data/hot/AAAA-MM-JJ-slug.json`).
+4. `python3 tools/build_site.py`, puis `python3 tools/test-hot.py`.
+5. Commit et push sur `main` : Vercel publie en ~1 minute.
 
-## Non repris
-Images et mise en forme, liens des encarts partenaires, boutons de vote du sondage. Ne jamais stocker l'adresse e-mail du lecteur ni les liens Gmail (`viewUrl`).
+Validation seule : `python3 tools/hot/valider.py`.
+
+## Périmètre actuel
+Sélection du 1er octobre au 29 décembre 2026. Les éditions plus anciennes (depuis mai) ne seront explorées
+que pour repêcher quelques sujets exceptionnels.

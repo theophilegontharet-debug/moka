@@ -1,0 +1,14 @@
+{
+ "id": "2026-10-30-futur-du-travail-anthropic",
+ "date": "2026-10-30",
+ "objet": "L'immobilier s'effondre",
+ "emoji": "📉",
+ "titre": "À quoi va ressembler le futur du travail ?",
+ "type": "etude",
+ "pourquoi": "Une étude d'Anthropic sur sa propre transformation par l'IA : un aperçu concret de ce qui attend le travail, avec des chiffres internes.",
+ "paras": [
+  "Anthropic a [publié une étude sur sa propre transformation](https://www.anthropic.com/research/employment-at-anthropic). En août, ses agents cumulaient six fois plus d'heures d'activité que ses salariés, alors que l'entreprise a triplé ses effectifs en un an.",
+  "Quatre constats : 1) la production explose : en six mois, les ingénieurs ont multiplié par cinq le nombre de modifications de code livrées, les juristes traitent plus de contrats, les commerciaux concluent plus de ventes ; 2) les débutants disparaissent : la part des juniors dans les recrutements techniques est passée de 27 % à 9 % ; 3) le nouveau problème est d'absorber ce que produisent les machines : même hors fonctions techniques, tout lire prendrait plus de la moitié de la semaine, donc les salariés créent des tableaux de bord et des agents qui contrôlent d'autres agents, et organiser ou superviser l'IA représente 22 % des sessions avec Claude contre 10 % auparavant ; 4) les réunions augmentent de 20 % pour le salarié médian, car décisions et coordination restent humaines."
+ ],
+ "url": "https://www.the-nbs.fr/archive"
+}
