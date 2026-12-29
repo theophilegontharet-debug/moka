@@ -4,7 +4,7 @@ python3 tools/hot/valider.py fichier    # un fichier (avant ajout)"""
 import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parents[2]
 TYPES = {"fait", "donnee", "pari", "analyse", "hypothese", "etude"}
-CATS = {"societe", "politique", "afrique", "finance", "travail", "business", "tech"}
+CATS = {"societe", "afrique", "finance", "travail", "business", "tech"}
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 def liens_ok(txt, ou, err):

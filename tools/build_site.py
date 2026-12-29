@@ -125,7 +125,7 @@ _hot = site / "data/hot"; _hot.mkdir(parents=True, exist_ok=True)
 for f in _hot.glob("*.json"): f.unlink()
 _mois = {}
 for s in _ss: _mois[s["date"][:7]] = _mois.get(s["date"][:7], 0) + 1
-(_hot / "sujets.json").write_text(json.dumps({"sujets": _ss, "mois": [{"m": m, "n": n} for m, n in _mois.items()]}, ensure_ascii=False, separators=(",", ":")))
+(_hot / "sujets.json").write_text(json.dumps({"sujets": _ss, "mois": [{"m": m, "n": n} for m, n in _mois.items()], "rubriques": json.loads((D / "hot/rubriques.json").read_text()) if (D / "hot/rubriques.json").exists() else {}}, ensure_ascii=False, separators=(",", ":")))
 print("hot :", len(_ss), "sujets,", len(_mois), "mois")
 shutil.copytree(root / "photos", site / "photos")
 shutil.copytree(root / "icons", site / "icons")

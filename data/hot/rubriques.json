@@ -1,0 +1,56 @@
+{
+ "societe": {
+  "nom": "societe",
+  "desc": "Comportements, générations, politique, monde",
+  "src": "photos/hot-societe.jpg",
+  "legende": "Un marché de Dar es Salaam",
+  "credit": "Duniasikuzote",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_stands_in_Kariakoo_market.JPG"
+ },
+ "afrique": {
+  "nom": "afrique",
+  "desc": "Où va l'argent, ce qui se construit",
+  "src": "photos/hot-afrique.jpg",
+  "legende": "Nairobi",
+  "credit": "Cynthia Omondi",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_06.jpg"
+ },
+ "finance": {
+  "nom": "finance",
+  "desc": "Rachats, valorisations, dette, marchés",
+  "src": "photos/hot-finance.jpg",
+  "legende": "La Défense, vue depuis Paris",
+  "credit": "Gugalcrom123",
+  "license": "CC BY 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_skyline_from_Eiffel_Tower.jpg"
+ },
+ "business": {
+  "nom": "business",
+  "desc": "Modèles, stratégies, marchés qui émergent",
+  "src": "photos/hot-business.jpg",
+  "legende": "Abu Dhabi",
+  "credit": "Wadiia",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg"
+ },
+ "tech": {
+  "nom": "tech",
+  "desc": "L'IA et ses effets concrets",
+  "src": "photos/hot-tech.jpg",
+  "legende": "Des centres de données en Virginie",
+  "credit": "Theodore Christopher",
+  "license": "CC0 1.0 (domaine public)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Data_centers_in_Ashburn.jpg"
+ },
+ "travail": {
+  "nom": "travail",
+  "desc": "Recrutement, salaires, métiers",
+  "src": "photos/hot-travail.jpg",
+  "legende": "Un hall de bureaux à San Francisco",
+  "credit": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Airbnb_HQ_(39902444911).jpg"
+ }
+}
